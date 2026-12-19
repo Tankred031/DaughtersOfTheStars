@@ -56,3 +56,7 @@ Zamisao:
 - II. knjiga: prozor t = −8 … −5 (prva 3 mjeseca, poglavlja 54–63). Caleum je dodan na kartu u sustavu Janusa (samo na II. slajdu). Naya i Frank su „izvan karte“ cijelo vrijeme (zarobljeni; ne prikazuje se gdje).
 - Namjerno izostavljeno u II.: Laura (služba, spoiler), Dina/Tom, Jana-odlazak (~−4,95), operacije Bridge/Jump i sve nakon −5. Ako treba dalje, treba provjeriti gdje je Jana nakon −4,95 i gdje su Naya i Frank.
 - Naslov police: „One long story. More books on the way.“ Hero: „2 books out“.
+
+## Sekcija „The setting“ (siječanj)
+- Karta je maknuta iz sekcije sa stanicama (ostala samo u „Follow the characters“, kao `<template id="mapTpl">` iz kojeg se kloniraju karte). Umjesto nje pet kartica sa slikama: Vesper, Janus, Aegis, Veridia („Home world“), Caleum („New base · Book II“). Slike: `img/place_veridia.webp`, `img/place_caleum.webp`.
+- Tekst Veridie („two hours by ship from Vesper … a long way from the front line“) je moj; provjeriti.

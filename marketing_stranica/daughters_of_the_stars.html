@@ -139,6 +139,15 @@ h2{font-size:clamp(1.7rem,4vw,2.9rem);max-width:18em}
 @media (max-width:900px){.sysgrid{grid-template-columns:minmax(0,1fr)}.mapcol{position:static;max-width:420px;margin-inline:auto}}
 .tri article.hl{border-color:var(--c);box-shadow:0 0 0 2px var(--c)}
 
+
+.tri{grid-template-columns:repeat(6,minmax(0,1fr))!important;gap:20px!important;margin-top:40px!important}
+.tri article{grid-column:span 2;display:flex!important;flex-direction:column;padding:0!important}
+.tri article:nth-child(n+4){grid-column:span 3}
+.tri .ph{aspect-ratio:16/9;height:auto!important;min-height:0!important;width:100%;object-fit:cover;grid-row:auto}
+.tri article>*:not(.ph){margin-left:22px!important;margin-right:22px!important}
+.tri article>.mono{margin-top:20px!important}
+.tri article p{padding-bottom:24px!important}
+@media (max-width:860px){.tri article,.tri article:nth-child(n+4){grid-column:span 6}}
 /* follow the characters */
 .fgrid{display:grid;grid-template-columns:minmax(0,400px) minmax(0,1fr);gap:clamp(20px,4vw,48px);margin-top:36px;align-items:start}
 .fmap .node{cursor:default}
@@ -330,7 +339,16 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-bet
   <h2 data-t="h2a">Three stations. Three kinds of trouble.</h2>
   <p class="intro" data-t="introa">The Three Stations Project put one outpost in each corner of a lonely border. None of them was built for what is coming, and all of them end up in the middle of it.</p>
   </div></div>
-  <div class="sysgrid"><div class="mapcol shift"><div class="mapframe"><svg class="sysmap" viewBox="0 0 680 1200" role="img" aria-label="Map of four worlds: Veridia, Vesper, Janus, and Aegis above Krios">
+  <div class="tri">
+    <article class="shift" style="--c:var(--b1)"><img class="ph" src="img/station_vesper.webp" alt="Vesper station half-buried in a dust storm under two suns" loading="lazy" width="1100" height="619"><div class="mono" data-t="s1m">Station I</div><h3>Vesper</h3><p data-t="s1">A cold, run-down outpost where the first week feels like a list that never gets shorter. A new officer learns the station, and the station tests her back.</p></article>
+    <article class="shift" style="--c:var(--b3)"><img class="ph" src="img/station_janus.webp" alt="Janus station rising out of a flooded swamp" loading="lazy" width="1100" height="619"><div class="mono" data-t="s2m">Station II</div><h3>Janus</h3><p data-t="s2">A crew goes through a door they should have left closed and follows a signal into the unknown. What comes back is not entirely what went in.</p></article>
+    <article class="shift" style="--c:var(--b2)"><img class="ph" src="img/station_aegis.webp" alt="Aegis orbital station above a frozen planet" loading="lazy" width="1100" height="619"><div class="mono" data-t="s3m">Station III</div><h3>Aegis</h3><p data-t="s3">The command seat of the border, where a firm hand runs the place and a technician has the uneasy feeling that someone is watching her.</p></article>
+    <article class="shift" style="--c:var(--b5)"><img class="ph" src="img/place_veridia.webp" alt="The home world Veridia seen from orbit, with city lights across its night side" loading="lazy" width="1100" height="733"><div class="mono" data-t="s4m">Home world</div><h3>Veridia</h3><p data-t="s4">The home world, two hours by ship from Vesper. Oceans, city lights, and a long way from the front line.</p></article>
+    <article class="shift" style="--c:var(--b7)"><img class="ph" src="img/place_caleum.webp" alt="The fortress base Caleum rising out of a steaming, rocky wasteland" loading="lazy" width="1100" height="733"><div class="mono" data-t="s5m">New base · Book II</div><h3>Caleum</h3><p data-t="s5">A fortress base in the Janus system, raised in a hurry from prefabricated parts, right at the edge of enemy territory.</p></article>
+  </div>
+</div></section>
+
+<template id="mapTpl"><svg class="sysmap" viewBox="0 0 680 1200" role="img" aria-label="Map of four worlds: Veridia, Vesper, Janus, and Aegis above Krios">
 <defs>
 <radialGradient id="sg"><stop offset="0" stop-color="#ff6fd8" stop-opacity=".85"/><stop offset="1" stop-color="#ff6fd8" stop-opacity="0"/></radialGradient>
 <radialGradient id="hl"><stop offset="0" stop-color="#9cc4ff" stop-opacity=".85"/><stop offset="1" stop-color="#9cc4ff" stop-opacity="0"/></radialGradient>
@@ -360,14 +378,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-bet
  <text x="555" y="1139" text-anchor="end" class="ml">AEGIS</text><text x="555" y="1156" text-anchor="end" class="ms" data-t="ma">orbital station above Krios</text></g>
 <text x="270" y="791" class="mr" data-t="r1">≈ 2 h by ship</text>
 <text x="200" y="364" class="mr" data-t="r2">6–8 h · assault fleet</text>
-</svg></div><p class="mono mapnote" data-t="mapnote">Schematic. Travel times come from the book; distances are not to scale.</p></div>
-  <div class="tri">
-    <article class="shift" style="--c:var(--b1)"><img class="ph" src="img/station_vesper.webp" alt="Vesper station half-buried in a dust storm under two suns" loading="lazy" width="1100" height="619"><div class="mono" data-t="s1m">Station I</div><h3>Vesper</h3><p data-t="s1">A cold, run-down outpost where the first week feels like a list that never gets shorter. A new officer learns the station, and the station tests her back.</p></article>
-    <article class="shift" style="--c:var(--b3)"><img class="ph" src="img/station_janus.webp" alt="Janus station rising out of a flooded swamp" loading="lazy" width="1100" height="619"><div class="mono" data-t="s2m">Station II</div><h3>Janus</h3><p data-t="s2">A crew goes through a door they should have left closed and follows a signal into the unknown. What comes back is not entirely what went in.</p></article>
-    <article class="shift" style="--c:var(--b2)"><img class="ph" src="img/station_aegis.webp" alt="Aegis orbital station above a frozen planet" loading="lazy" width="1100" height="619"><div class="mono" data-t="s3m">Station III</div><h3>Aegis</h3><p data-t="s3">The command seat of the border, where a firm hand runs the place and a technician has the uneasy feeling that someone is watching her.</p></article>
-  </div></div>
-</div></section>
-
+</svg></template>
 <section id="follow"><div class="wrap">
   <div class="mono kicker" data-t="kf">Follow the characters</div>
   <h2 data-t="h2fl">Watch the lights go on, and off.</h2>
@@ -463,7 +474,7 @@ const T={
   k1:'The setting',h2a:'Three stations. Three kinds of trouble.',introa:'The Three Stations Project put one outpost in each corner of a lonely border. None of them was built for what is coming, and all of them end up in the middle of it.',
   s1m:'Station I',s1:'A cold, sandy world under twin suns, with a base dug deep against minus-120-degree nights. The hub of the defensive chain, and a new officer who has to make it hers.',
   s2m:'Station II',s2:'A swamp moon in the shadow of a gas giant. Every Long Night the water rises and the fog turns to acid. The front line, and the place where a signal comes in.',
-  s3m:'Station III',s3:'The farthest and most isolated outpost: an orbital station above the frozen world of Krios, with ancient structures buried deep beneath the ice.',
+  s4m:'Home world',s4:'The home world, two hours by ship from Vesper. Oceans, city lights, and a long way from the front line.',s5m:'New base · Book II',s5:'A fortress base in the Janus system, raised in a hurry from prefabricated parts, right at the edge of enemy territory.',s3m:'Station III',s3:'The farthest and most isolated outpost: an orbital station above the frozen world of Krios, with ancient structures buried deep beneath the ice.',
   k2:'The books',h2b:'One long story. More books on the way.',introb:'Pick a cover. Each book has its own colour, its own corner of the story, and a first page worth stopping for.',
   k4:'Read before you decide',h2d:'The opening pages.',introd:'Straight from the books. If the first page does not hook you, close the tab.',
   cv:'Vesper · Anya & Frank',cj:'Janus · Naya & Adrian',ca:'Aegis · Jana & David',mv:'home world',ms:'twin suns · hub of the chain',mj:'on the front line',ma:'orbital station above Krios',r1:'≈ 2 h by ship',r2:'6–8 h · assault fleet',mg:'gas giant',mapnote:'Schematic. Travel times come from the book; distances are not to scale.',k5:'The cast',h2e:'People worth following into the dark.',k6:'Pass it on',h2f:'Know someone who misses real space opera?',
@@ -475,7 +486,7 @@ const T={
   k1:'Svijet',h2a:'Tri stanice. Tri vrste nevolje.',introa:'Projekt Tri stanice postavio je po jedan stup u svaki kut osamljene granice. Nijedna nije građena za ono što dolazi, a sve su završile usred toga.',
   s1m:'Stanica I',s1:'Hladan, pjeskovit svijet pod dva sunca, s bazom ukopanom u zemlju zbog noći od minus 120 stupnjeva. Čvorište obrambenog lanca i nova časnica koja ga mora učiniti svojim.',
   s2m:'Stanica II',s2:'Močvarni mjesec u sjeni plinovitog diva. Svake Duge noći voda se podigne, a magla postane kiselina. Prva crta bojišnice i mjesto gdje stiže signal.',
-  s3m:'Stanica III',s3:'Najdalja i najizoliranija postaja: orbitalna stanica iznad smrznutog svijeta Krios, s drevnim građevinama zakopanima duboko ispod leda.',
+  s4m:'Matični svijet',s4:'Matični svijet, dva sata brodom od Vespera. Oceani, svjetla gradova i daleko od prve crte.',s5m:'Nova baza · II. knjiga',s5:'Utvrđena baza u sustavu Janusa, na brzinu podignuta od montažnih dijelova, na samom rubu neprijateljskog teritorija.',s3m:'Stanica III',s3:'Najdalja i najizoliranija postaja: orbitalna stanica iznad smrznutog svijeta Krios, s drevnim građevinama zakopanima duboko ispod leda.',
   k2:'Knjige',h2b:'Jedna duga priča. Još knjiga stiže.',introb:'Odaberi naslovnicu. Svaka knjiga ima svoju boju, svoj kut priče i prvu stranicu zbog koje vrijedi stati.',
   k4:'Pročitaj prije odluke',h2d:'Početne stranice.',introd:'Izravno iz knjiga. Ako te prva stranica ne uhvati, zatvori karticu. (Odlomci su na engleskom, jer su objavljena izdanja engleska.)',
   cv:'Vesper · Anja i Frank',cj:'Janus · Naja i Adrian',ca:'Aegis · Jana i David',mv:'matični svijet',ms:'dva sunca · čvorište lanca',mj:'prva crta bojišnice',ma:'orbitalna stanica iznad Kriosa',r1:'≈ 2 h brodom',r2:'6–8 h · jurišna flota',mg:'plinoviti div',mapnote:'Shema. Vremena putovanja su iz knjige; udaljenosti nisu u mjerilu.',k5:'Likovi',h2e:'Ljudi koje vrijedi pratiti u tamu.',k6:'Proslijedi dalje',h2f:'Znaš nekoga tko žudi za pravom svemirskom operom?',
@@ -622,8 +633,6 @@ function sky(canvas,opts){
 }
 sky($('#sky'),{n:1700,seed:11});sky($('#sky2'),{n:1100,seed:29});
 
-document.querySelectorAll('.sysmap .node').forEach(n=>{const go=()=>{const m={vesper:0,janus:1,aegis:2}[n.dataset.st];if(m===undefined)return;const cards=document.querySelectorAll('.tri article');cards.forEach(c=>c.classList.remove('hl'));cards[m].classList.add('hl');cards[m].scrollIntoView({behavior:RM?'auto':'smooth',block:'center'})};n.onclick=go;n.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go()}}});
-document.querySelectorAll('.tri article').forEach((c,i)=>{const st=['vesper','janus','aegis'][i];const n=document.querySelector('.sysmap .node[data-st="'+st+'"]');c.addEventListener('mouseenter',()=>n&&n.classList.add('on'));c.addEventListener('mouseleave',()=>n&&n.classList.remove('on'))});
 
 /* ---------- follow the characters (one slide per book) ---------- */
 const F_ST={vesper:{x:362,y:625,en:'Vesper',hr:'Vesper'},janus:{x:229,y:104,en:'Janus',hr:'Janus'},aegis:{x:567,y:1103,en:'Aegis',hr:'Aegis'},caleum:{x:380,y:210,en:'Caleum',hr:'Caleum'}};
@@ -668,11 +677,10 @@ const F_BOOKS=[
 ];
 const F_INST=[];let fCur=0,fBuilt=false;
 function fOn(iv,t){return iv.some(([a,b])=>t>=a&&t<b)}
-function fSlideHTML(b,i){return `<div class="fslide" data-i="${i}"${i?' inert aria-hidden="true"':''}><p class="mono fhead"></p><div class="fgrid"><div class="fmapwrap"><div class="mapframe fmapHost"></div></div><div class="fpanel"><div class="fnow"><div class="fmon"><span class="fm">1</span><small><span class="fmw">Month</span> · <span class="fmo"></span></small></div></div><p class="fcap" aria-live="polite"></p><div class="fctl"><button class="btn primary fplay" type="button">Play</button><input class="frange" type="range" min="0" max="${b.max}" step="1" value="${b.start}"></div><div class="lanes"></div><p class="fend"><span class="fendt"></span> <a class="btn primary fendamz" href="#" target="_blank" rel="noopener"></a></p></div></div></div>`}
+function fSlideHTML(b,i){return `<div class="fslide" data-i="${i}"${i?' inert aria-hidden="true"':''}><p class="mono fhead"></p><div class="fgrid"><div class="fmapwrap"><div class="mapframe fmapHost"></div><p class="mono mapnote" data-t="mapnote">Schematic. Travel times come from the book; distances are not to scale.</p></div><div class="fpanel"><div class="fnow"><div class="fmon"><span class="fm">1</span><small><span class="fmw">Month</span> · <span class="fmo"></span></small></div></div><p class="fcap" aria-live="polite"></p><div class="fctl"><button class="btn primary fplay" type="button">Play</button><input class="frange" type="range" min="0" max="${b.max}" step="1" value="${b.start}"></div><div class="lanes"></div><p class="fend"><span class="fendt"></span> <a class="btn primary fendamz" href="#" target="_blank" rel="noopener"></a></p></div></div></div>`}
 function fMake(b,root){
   const q=s=>root.querySelector(s);
-  const base=document.querySelector('#stations .sysmap');
-  const m=base.cloneNode(true);m.classList.add('fmap');m.removeAttribute('role');m.setAttribute('aria-hidden','true');
+  const m=document.getElementById('mapTpl').content.firstElementChild.cloneNode(true);m.classList.add('fmap');m.removeAttribute('role');m.setAttribute('aria-hidden','true');
   m.querySelectorAll('.node').forEach(n=>{n.removeAttribute('tabindex');n.removeAttribute('role')});
   if(b.extra)m.insertAdjacentHTML('beforeend',b.extra);
   const NS='http://www.w3.org/2000/svg',g=document.createElementNS(NS,'g'),dots=[];
@@ -739,7 +747,7 @@ function fGo(i){
 }
 function fBuild(){
   if(fBuilt)return;fBuilt=true;
-  if(!document.querySelector('#stations .sysmap'))return;
+  if(!document.getElementById('mapTpl'))return;
   $('#ftrack').innerHTML=F_BOOKS.map(fSlideHTML).join('');
   document.querySelectorAll('#ftrack .fslide').forEach((s,i)=>F_INST.push(fMake(F_BOOKS[i],s)));
   $('#fprev').onclick=()=>fGo(fCur-1);$('#fnext').onclick=()=>fGo(fCur+1);
