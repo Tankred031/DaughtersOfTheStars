@@ -7,7 +7,7 @@ Ovo je trajna bilješka za buduće sesije. Redoslijed rada: **prvo riješiti po�
 - III. knjiga (Enemies Within) još nije izašla: na stranici je zaključana (crno-bijela, zamućena naslovnica s lokotom, bez opisa i bez odlomka). Kad izađe: maknuti `locked:true` u BOOKS, vratiti opis i dodati odlomak (Uljezi 84 „Blue Corridor“).
 - Likovi na stranici: Laura je zasad izostavljena jer se njezin dolazak na Aegis događa tek u III. knjizi.
 - Na stranici su zasad samo knjige I.–III. Knjige IV., V., Abandoned i Sander namjerno su uklonjene (zbog spoilera i da ne zbunjuju); dodati kasnije po nalogu autora.
-- Prva verzija početne stranice: `daughters_of_the_stars.html` (EN/HR, tamna i svijetla tema). Naslovnice su generirana SVG grafika, ne prave naslovnice.
+- Prva verzija početne stranice: `index.html` (EN/HR, tamna i svijetla tema). Naslovnice su generirana SVG grafika, ne prave naslovnice.
 - Čeka se od autora: slike (~10; planeti i likovi), koje su 2 knjige već izašle, linkovi za kupnju, odobrenje opisa knjiga i likova.
 - Statusi knjiga zasad su neutralni („Novel“, „Companion“). Kad se zna koje su dvije izašle, označiti ih „Out now“.
 - U `LINKS` na vrhu skripte upisuju se linkovi za kupnju po knjizi (1–6); gumbi se pojave sami.
