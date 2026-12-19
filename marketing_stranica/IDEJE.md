@@ -3,7 +3,7 @@
 Ovo je trajna bilješka za buduće sesije. Redoslijed rada: **prvo riješiti početnu stranicu**, tek onda ideju ispod.
 
 ## Stanje (19. 12.)
-- Slike (img/): naslovnice I. i II. knjige, tri stanice (Vesper = pustinja, Janus = močvara, Aegis = led) i tri portreta posada. Poveznica slika → stanica je moja procjena iz teksta (Vesper bakreni pijesak, Janus močvara, Aegis smrznuti planet); imena likova na portretima još treba potvrditi.
+- Slike (img/): naslovnice I. i II. knjige, tri stanice (Vesper = pustinja, Janus = močvara, Aegis = led) i tri portreta posada. Poveznica slika → stanica je moja procjena iz teksta (Vesper bakreni pijesak, Janus močvara, Aegis smrznuti planet); potvrđeno od autora: portret Vespera = Anja i Frank, Janusa = Naja i Adrian; portret Aegisa još bez imena.
 - III. knjiga (Enemies Within) još nije izašla: na stranici je zaključana (crno-bijela, zamućena naslovnica s lokotom, bez opisa i bez odlomka). Kad izađe: maknuti `locked:true` u BOOKS, vratiti opis i dodati odlomak (Uljezi 84 „Blue Corridor“).
 - Likovi na stranici: Laura je zasad izostavljena jer se njezin dolazak na Aegis događa tek u III. knjizi.
 - Na stranici su zasad samo knjige I.–III. Knjige IV., V., Abandoned i Sander namjerno su uklonjene (zbog spoilera i da ne zbunjuju); dodati kasnije po nalogu autora.
@@ -26,3 +26,8 @@ Zamisao:
 - Slika karte svemira + koordinate stanica i planeta (Janus, Vesper, Aegis, Caleum, Veridija, Vaelis, Saret, Neraxos…).
 - Tablica prisutnosti: lik, lokacija, od (t), do (t), izvor (knjiga i poglavlje). Može se izvesti iz `timeline_raw.csv` (stupci `likovi`, `t_mjeseci`, poglavlja) uz ručnu provjeru.
 - Pazi na spoilere: stranica je marketinška, pa možda skriti kasnija zbivanja ili prikazati samo do odabrane knjige.
+
+## Karta sustava (stranica)
+- Autorova velika karta svemira (s Aetherna/Aeterna, Kalem, Neraxos, Vaelis, Caleum…) NE koristi se na javnoj stranici jer otkriva kasnije knjige i spoilere; imamo dvije verzije (11.webp, 12.webp u sesiji), ne vide se Vesper/Aegis/Veridia.
+- Na stranici je shematska karta koju sam nacrtao iz teksta I. knjige: Veridia (matični svijet), Vesper (2 h od Veridije, dva sunca), Janus (prva crta, mjesec uz plinovitog diva; 6–8 h od Vespera jurišnom flotom), Aegis (najudaljenija postaja). Udaljenosti nisu u mjerilu.
+- Za buduću interaktivnu kartu s točkicama likova potrebna je autorova karta u kojoj su stanice označene, ili da autor kaže gdje je što.

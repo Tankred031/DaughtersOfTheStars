@@ -96,9 +96,7 @@ h2{font-size:clamp(1.7rem,4vw,2.9rem);max-width:18em}
 .dcov.d1:hover{transform:translateX(-94%) translateY(-10px) rotate(-5deg)}
 .dcov.d2:hover{transform:translateX(-6%) translateY(26px) rotate(4deg)}
 @media (max-width:860px){.duo{height:340px}}
-.sthead{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:30px;align-items:center}
-.sthead .stations{background:var(--sp0);border-radius:16px;padding:10px;max-height:300px}
-@media (max-width:860px){.sthead{grid-template-columns:minmax(0,1fr)}}
+.sthead{max-width:46em}
 .tri article{padding:0}
 .tri article>*:not(.ph){margin-left:26px;margin-right:26px}
 .tri .ph{display:block;width:100%;height:190px;object-fit:cover;margin:0 0 22px}
@@ -117,8 +115,21 @@ h2{font-size:clamp(1.7rem,4vw,2.9rem);max-width:18em}
 .lock span{font-size:clamp(.5rem,1.6vw,.72rem);letter-spacing:.22em;background:rgba(5,8,24,.6);padding:4px 8px;border-radius:999px}
 .thumbs .lock span{display:none}
 .thumbs .lock .lc{width:36%;min-width:24px}
+.mapwrap{margin-top:36px}
+.mapscroll{overflow-x:auto;border-radius:16px;border:1px solid var(--line);background:#050818}
+.sysmap{display:block;min-width:760px;width:100%;height:auto}
+.sysmap .ml{font:500 14px var(--mono);letter-spacing:.18em;fill:#f1f4ff}
+.sysmap .ms{font:400 12px var(--mono);letter-spacing:.04em;fill:#a9b2da}
+.sysmap .mr{font:400 11.5px var(--mono);letter-spacing:.06em;fill:#ffcf9a}
+.sysmap .node{cursor:pointer;outline:none}
+.sysmap .node:hover .ml,.sysmap .node:focus-visible .ml{fill:#ffb547}
+.sysmap .node:focus-visible{outline:2px solid #ffb547;outline-offset:6px}
+.sysmap .sig{animation:flow 1.8s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-22}}
+.mapnote{color:var(--muted);margin:12px 2px 0}
+.tri article.hl{border-color:var(--c);box-shadow:0 0 0 2px var(--c)}
 /* three stations */
-.tri{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:44px}
+.tri{margin-top:30px!important;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:44px}
 .tri article{padding:26px;background:var(--card);border:1px solid var(--line);border-radius:14px;position:relative;overflow:hidden;transition:transform .25s}
 .tri article:hover{transform:translateY(-4px)}
 .tri article::after{content:"";position:absolute;inset:auto -30% -55% -30%;height:70%;background:radial-gradient(closest-side,var(--c),transparent);opacity:.22}
@@ -177,12 +188,11 @@ h2{font-size:clamp(1.7rem,4vw,2.9rem);max-width:18em}
 .pages .btn{margin-top:26px}
 
 /* cast */
-.cast{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:44px}
+.cast{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;margin-top:44px}
 .char{padding:22px 18px;border-radius:14px;background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column;gap:12px}
 .char .glyph{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;font-family:var(--display);font-weight:700;font-size:1.3rem;color:#fff;background:conic-gradient(from 210deg,var(--c),#0b1240 70%,var(--c))}
 .char h3{font-size:1.15rem}
 .char p{margin:0;color:var(--muted);font-size:.98rem;line-height:1.5}
-@media (max-width:760px){.cast{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:480px){.cast{grid-template-columns:minmax(0,1fr)}}
 
 /* closing */
@@ -257,43 +267,47 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-bet
   <div class="mono kicker" data-t="k1">The setting</div>
   <h2 data-t="h2a">Three stations. Three kinds of trouble.</h2>
   <p class="intro" data-t="introa">The Three Stations Project put one outpost in each corner of a lonely border. None of them was built for a war, and all of them end up in the middle of one.</p>
-  </div><svg class="stations" viewBox="0 0 560 440" role="img" aria-label="Three space stations, Janus, Vesper and Aegis, linked by signal lines">
-      <defs>
-        <radialGradient id="gA"><stop offset="0" stop-color="#4fe3b3" stop-opacity=".9"/><stop offset="1" stop-color="#4fe3b3" stop-opacity="0"/></radialGradient>
-        <radialGradient id="gB"><stop offset="0" stop-color="#6fb0ff" stop-opacity=".9"/><stop offset="1" stop-color="#6fb0ff" stop-opacity="0"/></radialGradient>
-        <radialGradient id="gC"><stop offset="0" stop-color="#ff9a5c" stop-opacity=".9"/><stop offset="1" stop-color="#ff9a5c" stop-opacity="0"/></radialGradient>
-        <linearGradient id="lnAB" x1="0" x2="1"><stop offset="0" stop-color="#4fe3b3"/><stop offset="1" stop-color="#6fb0ff"/></linearGradient>
-        <linearGradient id="lnBC" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#6fb0ff"/><stop offset="1" stop-color="#ff9a5c"/></linearGradient>
-        <linearGradient id="lnAC" x1="0" x2="1" y1="1" y2="0"><stop offset="0" stop-color="#4fe3b3"/><stop offset="1" stop-color="#ff9a5c"/></linearGradient>
-      </defs>
-      <g fill="none" stroke-width="1.6" stroke-linecap="round" opacity=".85">
-        <line class="sig" x1="110" y1="330" x2="280" y2="90" stroke="url(#lnAB)"/>
-        <line class="sig" x1="280" y1="90" x2="460" y2="320" stroke="url(#lnBC)"/>
-        <line class="sig" x1="110" y1="330" x2="460" y2="320" stroke="url(#lnAC)"/>
-      </g>
-      <g stroke="#a9b2da" stroke-opacity=".25" fill="none"><circle cx="280" cy="235" r="196"/><circle cx="280" cy="235" r="130" stroke-dasharray="2 6"/></g>
-      <g class="st" transform="translate(110 330)">
-        <circle class="halo" r="46" fill="url(#gA)"/>
-        <ellipse rx="26" ry="8" fill="none" stroke="#4fe3b3" stroke-width="1.5" transform="rotate(-18)"/>
-        <rect x="-7" y="-7" width="14" height="14" rx="3" fill="#0b1240" stroke="#4fe3b3" stroke-width="2"/>
-        <rect x="-34" y="-3" width="14" height="6" fill="#4fe3b3" opacity=".8"/><rect x="20" y="-3" width="14" height="6" fill="#4fe3b3" opacity=".8"/>
-        <text x="0" y="48" text-anchor="middle">JANUS</text><text class="sub" x="0" y="64" text-anchor="middle">follow the signal</text>
-      </g>
-      <g class="st" transform="translate(280 90)">
-        <circle class="halo" r="46" fill="url(#gB)"/>
-        <ellipse rx="26" ry="8" fill="none" stroke="#6fb0ff" stroke-width="1.5" transform="rotate(14)"/>
-        <rect x="-7" y="-7" width="14" height="14" rx="3" fill="#0b1240" stroke="#6fb0ff" stroke-width="2"/>
-        <rect x="-34" y="-3" width="14" height="6" fill="#6fb0ff" opacity=".8"/><rect x="20" y="-3" width="14" height="6" fill="#6fb0ff" opacity=".8"/>
-        <text x="0" y="-26" text-anchor="middle">VESPER</text><text class="sub" x="0" y="-12" text-anchor="middle" opacity="0"> </text>
-      </g>
-      <g class="st" transform="translate(460 320)">
-        <circle class="halo" r="46" fill="url(#gC)"/>
-        <ellipse rx="26" ry="8" fill="none" stroke="#ff9a5c" stroke-width="1.5" transform="rotate(-6)"/>
-        <rect x="-7" y="-7" width="14" height="14" rx="3" fill="#0b1240" stroke="#ff9a5c" stroke-width="2"/>
-        <rect x="-34" y="-3" width="14" height="6" fill="#ff9a5c" opacity=".8"/><rect x="20" y="-3" width="14" height="6" fill="#ff9a5c" opacity=".8"/>
-        <text x="0" y="48" text-anchor="middle">AEGIS</text><text class="sub" x="0" y="64" text-anchor="middle">someone is watching</text>
-      </g>
-    </svg></div>
+  </div></div>
+  <div class="mapwrap shift"><div class="mapscroll"><svg class="sysmap" viewBox="0 0 1000 440" role="img" aria-label="Schematic map: Veridia, Vesper, Janus and Aegis">
+<defs>
+<radialGradient id="n1" cx=".3" cy=".6" r=".6"><stop offset="0" stop-color="#2a8f9a" stop-opacity=".35"/><stop offset="1" stop-color="#2a8f9a" stop-opacity="0"/></radialGradient>
+<radialGradient id="n2" cx=".75" cy=".7" r=".55"><stop offset="0" stop-color="#7a3fb0" stop-opacity=".38"/><stop offset="1" stop-color="#7a3fb0" stop-opacity="0"/></radialGradient>
+<radialGradient id="n3" cx=".85" cy=".2" r=".4"><stop offset="0" stop-color="#3b5bd6" stop-opacity=".3"/><stop offset="1" stop-color="#3b5bd6" stop-opacity="0"/></radialGradient>
+<radialGradient id="pV" cx=".35" cy=".3"><stop offset="0" stop-color="#bfe6ff"/><stop offset=".55" stop-color="#2f7dd1"/><stop offset="1" stop-color="#0c2a5c"/></radialGradient>
+<radialGradient id="pS" cx=".35" cy=".3"><stop offset="0" stop-color="#ffd9a0"/><stop offset=".6" stop-color="#c76a2c"/><stop offset="1" stop-color="#5c2a10"/></radialGradient>
+<radialGradient id="pJ" cx=".35" cy=".3"><stop offset="0" stop-color="#b6ffd9"/><stop offset=".6" stop-color="#1f9a6a"/><stop offset="1" stop-color="#06301f"/></radialGradient>
+<radialGradient id="pA" cx=".35" cy=".3"><stop offset="0" stop-color="#ffffff"/><stop offset=".6" stop-color="#a9cfee"/><stop offset="1" stop-color="#3b5f8a"/></radialGradient>
+<radialGradient id="gg" cx=".3" cy=".3"><stop offset="0" stop-color="#c9a9ff" stop-opacity=".95"/><stop offset=".55" stop-color="#6b4bb0" stop-opacity=".9"/><stop offset="1" stop-color="#1a1240"/></radialGradient>
+<radialGradient id="hl"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1000" height="440" fill="#050818"/><rect width="1000" height="440" fill="url(#n1)"/><rect width="1000" height="440" fill="url(#n2)"/><rect width="1000" height="440" fill="url(#n3)"/>
+<circle cx="324" cy="66" r="1.08" fill="#fff" opacity="0.29"/><circle cx="536" cy="161" r="0.37" fill="#fff" opacity="0.55"/><circle cx="37" cy="191" r="0.38" fill="#fff" opacity="0.30"/><circle cx="425" cy="364" r="0.45" fill="#fff" opacity="0.38"/><circle cx="627" cy="417" r="0.99" fill="#fff" opacity="0.49"/><circle cx="976" cy="20" r="1.33" fill="#fff" opacity="0.42"/><circle cx="144" cy="52" r="0.67" fill="#fff" opacity="0.74"/><circle cx="181" cy="256" r="1.07" fill="#fff" opacity="0.47"/><circle cx="548" cy="28" r="0.37" fill="#fff" opacity="0.37"/><circle cx="680" cy="188" r="0.68" fill="#fff" opacity="0.60"/><circle cx="453" cy="132" r="1.25" fill="#fff" opacity="0.67"/><circle cx="244" cy="253" r="0.93" fill="#fff" opacity="0.78"/><circle cx="729" cy="127" r="1.48" fill="#fff" opacity="0.32"/><circle cx="418" cy="333" r="0.48" fill="#fff" opacity="0.54"/><circle cx="39" cy="294" r="1.22" fill="#fff" opacity="0.59"/><circle cx="875" cy="138" r="1.13" fill="#fff" opacity="0.61"/><circle cx="580" cy="201" r="1.31" fill="#fff" opacity="0.82"/><circle cx="474" cy="292" r="0.37" fill="#fff" opacity="0.67"/><circle cx="647" cy="437" r="1.29" fill="#fff" opacity="0.42"/><circle cx="386" cy="294" r="0.33" fill="#fff" opacity="0.53"/><circle cx="168" cy="52" r="0.37" fill="#fff" opacity="0.71"/><circle cx="129" cy="109" r="0.77" fill="#fff" opacity="0.77"/><circle cx="81" cy="198" r="0.96" fill="#fff" opacity="0.78"/><circle cx="819" cy="380" r="0.63" fill="#fff" opacity="0.50"/><circle cx="359" cy="389" r="1.45" fill="#fff" opacity="0.34"/><circle cx="176" cy="102" r="0.58" fill="#fff" opacity="0.54"/><circle cx="589" cy="116" r="0.30" fill="#fff" opacity="0.50"/><circle cx="369" cy="249" r="1.44" fill="#fff" opacity="0.66"/><circle cx="515" cy="272" r="1.11" fill="#fff" opacity="0.28"/><circle cx="900" cy="343" r="1.35" fill="#fff" opacity="0.73"/><circle cx="392" cy="176" r="0.42" fill="#fff" opacity="0.63"/><circle cx="62" cy="30" r="0.55" fill="#fff" opacity="0.35"/><circle cx="340" cy="23" r="0.30" fill="#fff" opacity="0.34"/><circle cx="101" cy="160" r="0.33" fill="#fff" opacity="0.77"/><circle cx="614" cy="65" r="0.60" fill="#fff" opacity="0.46"/><circle cx="364" cy="54" r="1.32" fill="#fff" opacity="0.85"/><circle cx="466" cy="213" r="0.40" fill="#fff" opacity="0.31"/><circle cx="343" cy="116" r="1.29" fill="#fff" opacity="0.35"/><circle cx="23" cy="418" r="0.93" fill="#fff" opacity="0.34"/><circle cx="543" cy="12" r="0.93" fill="#fff" opacity="0.84"/><circle cx="863" cy="306" r="0.61" fill="#fff" opacity="0.47"/><circle cx="167" cy="340" r="0.94" fill="#fff" opacity="0.72"/><circle cx="330" cy="98" r="1.27" fill="#fff" opacity="0.84"/><circle cx="853" cy="355" r="1.28" fill="#fff" opacity="0.69"/><circle cx="227" cy="228" r="0.73" fill="#fff" opacity="0.27"/><circle cx="28" cy="123" r="0.61" fill="#fff" opacity="0.67"/><circle cx="957" cy="197" r="1.42" fill="#fff" opacity="0.84"/><circle cx="955" cy="160" r="0.56" fill="#fff" opacity="0.39"/><circle cx="197" cy="90" r="1.05" fill="#fff" opacity="0.79"/><circle cx="840" cy="211" r="1.08" fill="#fff" opacity="0.73"/><circle cx="85" cy="291" r="1.39" fill="#fff" opacity="0.72"/><circle cx="750" cy="210" r="0.51" fill="#fff" opacity="0.72"/><circle cx="333" cy="352" r="1.47" fill="#fff" opacity="0.49"/><circle cx="401" cy="417" r="1.17" fill="#fff" opacity="0.35"/><circle cx="127" cy="67" r="1.39" fill="#fff" opacity="0.73"/><circle cx="146" cy="364" r="1.48" fill="#fff" opacity="0.64"/><circle cx="350" cy="241" r="0.46" fill="#fff" opacity="0.26"/><circle cx="971" cy="286" r="0.93" fill="#fff" opacity="0.81"/><circle cx="434" cy="384" r="1.29" fill="#fff" opacity="0.38"/><circle cx="252" cy="129" r="0.59" fill="#fff" opacity="0.60"/><circle cx="259" cy="184" r="0.46" fill="#fff" opacity="0.80"/><circle cx="354" cy="202" r="1.00" fill="#fff" opacity="0.79"/><circle cx="421" cy="404" r="0.90" fill="#fff" opacity="0.57"/><circle cx="524" cy="8" r="0.83" fill="#fff" opacity="0.36"/><circle cx="4" cy="352" r="0.51" fill="#fff" opacity="0.53"/><circle cx="725" cy="245" r="0.69" fill="#fff" opacity="0.56"/><circle cx="555" cy="345" r="0.43" fill="#fff" opacity="0.59"/><circle cx="248" cy="122" r="1.23" fill="#fff" opacity="0.55"/><circle cx="562" cy="334" r="1.39" fill="#fff" opacity="0.52"/><circle cx="613" cy="222" r="0.91" fill="#fff" opacity="0.67"/><circle cx="452" cy="235" r="0.87" fill="#fff" opacity="0.81"/><circle cx="699" cy="386" r="1.43" fill="#fff" opacity="0.41"/><circle cx="560" cy="415" r="1.31" fill="#fff" opacity="0.33"/><circle cx="122" cy="195" r="0.39" fill="#fff" opacity="0.39"/><circle cx="73" cy="295" r="1.24" fill="#fff" opacity="0.79"/><circle cx="154" cy="315" r="1.09" fill="#fff" opacity="0.34"/><circle cx="883" cy="426" r="0.56" fill="#fff" opacity="0.82"/><circle cx="398" cy="214" r="1.49" fill="#fff" opacity="0.75"/><circle cx="161" cy="190" r="0.92" fill="#fff" opacity="0.45"/><circle cx="196" cy="140" r="1.17" fill="#fff" opacity="0.26"/><circle cx="554" cy="194" r="0.32" fill="#fff" opacity="0.45"/><circle cx="624" cy="225" r="0.38" fill="#fff" opacity="0.84"/><circle cx="788" cy="428" r="0.43" fill="#fff" opacity="0.41"/><circle cx="40" cy="343" r="0.62" fill="#fff" opacity="0.33"/><circle cx="422" cy="401" r="1.28" fill="#fff" opacity="0.41"/><circle cx="149" cy="404" r="0.98" fill="#fff" opacity="0.67"/><circle cx="89" cy="25" r="1.13" fill="#fff" opacity="0.51"/><circle cx="72" cy="413" r="1.06" fill="#fff" opacity="0.73"/><circle cx="84" cy="377" r="0.38" fill="#fff" opacity="0.77"/><circle cx="454" cy="149" r="0.96" fill="#fff" opacity="0.81"/><circle cx="268" cy="57" r="0.93" fill="#fff" opacity="0.39"/><circle cx="109" cy="71" r="0.36" fill="#fff" opacity="0.37"/><circle cx="312" cy="134" r="1.21" fill="#fff" opacity="0.42"/><circle cx="500" cy="78" r="0.72" fill="#fff" opacity="0.26"/><circle cx="250" cy="7" r="1.18" fill="#fff" opacity="0.58"/><circle cx="189" cy="209" r="1.42" fill="#fff" opacity="0.31"/><circle cx="819" cy="190" r="0.89" fill="#fff" opacity="0.75"/><circle cx="393" cy="223" r="1.13" fill="#fff" opacity="0.84"/><circle cx="343" cy="366" r="1.15" fill="#fff" opacity="0.63"/><circle cx="405" cy="153" r="0.37" fill="#fff" opacity="0.33"/><circle cx="71" cy="326" r="0.61" fill="#fff" opacity="0.35"/><circle cx="84" cy="370" r="1.34" fill="#fff" opacity="0.65"/><circle cx="282" cy="107" r="0.65" fill="#fff" opacity="0.53"/><circle cx="158" cy="196" r="0.62" fill="#fff" opacity="0.83"/><circle cx="973" cy="241" r="0.59" fill="#fff" opacity="0.83"/><circle cx="310" cy="157" r="0.30" fill="#fff" opacity="0.48"/><circle cx="475" cy="221" r="0.54" fill="#fff" opacity="0.55"/><circle cx="5" cy="116" r="0.41" fill="#fff" opacity="0.49"/><circle cx="42" cy="10" r="0.67" fill="#fff" opacity="0.39"/><circle cx="586" cy="233" r="1.20" fill="#fff" opacity="0.64"/><circle cx="716" cy="387" r="0.77" fill="#fff" opacity="0.45"/><circle cx="985" cy="66" r="1.17" fill="#fff" opacity="0.64"/><circle cx="44" cy="368" r="1.37" fill="#fff" opacity="0.63"/><circle cx="734" cy="357" r="0.47" fill="#fff" opacity="0.56"/><circle cx="504" cy="367" r="1.27" fill="#fff" opacity="0.75"/><circle cx="584" cy="393" r="1.12" fill="#fff" opacity="0.67"/><circle cx="230" cy="14" r="0.46" fill="#fff" opacity="0.47"/><circle cx="105" cy="368" r="0.97" fill="#fff" opacity="0.63"/><circle cx="626" cy="299" r="0.89" fill="#fff" opacity="0.25"/><circle cx="798" cy="329" r="0.90" fill="#fff" opacity="0.57"/><circle cx="659" cy="29" r="1.18" fill="#fff" opacity="0.40"/><circle cx="74" cy="117" r="1.18" fill="#fff" opacity="0.37"/><circle cx="740" cy="429" r="0.89" fill="#fff" opacity="0.48"/><circle cx="479" cy="301" r="1.22" fill="#fff" opacity="0.62"/><circle cx="643" cy="34" r="0.48" fill="#fff" opacity="0.40"/><circle cx="743" cy="134" r="0.98" fill="#fff" opacity="0.26"/><circle cx="61" cy="118" r="1.11" fill="#fff" opacity="0.67"/><circle cx="676" cy="128" r="0.92" fill="#fff" opacity="0.53"/><circle cx="466" cy="52" r="1.37" fill="#fff" opacity="0.37"/><circle cx="978" cy="412" r="0.32" fill="#fff" opacity="0.53"/><circle cx="820" cy="426" r="0.84" fill="#fff" opacity="0.41"/><circle cx="210" cy="416" r="0.55" fill="#fff" opacity="0.60"/><circle cx="142" cy="231" r="1.44" fill="#fff" opacity="0.33"/><circle cx="820" cy="224" r="1.36" fill="#fff" opacity="0.67"/><circle cx="231" cy="395" r="0.88" fill="#fff" opacity="0.26"/><circle cx="4" cy="216" r="0.84" fill="#fff" opacity="0.43"/><circle cx="141" cy="151" r="0.68" fill="#fff" opacity="0.75"/><circle cx="2" cy="330" r="1.31" fill="#fff" opacity="0.32"/><circle cx="926" cy="314" r="1.38" fill="#fff" opacity="0.42"/><circle cx="372" cy="173" r="1.50" fill="#fff" opacity="0.60"/><circle cx="361" cy="188" r="0.63" fill="#fff" opacity="0.28"/><circle cx="102" cy="367" r="0.64" fill="#fff" opacity="0.81"/><circle cx="249" cy="117" r="0.91" fill="#fff" opacity="0.36"/><circle cx="373" cy="421" r="1.36" fill="#fff" opacity="0.74"/><circle cx="631" cy="402" r="1.43" fill="#fff" opacity="0.58"/><circle cx="720" cy="22" r="1.18" fill="#fff" opacity="0.52"/><circle cx="753" cy="284" r="0.64" fill="#fff" opacity="0.28"/><circle cx="927" cy="56" r="0.87" fill="#fff" opacity="0.46"/><circle cx="298" cy="325" r="1.47" fill="#fff" opacity="0.41"/><circle cx="656" cy="132" r="0.97" fill="#fff" opacity="0.49"/><circle cx="167" cy="71" r="0.55" fill="#fff" opacity="0.79"/><circle cx="497" cy="97" r="1.39" fill="#fff" opacity="0.85"/><circle cx="450" cy="61" r="0.53" fill="#fff" opacity="0.30"/><circle cx="342" cy="40" r="0.59" fill="#fff" opacity="0.41"/><circle cx="570" cy="390" r="1.20" fill="#fff" opacity="0.50"/><circle cx="414" cy="231" r="0.75" fill="#fff" opacity="0.45"/><circle cx="62" cy="122" r="1.46" fill="#fff" opacity="0.33"/><circle cx="503" cy="277" r="1.34" fill="#fff" opacity="0.38"/><circle cx="271" cy="109" r="0.78" fill="#fff" opacity="0.52"/><circle cx="954" cy="373" r="1.35" fill="#fff" opacity="0.26"/>
+<g fill="none" stroke-linecap="round">
+ <path d="M178 250 Q250 262 322 296" stroke="#7fd0ff" stroke-width="1.6"/>
+ <path class="sig" d="M360 296 Q500 330 628 240" stroke="#ffb06a" stroke-width="1.6" stroke-dasharray="4 7"/>
+ <path d="M356 288 Q650 120 856 100" stroke="#ffffff" stroke-opacity=".25" stroke-width="1" stroke-dasharray="1 6"/>
+ <path d="M560 380 A150 150 0 0 1 760 160" stroke="#cdb8ff" stroke-opacity=".28" stroke-width="1"/>
+</g>
+<circle cx="770" cy="330" r="128" fill="url(#gg)"/>
+<g opacity=".25" stroke="#fff" stroke-width="3" fill="none"><path d="M650 300 Q770 280 890 305"/><path d="M646 345 Q770 330 894 352"/></g>
+<g class="node" tabindex="0" role="button" data-st="veridia" aria-label="Veridia">
+ <circle cx="150" cy="250" r="46" fill="url(#hl)" opacity=".35"/><circle cx="150" cy="250" r="26" fill="url(#pV)"/>
+ <text x="150" y="304" text-anchor="middle" class="ml">VERIDIA</text><text x="150" y="321" text-anchor="middle" class="ms" data-t="mv">home world</text></g>
+<g class="node" tabindex="0" role="button" data-st="vesper" aria-label="Vesper">
+ <circle cx="340" cy="296" r="44" fill="url(#hl)" opacity=".3"/><circle cx="340" cy="296" r="19" fill="url(#pS)"/>
+ <circle cx="300" cy="214" r="22" fill="url(#hl)"/><circle cx="300" cy="214" r="8" fill="#fff4d8"/><circle cx="326" cy="200" r="15" fill="url(#hl)"/><circle cx="326" cy="200" r="5" fill="#ffe2b0"/>
+ <text x="340" y="344" text-anchor="middle" class="ml">VESPER</text><text x="340" y="361" text-anchor="middle" class="ms" data-t="ms">twin suns · hub of the chain</text></g>
+<g class="node" tabindex="0" role="button" data-st="janus" aria-label="Janus">
+ <circle cx="644" cy="236" r="40" fill="url(#hl)" opacity=".3"/><circle cx="644" cy="236" r="13" fill="url(#pJ)"/>
+ <text x="644" y="196" text-anchor="middle" class="ml">JANUS</text><text x="644" y="213" text-anchor="middle" class="ms" data-t="mj">on the front line</text></g>
+<g class="node" tabindex="0" role="button" data-st="aegis" aria-label="Aegis">
+ <circle cx="870" cy="96" r="44" fill="url(#hl)" opacity=".3"/><circle cx="870" cy="96" r="17" fill="url(#pA)"/><circle cx="836" cy="74" r="4" fill="#cfe3f5"/><circle cx="906" cy="126" r="3" fill="#cfe3f5"/>
+ <text x="870" y="148" text-anchor="middle" class="ml">AEGIS</text><text x="870" y="165" text-anchor="middle" class="ms" data-t="ma">most distant outpost</text></g>
+<text x="250" y="244" text-anchor="middle" class="mr" transform="rotate(8 250 244)" data-t="r1">≈ 2 h by ship</text>
+<text x="548" y="322" text-anchor="middle" class="mr" transform="rotate(-11 548 322)" data-t="r2">6–8 h · assault fleet</text>
+<text x="760" y="418" text-anchor="middle" class="mr" fill="#c9b6ff" data-t="mg">gas giant</text>
+</svg></div>
+<p class="mono mapnote" data-t="mapnote">Schematic. Travel times from the book; distances are not to scale.</p></div>
   <div class="tri">
     <article class="shift" style="--c:var(--b1)"><img class="ph" src="img/station_vesper.webp" alt="Vesper station half-buried in a dust storm under two suns" loading="lazy" width="1100" height="619"><div class="mono" data-t="s1m">Station I</div><h3>Vesper</h3><p data-t="s1">A cold, run-down outpost where the first week feels like a list that never gets shorter. A new officer learns the station, and the station tests her back.</p></article>
     <article class="shift" style="--c:var(--b3)"><img class="ph" src="img/station_janus.webp" alt="Janus station rising out of a flooded swamp" loading="lazy" width="1100" height="619"><div class="mono" data-t="s2m">Station II</div><h3>Janus</h3><p data-t="s2">A crew goes through a door they should have left closed and follows a signal into the unknown. What comes back is not entirely what went in.</p></article>
@@ -363,7 +377,9 @@ const BOOKS=[
 ];
 const CAST=[
  {n:'Anya',c:'--b1',g:'A',en:'Arrives on Vesper for a three-year posting. Proud, impulsive, fast to learn, and the station is not on her side.',hr:'Dolazi na Vesper na trogodišnju službu. Ponosna, impulzivna, brzo uči, a postaja nije na njezinoj strani.'},
+ {n:'Frank',c:'--b6',g:'F',en:'The technician who got there first. Five years of experience, three hours of head start.',hr:'Tehničar koji je stigao prvi. Pet godina iskustva i tri sata prednosti.'},
  {n:'Naya',c:'--b3',g:'N',en:'Goes into the unknown on Janus and comes back to a war she did not choose.',hr:'Na Janusu ulazi u nepoznato i vraća se u rat koji nije birala.'},
+ {n:'Adrian',c:'--b5',g:'A',en:'Steady hands on the Janus console when the signal comes in.',hr:'Mirne ruke za konzolom na Janusu kad stigne signal.'},
  {n:'Jana',c:'--b4',g:'J',en:'Stationed on Aegis, with the uneasy feeling that someone is watching her.',hr:'Služi na Aegisu s nelagodnim osjećajem da je netko promatra.'}
 ];
 const PAGES=[
@@ -376,24 +392,24 @@ const T={
  en:{brand:'Daughters of the Stars',nav1:'The stations',nav2:'The books',nav3:'Read a page',nav4:'The cast',eyebrow:'A space-opera series by Tankred Kralj',h1:'Daughters of the Stars',
   lead:'Three isolated stations on the edge of the Federation. A war with the Sedars. And the people who keep the lights on while the sky burns.',cta1:'Meet the books →',cta2:'Read a first page',f1:'books',f2:'stations',f3:'war',f4:'truce',
   k1:'The setting',h2a:'Three stations. Three kinds of trouble.',introa:'The Three Stations Project put one outpost in each corner of a lonely border. None of them was built for a war, and all of them end up in the middle of one.',
-  s1m:'Station I',s1:'A cold, run-down outpost where the first week feels like a list that never gets shorter. A new officer learns the station, and the station tests her back.',
-  s2m:'Station II',s2:'A crew goes through a door they should have left closed and follows a signal into the unknown. What comes back is not entirely what went in.',
-  s3m:'Station III',s3:'The command seat of the border, where a firm hand runs the place and a technician has the uneasy feeling that someone is watching her.',
+  s1m:'Station I',s1:'A cold, sandy world under twin suns, with a base dug deep against minus-120-degree nights. The hub of the defensive chain, and a new officer who has to make it hers.',
+  s2m:'Station II',s2:'A swamp moon in the shadow of a gas giant. Every Long Night the water rises and the fog turns to acid. The front line, and the place where a signal comes in.',
+  s3m:'Station III',s3:'A frozen world with two moons, the farthest and most isolated outpost, with an orbital station hanging above the ice and ancient structures buried deep beneath it.',
   k2:'The books',h2b:'Three novels. One long story.',introb:'Pick a cover. Each book has its own colour, its own corner of the war, and a first page worth stopping for.',
   k4:'Read before you decide',h2d:'The opening pages.',introd:'Straight from the books. If the first page does not hook you, close the tab.',
-  cv:'Vesper',cj:'Janus',ca:'Aegis',k5:'The cast',h2e:'People worth following into the dark.',k6:'Pass it on',h2f:'Know someone who misses real space opera?',
+  cv:'Vesper · Anya & Frank',cj:'Janus · Naya & Adrian',ca:'Aegis',mv:'home world',ms:'twin suns · hub of the chain',mj:'on the front line',ma:'most distant outpost',r1:'≈ 2 h by ship',r2:'6–8 h · assault fleet',mg:'gas giant',mapnote:'Schematic. Travel times come from the book; distances are not to scale.',k5:'The cast',h2e:'People worth following into the dark.',k6:'Pass it on',h2f:'Know someone who misses real space opera?',
   closep:'These books have no marketing budget and no famous name behind them. They only have readers who tell other readers. If one of these covers got you, send the link on.',
   copy:'Copy the link',cta3:'Back to the books',foot:'Daughters of the Stars is written and published by Tankred Kralj, Osijek, Croatia.',
   prev:'← Previous',next:'Next →',isbn:'ISBN',buy:'Get the book',read:'Read the opening',first:'Start with Book I',copied:'Link copied. Thank you.',copyfail:'Copy this address: '},
  hr:{brand:'Kćeri zvijezda',nav1:'Stanice',nav2:'Knjige',nav3:'Pročitaj stranicu',nav4:'Likovi',eyebrow:'Svemirska saga Tankreda Kralja',h1:'Kćeri zvijezda',
   lead:'Tri osamljene stanice na rubu Federacije. Rat sa Sedarima. I ljudi koji drže svjetla upaljenima dok nebo gori.',cta1:'Upoznaj knjige →',cta2:'Pročitaj prvu stranicu',f1:'knjiga',f2:'stanice',f3:'rat',f4:'primirje',
   k1:'Svijet',h2a:'Tri stanice. Tri vrste nevolje.',introa:'Projekt Tri stanice postavio je po jedan stup u svaki kut osamljene granice. Nijedna nije građena za rat, a sve su završile usred njega.',
-  s1m:'Stanica I',s1:'Hladna, derutna postaja gdje prvi tjedan izgleda kao popis koji se nikad ne skraćuje. Nova časnica uči postaju, a postaja ispituje nju.',
-  s2m:'Stanica II',s2:'Posada prolazi kroz vrata koja je trebalo ostaviti zatvorenima i slijedi signal u nepoznato. Ono što se vrati nije posve ono što je otišlo.',
-  s3m:'Stanica III',s3:'Zapovjedno mjesto granice, gdje čvrsta ruka vodi postaju, a jedna tehničarka ima nelagodan osjećaj da je netko promatra.',
+  s1m:'Stanica I',s1:'Hladan, pjeskovit svijet pod dva sunca, s bazom ukopanom u zemlju zbog noći od minus 120 stupnjeva. Čvorište obrambenog lanca i nova časnica koja ga mora učiniti svojim.',
+  s2m:'Stanica II',s2:'Močvarni mjesec u sjeni plinovitog diva. Svake Duge noći voda se podigne, a magla postane kiselina. Prva crta bojišnice i mjesto gdje stiže signal.',
+  s3m:'Stanica III',s3:'Smrznuti svijet s dva mjeseca, najdalja i najizoliranija postaja, s orbitalnom stanicom iznad leda i drevnim građevinama zakopanima duboko ispod njega.',
   k2:'Knjige',h2b:'Tri romana. Jedna duga priča.',introb:'Odaberi naslovnicu. Svaka knjiga ima svoju boju, svoj kut rata i prvu stranicu zbog koje vrijedi stati.',
   k4:'Pročitaj prije odluke',h2d:'Početne stranice.',introd:'Izravno iz knjiga. Ako te prva stranica ne uhvati, zatvori karticu. (Odlomci su na engleskom, jer su objavljena izdanja engleska.)',
-  cv:'Vesper',cj:'Janus',ca:'Aegis',k5:'Likovi',h2e:'Ljudi koje vrijedi pratiti u tamu.',k6:'Proslijedi dalje',h2f:'Znaš nekoga tko žudi za pravom svemirskom operom?',
+  cv:'Vesper · Anja i Frank',cj:'Janus · Naja i Adrian',ca:'Aegis',mv:'matični svijet',ms:'dva sunca · čvorište lanca',mj:'prva crta bojišnice',ma:'najudaljenija postaja',r1:'≈ 2 h brodom',r2:'6–8 h · jurišna flota',mg:'plinoviti div',mapnote:'Shema. Vremena putovanja su iz knjige; udaljenosti nisu u mjerilu.',k5:'Likovi',h2e:'Ljudi koje vrijedi pratiti u tamu.',k6:'Proslijedi dalje',h2f:'Znaš nekoga tko žudi za pravom svemirskom operom?',
   closep:'Ove knjige nemaju marketinški proračun ni poznato ime iza sebe. Imaju samo čitatelje koji pričaju drugim čitateljima. Ako te je neka naslovnica uhvatila, pošalji link dalje.',
   copy:'Kopiraj link',cta3:'Natrag na knjige',foot:'Kćeri zvijezda piše i izdaje Tankred Kralj, Osijek, Hrvatska.',
   prev:'← Prethodna',next:'Sljedeća →',isbn:'ISBN',buy:'Nabavi knjigu',read:'Pročitaj početak',first:'Kreni od I. knjige',copied:'Link kopiran. Hvala ti.',copyfail:'Kopiraj ovu adresu: '}
@@ -536,6 +552,7 @@ function sky(canvas,opts){
 }
 sky($('#sky'),{n:1700,seed:11});sky($('#sky2'),{n:1100,seed:29});
 
+document.querySelectorAll('.sysmap .node').forEach(n=>{const go=()=>{const m={vesper:0,janus:1,aegis:2}[n.dataset.st];if(m===undefined)return;const cards=document.querySelectorAll('.tri article');cards.forEach(c=>c.classList.remove('hl'));cards[m].classList.add('hl');cards[m].scrollIntoView({behavior:RM?'auto':'smooth',block:'center'})};n.onclick=go;n.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go()}}});
 applyLang();observe();
 document.querySelectorAll('.tri article').forEach(a=>a.classList.add('shift'));observe();
 </script>
