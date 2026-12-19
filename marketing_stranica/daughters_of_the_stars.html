@@ -109,13 +109,14 @@ h2{font-size:clamp(1.7rem,4vw,2.9rem);max-width:18em}
 .crews figcaption{position:absolute;inset:auto 0 0 0;padding:44px 18px 16px;background:linear-gradient(transparent,rgba(3,5,15,.9));color:#fff}
 @media (max-width:700px){.crews{grid-template-columns:minmax(0,1fr)}}
 .cast{margin-top:16px}
-.fake{position:absolute;inset:0;color:#fff;text-align:center;font-family:'Anton','Impact',sans-serif;text-transform:uppercase;display:flex;flex-direction:column;align-items:center;padding:9cqw 5cqw 7cqw;background:linear-gradient(#02040c 0%,rgba(2,4,12,.35) 34%,rgba(2,4,12,0) 52%,rgba(2,4,12,.65) 100%)}
-.fake .a{font-size:17cqw;line-height:.9;letter-spacing:.01em}.fake .a small{font-size:8cqw;display:inline-block;vertical-align:.5em;margin:0 1cqw}
-.fake .b{font-size:11cqw;color:#9fd4f5;margin-top:3cqw;letter-spacing:.02em}
-.fake .c{font-family:'IBM Plex Mono',monospace;font-size:5.5cqw;letter-spacing:.3em;color:#c4cbe6;margin-top:3cqw}
-.fake .d{margin-top:auto;font-family:'IBM Plex Mono',monospace;font-size:5cqw;letter-spacing:.3em}
 .cover{position:relative}
 .thumbs button{position:relative}
+.lock{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;gap:12px;color:#fff;container-type:inline-size;pointer-events:none}
+.lock .lc{display:grid;place-items:center;width:22%;aspect-ratio:1;min-width:30px;max-width:90px;border:1.5px solid rgba(255,255,255,.7);border-radius:50%;background:rgba(5,8,24,.55)}
+.lock svg{width:52%;height:auto}
+.lock span{font-size:clamp(.5rem,1.6vw,.72rem);letter-spacing:.22em;background:rgba(5,8,24,.6);padding:4px 8px;border-radius:999px}
+.thumbs .lock span{display:none}
+.thumbs .lock .lc{width:36%;min-width:24px}
 /* three stations */
 .tri{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:44px}
 .tri article{padding:26px;background:var(--card);border:1px solid var(--line);border-radius:14px;position:relative;overflow:hidden;transition:transform .25s}
@@ -176,12 +177,12 @@ h2{font-size:clamp(1.7rem,4vw,2.9rem);max-width:18em}
 .pages .btn{margin-top:26px}
 
 /* cast */
-.cast{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:44px}
+.cast{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:44px}
 .char{padding:22px 18px;border-radius:14px;background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column;gap:12px}
 .char .glyph{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;font-family:var(--display);font-weight:700;font-size:1.3rem;color:#fff;background:conic-gradient(from 210deg,var(--c),#0b1240 70%,var(--c))}
 .char h3{font-size:1.15rem}
 .char p{margin:0;color:var(--muted);font-size:.98rem;line-height:1.5}
-@media (max-width:1020px){.cast{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:760px){.cast{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:480px){.cast{grid-template-columns:minmax(0,1fr)}}
 
 /* closing */
@@ -239,7 +240,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-bet
         <span><b data-count="3">3</b><i style="font-style:normal" data-t="f1">books</i></span>
         <span><b data-count="3">3</b><i style="font-style:normal" data-t="f2">stations</i></span>
         <span><b data-count="1">1</b><i style="font-style:normal" data-t="f3">war</i></span>
-        <span><b data-count="1">1</b><i style="font-style:normal" data-t="f4">truce</i></span>
+        
       </div>
     </div>
     <div class="duo rise" style="animation-delay:.15s">
@@ -357,23 +358,20 @@ const BOOKS=[
         hr:{t:'Tri stanice',st:'Dostupno',tag:'Odavde sve počinje.',b:'Anja preuzima trogodišnju službu na Vesperu, hladnoj, derutnoj postaji gdje prvi tjedan izgleda kao popis koji se nikad ne skraćuje. Na Janusu posada slijedi signal u nepoznato. Na Aegisu netko je promatran. Tri stanice, jedna granica i rat bliži nego što itko priznaje.',q:'„Anya stepped onto the station while the landing bay was still bustling with activity.“',k:'I. knjiga'}},
  {id:2,en:{t:'Lost, Found & Forged',st:'Out now',tag:'Nobody comes back the same.',b:'Stations fall. A new base rises on Caleum. Prisoners are taken, loyalties are tested, and some of the people who vanish return changed.',q:'“The light was blinding. Naya had no idea how long they had been beating and dragging her across the floor.”',k:'Book II'},
         hr:{t:'Prekaljene',st:'Dostupno',tag:'Nitko se ne vrati isti.',b:'Stanice padaju. Na Caleumu niče nova baza. Ljudi odlaze u zarobljeništvo, odanosti se kušaju, a neki od onih koji nestanu vrate se promijenjeni.',q:'„The light was blinding. Naya had no idea how long they had been beating and dragging her across the floor.“',k:'II. knjiga'}},
- {id:3,en:{t:'Enemies Within',st:'Next',tag:'The truce is the dangerous part.',b:'A truce with the Sedars brings new commanders to Aegis and a hard-nosed investigator to Caleum. But the Service has been bled dry, the peace is thin, and the real danger may not be on the other side of the border.',q:'“Naya moved cautiously down the corridor, blaster in hand. The blue light meant some kind of environmental fault.”',k:'Book III'},
-        hr:{t:'Uljezi',st:'Sljedeća',tag:'Primirje je najopasniji dio.',b:'Primirje sa Sedarima donosi nove zapovjednike na Aegis i tvrdoglavog istražitelja na Caleum. No Služba je iskrvarila, mir je tanak, a prava opasnost možda nije s druge strane granice.',q:'„Naya moved cautiously down the corridor, blaster in hand. The blue light meant some kind of environmental fault.“',k:'III. knjiga'}}
+ {id:3,en:{t:'Enemies Within',st:'Coming soon',tag:'Locked until release.',b:'The third book is on its way. Until the door opens, start at the beginning.',q:'',k:'Book III',locked:true},
+        hr:{t:'Uljezi',st:'Uskoro',tag:'Zaključano do izlaska.',b:'Treća knjiga stiže. Dok se vrata ne otvore, kreni od početka.',q:'',k:'III. knjiga',locked:true}}
 ];
 const CAST=[
  {n:'Anya',c:'--b1',g:'A',en:'Arrives on Vesper for a three-year posting. Proud, impulsive, fast to learn, and the station is not on her side.',hr:'Dolazi na Vesper na trogodišnju službu. Ponosna, impulzivna, brzo uči, a postaja nije na njezinoj strani.'},
  {n:'Naya',c:'--b3',g:'N',en:'Goes into the unknown on Janus and comes back to a war she did not choose.',hr:'Na Janusu ulazi u nepoznato i vraća se u rat koji nije birala.'},
- {n:'Laura',c:'--b2',g:'L',en:'Arrives on Aegis to take command, and arrives in style.',hr:'Dolazi na Aegis preuzeti zapovjedništvo, i to u velikom stilu.'},
  {n:'Jana',c:'--b4',g:'J',en:'Stationed on Aegis, with the uneasy feeling that someone is watching her.',hr:'Služi na Aegisu s nelagodnim osjećajem da je netko promatra.'}
 ];
 const PAGES=[
  {id:1,tab:{en:'Three Stations',hr:'Tri stanice'},src:{en:'Book I, chapter 1: “Arrival at Vesper”',hr:'I. knjiga, 1. poglavlje: „Arrival at Vesper“'},
-  p:['Anya stepped onto the station while the landing bay was still bustling with activity. Several people, carrying official equipment and personal luggage, were boarding the shuttle she had just arrived on. They paid her little heed. A droid came racing frantically toward the shuttle, weaving left and right on its wheels, forcing her to stop in her tracks to avoid a collision. She rolled her eyes and moved on. This would be her home for the next three years—perhaps longer, but certainly no less, she decided.','But she wouldn’t be alone here. She had been assigned a technician named Frank—a man with five years of experience who had arrived three hours before her. It was time for introductions—and for making the chain of command clear. Anya was proud, impulsive, and overbearing. Frank wouldn’t be a problem for her. The station itself, however, might be.','Vesper was not a luxury station. Most of the base was buried deep beneath the copper-hued sands, shielded from lethal nighttime temperatures and freezing storms. Beneath the landing bay and antennas stretched living quarters, technical sectors, greenhouses bathed in artificial light, and corridors that, at night, sounded as if someone were breathing behind the walls.']},
- {id:3,tab:{en:'Enemies Within',hr:'Uljezi'},src:{en:'Book III, chapter 84: “Blue Corridor”',hr:'III. knjiga, 84. poglavlje: „Blue Corridor“'},
-  p:['Naya moved cautiously down the corridor, blaster in hand. The blue light meant some kind of environmental fault—temperature, gravity, steam, fog.','She found the intruder through a curtain of steam.','“Hands up, and turn around slowly. Now!” she ordered.','The intruder turned slowly, using the hostage as a shield. One hand was beneath her chin; the other held a blaster aimed just above her ear.','“Na-ya.” The voice was cold, as if he had been waiting years for her.']}
+  p:['Anya stepped onto the station while the landing bay was still bustling with activity. Several people, carrying official equipment and personal luggage, were boarding the shuttle she had just arrived on. They paid her little heed. A droid came racing frantically toward the shuttle, weaving left and right on its wheels, forcing her to stop in her tracks to avoid a collision. She rolled her eyes and moved on. This would be her home for the next three years—perhaps longer, but certainly no less, she decided.','But she wouldn’t be alone here. She had been assigned a technician named Frank—a man with five years of experience who had arrived three hours before her. It was time for introductions—and for making the chain of command clear. Anya was proud, impulsive, and overbearing. Frank wouldn’t be a problem for her. The station itself, however, might be.','Vesper was not a luxury station. Most of the base was buried deep beneath the copper-hued sands, shielded from lethal nighttime temperatures and freezing storms. Beneath the landing bay and antennas stretched living quarters, technical sectors, greenhouses bathed in artificial light, and corridors that, at night, sounded as if someone were breathing behind the walls.']}
 ];
-const TICK={en:['Three stations. One border.','A truce is not a peace.','The enemy is already inside.','Nobody comes back the same.'],
-            hr:['Tri stanice. Jedna granica.','Primirje nije mir.','Neprijatelj je već unutra.','Nitko se ne vrati isti.']};
+const TICK={en:['Three stations. One border.','The enemy is already inside.','Nobody comes back the same.'],
+            hr:['Tri stanice. Jedna granica.','Neprijatelj je već unutra.','Nitko se ne vrati isti.']};
 const T={
  en:{brand:'Daughters of the Stars',nav1:'The stations',nav2:'The books',nav3:'Read a page',nav4:'The cast',eyebrow:'A space-opera series by Tankred Kralj',h1:'Daughters of the Stars',
   lead:'Three isolated stations on the edge of the Federation. A war with the Sedars. And the people who keep the lights on while the sky burns.',cta1:'Meet the books →',cta2:'Read a first page',f1:'books',f2:'stations',f3:'war',f4:'truce',
@@ -386,7 +384,7 @@ const T={
   cv:'Vesper',cj:'Janus',ca:'Aegis',k5:'The cast',h2e:'People worth following into the dark.',k6:'Pass it on',h2f:'Know someone who misses real space opera?',
   closep:'These books have no marketing budget and no famous name behind them. They only have readers who tell other readers. If one of these covers got you, send the link on.',
   copy:'Copy the link',cta3:'Back to the books',foot:'Daughters of the Stars is written and published by Tankred Kralj, Osijek, Croatia.',
-  prev:'← Previous',next:'Next →',isbn:'ISBN',buy:'Get the book',read:'Read the opening',copied:'Link copied. Thank you.',copyfail:'Copy this address: '},
+  prev:'← Previous',next:'Next →',isbn:'ISBN',buy:'Get the book',read:'Read the opening',first:'Start with Book I',copied:'Link copied. Thank you.',copyfail:'Copy this address: '},
  hr:{brand:'Kćeri zvijezda',nav1:'Stanice',nav2:'Knjige',nav3:'Pročitaj stranicu',nav4:'Likovi',eyebrow:'Svemirska saga Tankreda Kralja',h1:'Kćeri zvijezda',
   lead:'Tri osamljene stanice na rubu Federacije. Rat sa Sedarima. I ljudi koji drže svjetla upaljenima dok nebo gori.',cta1:'Upoznaj knjige →',cta2:'Pročitaj prvu stranicu',f1:'knjiga',f2:'stanice',f3:'rat',f4:'primirje',
   k1:'Svijet',h2a:'Tri stanice. Tri vrste nevolje.',introa:'Projekt Tri stanice postavio je po jedan stup u svaki kut osamljene granice. Nijedna nije građena za rat, a sve su završile usred njega.',
@@ -398,7 +396,7 @@ const T={
   cv:'Vesper',cj:'Janus',ca:'Aegis',k5:'Likovi',h2e:'Ljudi koje vrijedi pratiti u tamu.',k6:'Proslijedi dalje',h2f:'Znaš nekoga tko žudi za pravom svemirskom operom?',
   closep:'Ove knjige nemaju marketinški proračun ni poznato ime iza sebe. Imaju samo čitatelje koji pričaju drugim čitateljima. Ako te je neka naslovnica uhvatila, pošalji link dalje.',
   copy:'Kopiraj link',cta3:'Natrag na knjige',foot:'Kćeri zvijezda piše i izdaje Tankred Kralj, Osijek, Hrvatska.',
-  prev:'← Prethodna',next:'Sljedeća →',isbn:'ISBN',buy:'Nabavi knjigu',read:'Pročitaj početak',copied:'Link kopiran. Hvala ti.',copyfail:'Kopiraj ovu adresu: '}
+  prev:'← Prethodna',next:'Sljedeća →',isbn:'ISBN',buy:'Nabavi knjigu',read:'Pročitaj početak',first:'Kreni od I. knjige',copied:'Link kopiran. Hvala ti.',copyfail:'Kopiraj ovu adresu: '}
 };
 const $=s=>document.querySelector(s);
 const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -430,7 +428,7 @@ const COVER={
 const COVERIMG={1:['img/cover1.webp','Three Stations, Book One'],2:['img/cover2.webp','Lost, Found & Forged, Book Two']};
 function coverSVG(id){
   if(COVERIMG[id])return `<img src="${COVERIMG[id][0]}" alt="${COVERIMG[id][1]} cover" style="display:block;width:100%;height:100%;object-fit:cover;border-radius:inherit">`;
-  if(id===3)return `<div style="position:absolute;inset:0;border-radius:inherit;overflow:hidden;background:#050818;container-type:inline-size"><img src="img/crew_aegis.webp" alt="" style="width:100%;height:100%;object-fit:cover;object-position:50% 70%"><div class="fake"><div class="a">Daughters<small>of</small><br>the Stars</div><div class="b">Enemies Within</div><div class="c">Book Three</div><div class="d">Tankred Kralj</div></div></div>`;
+  if(id===3)return `<img src="img/cover3.webp" alt="Enemies Within, Book Three (not yet released)" style="display:block;width:100%;height:100%;object-fit:cover;border-radius:inherit;filter:grayscale(1) brightness(.5) contrast(1.15) blur(1.2px)"><div class="lock" aria-hidden="true"><i class="lc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></i><span class="mono">Coming soon</span></div>`;
   return COVER[id]()}
 
 /* ---------- render ---------- */
@@ -448,7 +446,7 @@ function renderDetail(){
   const other=lang==='en'?BOOKS.find(x=>x.id===b.id).hr.t:BOOKS.find(x=>x.id===b.id).en.t;
   const link=LINKS[b.id]?`<a class="btn primary" style="color:#1b1200;margin-top:6px" href="${LINKS[b.id]}" target="_blank" rel="noopener">${t.buy}</a>`:'';
   const pg=PAGES.find(p=>p.id===b.id);
-  const rd=pg?`<button class="btn" style="color:var(--fg);border-color:var(--line);margin-top:6px" data-open="${b.id}">${t.read}</button>`:'';
+  const lk=L.locked;const rd=lk?`<button class="btn" style="color:var(--fg);border-color:var(--line);margin-top:6px" data-first="1">${t.first}</button>`:pg?`<button class="btn" style="color:var(--fg);border-color:var(--line);margin-top:6px" data-open="${b.id}">${t.read}</button>`:'';
   $('#info').innerHTML=`<div class="meta"><span class="mono pill ${b.id<3?'on':''}">${L.st}</span><span class="mono" style="color:var(--muted)">${L.k}</span></div>
   <h3>${L.t}</h3>${other!==L.t&&b.id<7?`<div class="alt">${other}</div>`:''}
   <div class="tag">${L.tag}</div><p>${L.b}</p>${L.q?`<blockquote>${L.q}</blockquote>`:''}
@@ -456,6 +454,7 @@ function renderDetail(){
   <div class="cta" style="margin-top:22px">${link}${rd}</div>
   <div class="nav2"><button id="pv">${t.prev}</button><button id="nx">${t.next}</button></div>`;
   $('#pv').onclick=()=>go(-1);$('#nx').onclick=()=>go(1);
+  const f=$('[data-first]');if(f)f.onclick=()=>{cur=0;renderDetail();renderThumbs()};
   const o=$('[data-open]');if(o)o.onclick=()=>{pageIdx=PAGES.findIndex(p=>p.id===b.id);renderPages();$('#pages').scrollIntoView({behavior:RM?'auto':'smooth'})};
   tilt();
 }
