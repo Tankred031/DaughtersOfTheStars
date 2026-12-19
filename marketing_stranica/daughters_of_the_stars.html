@@ -1,5 +1,5 @@
 <title>Daughters of the Stars</title>
-<meta name="claude:search" content="Marketing page for the science-fiction book series Daughters of the Stars by Tankred Kralj: four novels and two companion books set around three remote space stations and a war. Browse the covers, read opening pages, meet the characters, switch between English and Croatian. Dark starfield look with a light theme option. Also known as a space opera author site or book series landing page.">
+<meta name="claude:search" content="Marketing page for the science-fiction book series Daughters of the Stars by Tankred Kralj: the first three novels set around three remote space stations and a war. Browse the covers, read opening pages, meet the characters, switch between English and Croatian. Dark starfield look with a light theme option. Also known as a space opera author site or book series landing page.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@300;500;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <style>
@@ -146,7 +146,7 @@ h2{font-size:clamp(1.7rem,4vw,2.9rem);max-width:18em}
 .pages .btn{margin-top:26px}
 
 /* cast */
-.cast{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:44px}
+.cast{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:44px}
 .char{padding:22px 18px;border-radius:14px;background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column;gap:12px}
 .char .glyph{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;font-family:var(--display);font-weight:700;font-size:1.3rem;color:#fff;background:conic-gradient(from 210deg,var(--c),#0b1240 70%,var(--c))}
 .char h3{font-size:1.15rem}
@@ -206,10 +206,10 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-bet
         <a class="btn" href="#pages" data-t="cta2">Read a first page</a>
       </div>
       <div class="facts mono">
-        <span><b data-count="6">6</b><i style="font-style:normal" data-t="f1">books</i></span>
+        <span><b data-count="3">3</b><i style="font-style:normal" data-t="f1">books</i></span>
         <span><b data-count="3">3</b><i style="font-style:normal" data-t="f2">stations</i></span>
         <span><b data-count="1">1</b><i style="font-style:normal" data-t="f3">war</i></span>
-        <span><b data-count="500000">500,000</b><i style="font-style:normal" data-t="f4">years</i></span>
+        <span><b data-count="1">1</b><i style="font-style:normal" data-t="f4">truce</i></span>
       </div>
     </div>
     <svg class="stations rise" style="animation-delay:.15s" viewBox="0 0 560 440" role="img" aria-label="Three space stations, Janus, Vesper and Aegis, linked by signal lines">
@@ -267,19 +267,13 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-bet
 
 <section class="shelf" id="series"><div class="wrap">
   <div class="mono kicker" data-t="k2">The books</div>
-  <h2 data-t="h2b">Four novels. Two companion books. One long story.</h2>
-  <p class="intro" data-t="introb">Pick a cover. Each book has its own colour, its own corner of the war, and a first line worth stopping for.</p>
+  <h2 data-t="h2b">Three novels. One long story.</h2>
+  <p class="intro" data-t="introb">Pick a cover. Each book has its own colour, its own corner of the war, and a first page worth stopping for.</p>
   <div class="thumbs" id="thumbs" role="group" aria-label="Books"></div>
   <div class="detail" id="detail" aria-live="polite">
     <div class="coverbox"><div class="cover" id="bigCover"></div></div>
     <div id="info"></div>
   </div>
-</div></section>
-
-<section id="start"><div class="wrap">
-  <div class="mono kicker" data-t="k3">Where to start</div>
-  <h2 data-t="h2c">Three doors into the same war.</h2>
-  <div class="doors" id="doors"></div>
 </div></section>
 
 <section class="pages" id="pages"><div class="wrap">
@@ -324,64 +318,47 @@ const BOOKS=[
  {id:2,en:{t:'Lost, Found & Forged',st:'Novel',tag:'Nobody comes back the same.',b:'Stations fall. A new base rises on Caleum. Prisoners are taken, loyalties are tested, and some of the people who vanish return changed.',q:'“The light was blinding. Naya had no idea how long they had been beating and dragging her across the floor.”',k:'Book II'},
         hr:{t:'Prekaljene',st:'Roman',tag:'Nitko se ne vrati isti.',b:'Stanice padaju. Na Caleumu niče nova baza. Ljudi odlaze u zarobljeništvo, odanosti se kušaju, a neki od onih koji nestanu vrate se promijenjeni.',q:'„The light was blinding. Naya had no idea how long they had been beating and dragging her across the floor.“',k:'II. knjiga'}},
  {id:3,en:{t:'Enemies Within',st:'Novel',tag:'The truce is the dangerous part.',b:'A truce with the Sedars brings new commanders to Aegis and a hard-nosed investigator to Caleum. But the Service has been bled dry, the peace is thin, and the real danger may not be on the other side of the border.',q:'“Naya moved cautiously down the corridor, blaster in hand. The blue light meant some kind of environmental fault.”',k:'Book III'},
-        hr:{t:'Uljezi',st:'Roman',tag:'Primirje je najopasniji dio.',b:'Primirje sa Sedarima donosi nove zapovjednike na Aegis i tvrdoglavog istražitelja na Caleum. No Služba je iskrvarila, mir je tanak, a prava opasnost možda nije s druge strane granice.',q:'„Naya moved cautiously down the corridor, blaster in hand. The blue light meant some kind of environmental fault.“',k:'III. knjiga'}},
- {id:4,en:{t:'The Other World',st:'Novel',tag:'Six years later, someone goes hunting.',b:'Six years after Laura took command of Aegis, a hunt begins. Jana sets out after the man who haunts her past, and others have their own plans for her. On a private asteroid a collector guards secrets no one should have, and far away another world is waiting.',q:'“Six years had passed since Laura arrived on Aegis.”',k:'Book IV'},
-        hr:{t:'Drugi svijet',st:'Roman',tag:'Šest godina poslije netko kreće u lov.',b:'Šest godina nakon što je Laura preuzela Aegis, počinje lov. Jana kreće za čovjekom koji joj proganja prošlost, a drugi imaju vlastite planove s njom. Na privatnom asteroidu kolekcionar čuva tajne koje nitko ne bi smio imati, a daleko odatle čeka drugi svijet.',q:'„Six years had passed since Laura arrived on Aegis.“',k:'IV. knjiga'}},
- {id:5,en:{t:'Abandoned',st:'Companion book',tag:'Half a million years from home.',b:'Half a million years ago a sun burned out and a civilization froze. Now an expedition walks the ruins of Val, and a woman learns she is five hundred thousand years out of her own time with nowhere to go.',q:'“According to the analysis, you’re 500,000 years from the future and you have nowhere to go.”',k:'Companion'},
-        hr:{t:'Napuštena',st:'Prateća knjiga',tag:'Pola milijuna godina daleko od kuće.',b:'Prije pola milijuna godina jedno se sunce ugasilo i jedna se civilizacija smrznula. Sada ekspedicija hoda ruševinama Vala, a jedna žena saznaje da je pet stotina tisuća godina izvan svog vremena i da joj nema kamo.',q:'„According to the analysis, you’re 500,000 years from the future and you have nowhere to go.“',k:'Prateća'}},
- {id:6,en:{t:'Sander: In the Shadow of the Stars',st:'Companion book',tag:'The war before the stations.',b:'Rain, mud, a lonely station on a hill. Sander’s war starts small, with a staff sergeant on watch, and grows through jungles, mines and plantations into something that ends with a map on a general’s desk: PROJECT “THREE STATIONS”.',q:'“It had been raining for days, though in spells.”',k:'Companion',isbn:'978-953-47428-9-1'},
-        hr:{t:'Sander: U sjeni zvijezda',st:'Prateća knjiga',tag:'Rat prije stanica.',b:'Kiša, blato, osamljena postaja na brdu. Sanderov rat počinje malo, s narednikom na straži, a preko džungli, rudnika i plantaža vodi do karte na generalovu stolu: PROJEKT „TRI STANICE“.',q:'„It had been raining for days, though in spells.“',k:'Prateća',isbn:'978-953-47428-9-1'}},
- {id:7,en:{t:'Book V',st:'In the works',tag:'Many years later.',b:'The story does not end at Book IV. Book V is being written and picks up many years after.',q:'',k:'Book V'},
-        hr:{t:'V. knjiga',st:'U izradi',tag:'Mnogo godina kasnije.',b:'Priča ne staje na četvrtoj knjizi. Peta se piše i nastavlja mnogo godina poslije.',q:'',k:'V. knjiga'}}
+        hr:{t:'Uljezi',st:'Roman',tag:'Primirje je najopasniji dio.',b:'Primirje sa Sedarima donosi nove zapovjednike na Aegis i tvrdoglavog istražitelja na Caleum. No Služba je iskrvarila, mir je tanak, a prava opasnost možda nije s druge strane granice.',q:'„Naya moved cautiously down the corridor, blaster in hand. The blue light meant some kind of environmental fault.“',k:'III. knjiga'}}
 ];
 const CAST=[
- {n:'Anya',c:'--b1',g:'A',en:'Arrives on Vesper for a three-year posting. Learns fast, sleeps little, does not quit.',hr:'Dolazi na Vesper na trogodišnju službu. Brzo uči, malo spava i ne odustaje.'},
- {n:'Naya',c:'--b3',g:'N',en:'Meets the unknown on Janus. Her story reaches half a million years into the past.',hr:'Na Janusu susreće nepoznato. Njezina priča seže pola milijuna godina u prošlost.'},
- {n:'Laura',c:'--b2',g:'L',en:'Takes command of Aegis and runs it with a firm hand, and her own agenda.',hr:'Preuzima zapovjedništvo nad Aegisom i vodi ga čvrstom rukom, s vlastitim planom.'},
- {n:'Jana',c:'--b4',g:'J',en:'Years on Aegis, a careful life, a past that has not finished with her.',hr:'Godine na Aegisu, oprezan život i prošlost koja još nije gotova s njom.'},
- {n:'Sander',c:'--b6',g:'S',en:'Soldier, officer, hunter. His war began long before the stations existed.',hr:'Vojnik, časnik, lovac. Njegov je rat počeo davno prije stanica.'}
+ {n:'Anya',c:'--b1',g:'A',en:'Arrives on Vesper for a three-year posting. Proud, impulsive, fast to learn, and the station is not on her side.',hr:'Dolazi na Vesper na trogodišnju službu. Ponosna, impulzivna, brzo uči, a postaja nije na njezinoj strani.'},
+ {n:'Naya',c:'--b3',g:'N',en:'Goes into the unknown on Janus and comes back to a war she did not choose.',hr:'Na Janusu ulazi u nepoznato i vraća se u rat koji nije birala.'},
+ {n:'Laura',c:'--b2',g:'L',en:'Arrives on Aegis to take command, and arrives in style.',hr:'Dolazi na Aegis preuzeti zapovjedništvo, i to u velikom stilu.'},
+ {n:'Jana',c:'--b4',g:'J',en:'Stationed on Aegis, with the uneasy feeling that someone is watching her.',hr:'Služi na Aegisu s nelagodnim osjećajem da je netko promatra.'}
 ];
 const PAGES=[
+ {id:1,tab:{en:'Three Stations',hr:'Tri stanice'},src:{en:'Book I, chapter 1: “Arrival at Vesper”',hr:'I. knjiga, 1. poglavlje: „Arrival at Vesper“'},
+  p:['Anya stepped onto the station while the landing bay was still bustling with activity. Several people, carrying official equipment and personal luggage, were boarding the shuttle she had just arrived on. They paid her little heed. A droid came racing frantically toward the shuttle, weaving left and right on its wheels, forcing her to stop in her tracks to avoid a collision. She rolled her eyes and moved on. This would be her home for the next three years—perhaps longer, but certainly no less, she decided.','But she wouldn’t be alone here. She had been assigned a technician named Frank—a man with five years of experience who had arrived three hours before her. It was time for introductions—and for making the chain of command clear. Anya was proud, impulsive, and overbearing. Frank wouldn’t be a problem for her. The station itself, however, might be.','Vesper was not a luxury station. Most of the base was buried deep beneath the copper-hued sands, shielded from lethal nighttime temperatures and freezing storms. Beneath the landing bay and antennas stretched living quarters, technical sectors, greenhouses bathed in artificial light, and corridors that, at night, sounded as if someone were breathing behind the walls.']},
  {id:3,tab:{en:'Enemies Within',hr:'Uljezi'},src:{en:'Book III, chapter 84: “Blue Corridor”',hr:'III. knjiga, 84. poglavlje: „Blue Corridor“'},
-  p:['Naya moved cautiously down the corridor, blaster in hand. The blue light meant some kind of environmental fault—temperature, gravity, steam, fog.','She found the intruder through a curtain of steam.','“Hands up, and turn around slowly. Now!” she ordered.','The intruder turned slowly, using the hostage as a shield. One hand was beneath her chin; the other held a blaster aimed just above her ear.','“Na-ya.” The voice was cold, as if he had been waiting years for her.']},
- {id:6,tab:{en:'Sander',hr:'Sander'},src:{en:'Sander: In the Shadow of the Stars, chapter 1: “The Station on the Hill”',hr:'Sander: U sjeni zvijezda, 1. poglavlje: „The Station on the Hill“'},
-  p:['It had been raining for days, though in spells. The streets were full of brown and yellow leaves, and the road, despite the breaks between showers, never had a chance to dry. It was the middle of fall and the branches were still thick with leaves. Five soldiers jumped down from the truck, and it drove on.','The wet road climbed gently to a barrier and a guardhouse. From there it was almost another two or three kilometers of winding dirt road around the hill to the top.','One of them, young, quiet and reserved, wore a staff sergeant’s insignia, but he was attending the military academy. The tape above his pocket read Sander. Here, with four others, he would guard the base for the next month.']},
- {id:5,tab:{en:'Abandoned',hr:'Napuštena'},src:{en:'Abandoned, chapter 1: “The Ruins of Val”',hr:'Napuštena, 1. poglavlje: „The Ruins of Val“'},
-  p:['The shuttle landed, and the expedition stepped out in their spacesuits. An icy wind was blowing, so they all went straight into the ruins. Because of the extreme temperatures, the shuttle shut its doors at once.','They went deeper and deeper into the old structure. Stalactites and icicles hung from the walls and ceiling. In places the ice was a meter thick. Soon they reached the chamber the probe had explored earlier.','“Where did you put my scanner, Anya?”','“In your thigh pocket, Mother.”','Naya took out the scanner and began examining the ancient structures and equipment. Everything was dead and covered with a layer of dust and a thin crust of frost.']}
+  p:['Naya moved cautiously down the corridor, blaster in hand. The blue light meant some kind of environmental fault—temperature, gravity, steam, fog.','She found the intruder through a curtain of steam.','“Hands up, and turn around slowly. Now!” she ordered.','The intruder turned slowly, using the hostage as a shield. One hand was beneath her chin; the other held a blaster aimed just above her ear.','“Na-ya.” The voice was cold, as if he had been waiting years for her.']}
 ];
-const TICK={en:['Three stations. One border.','A truce is not a peace.','The enemy is already inside.','Half a million years from home.','In the shadow of the stars.','Another world is waiting.'],
-            hr:['Tri stanice. Jedna granica.','Primirje nije mir.','Neprijatelj je već unutra.','Pola milijuna godina daleko od kuće.','U sjeni zvijezda.','Drugi svijet čeka.']};
+const TICK={en:['Three stations. One border.','A truce is not a peace.','The enemy is already inside.','Nobody comes back the same.'],
+            hr:['Tri stanice. Jedna granica.','Primirje nije mir.','Neprijatelj je već unutra.','Nitko se ne vrati isti.']};
 const T={
  en:{brand:'Daughters of the Stars',nav1:'The stations',nav2:'The books',nav3:'Read a page',nav4:'The cast',eyebrow:'A space-opera series by Tankred Kralj',h1:'Daughters of the Stars',
-  lead:'Three isolated stations on the edge of the Federation. A war with the Sedars. And the people who keep the lights on while the sky burns.',cta1:'Meet the books →',cta2:'Read a first page',f1:'books',f2:'stations',f3:'war',f4:'years',
+  lead:'Three isolated stations on the edge of the Federation. A war with the Sedars. And the people who keep the lights on while the sky burns.',cta1:'Meet the books →',cta2:'Read a first page',f1:'books',f2:'stations',f3:'war',f4:'truce',
   k1:'The setting',h2a:'Three stations. Three kinds of trouble.',introa:'The Three Stations Project put one outpost in each corner of a lonely border. None of them was built for a war, and all of them end up in the middle of one.',
   s1m:'Station I',s1:'A cold, run-down outpost where the first week feels like a list that never gets shorter. A new officer learns the station, and the station tests her back.',
   s2m:'Station II',s2:'A crew goes through a door they should have left closed and follows a signal into the unknown. What comes back is not entirely what went in.',
   s3m:'Station III',s3:'The command seat of the border, where a firm hand runs the place and a technician has the uneasy feeling that someone is watching her.',
-  k2:'The books',h2b:'Four novels. Two companion books. One long story.',introb:'Pick a cover. Each book has its own colour, its own corner of the war, and a first line worth stopping for.',
-  k3:'Where to start',h2c:'Three doors into the same war.',k4:'Read before you decide',h2d:'The opening pages.',introd:'Straight from the books. If the first page does not hook you, close the tab.',
+  k2:'The books',h2b:'Three novels. One long story.',introb:'Pick a cover. Each book has its own colour, its own corner of the war, and a first page worth stopping for.',
+  k4:'Read before you decide',h2d:'The opening pages.',introd:'Straight from the books. If the first page does not hook you, close the tab.',
   k5:'The cast',h2e:'People worth following into the dark.',k6:'Pass it on',h2f:'Know someone who misses real space opera?',
   closep:'These books have no marketing budget and no famous name behind them. They only have readers who tell other readers. If one of these covers got you, send the link on.',
   copy:'Copy the link',cta3:'Back to the books',foot:'Daughters of the Stars is written and published by Tankred Kralj, Osijek, Croatia.',
-  prev:'← Previous',next:'Next →',isbn:'ISBN',buy:'Get the book',read:'Read the opening',copied:'Link copied. Thank you.',copyfail:'Copy this address: ',
-  d1m:'The beginning',d1t:'Start with Book I',d1p:'Follow the story the way it unfolds, station by station.',d1g:'Open Three Stations →',
-  d2m:'The soldier',d2t:'Start with Sander',d2p:'A war story that happens before everything else, from a rainy hilltop to a map on a general’s desk.',d2g:'Open Sander →',
-  d3m:'The mystery',d3t:'Start with Abandoned',d3p:'A frozen civilization, a woman out of time, and ruins that remember more than they should.',d3g:'Open Abandoned →'},
+  prev:'← Previous',next:'Next →',isbn:'ISBN',buy:'Get the book',read:'Read the opening',copied:'Link copied. Thank you.',copyfail:'Copy this address: '},
  hr:{brand:'Kćeri zvijezda',nav1:'Stanice',nav2:'Knjige',nav3:'Pročitaj stranicu',nav4:'Likovi',eyebrow:'Svemirska saga Tankreda Kralja',h1:'Kćeri zvijezda',
-  lead:'Tri osamljene stanice na rubu Federacije. Rat sa Sedarima. I ljudi koji drže svjetla upaljenima dok nebo gori.',cta1:'Upoznaj knjige →',cta2:'Pročitaj prvu stranicu',f1:'knjiga',f2:'stanice',f3:'rat',f4:'godina',
+  lead:'Tri osamljene stanice na rubu Federacije. Rat sa Sedarima. I ljudi koji drže svjetla upaljenima dok nebo gori.',cta1:'Upoznaj knjige →',cta2:'Pročitaj prvu stranicu',f1:'knjiga',f2:'stanice',f3:'rat',f4:'primirje',
   k1:'Svijet',h2a:'Tri stanice. Tri vrste nevolje.',introa:'Projekt Tri stanice postavio je po jedan stup u svaki kut osamljene granice. Nijedna nije građena za rat, a sve su završile usred njega.',
   s1m:'Stanica I',s1:'Hladna, derutna postaja gdje prvi tjedan izgleda kao popis koji se nikad ne skraćuje. Nova časnica uči postaju, a postaja ispituje nju.',
   s2m:'Stanica II',s2:'Posada prolazi kroz vrata koja je trebalo ostaviti zatvorenima i slijedi signal u nepoznato. Ono što se vrati nije posve ono što je otišlo.',
   s3m:'Stanica III',s3:'Zapovjedno mjesto granice, gdje čvrsta ruka vodi postaju, a jedna tehničarka ima nelagodan osjećaj da je netko promatra.',
-  k2:'Knjige',h2b:'Četiri romana. Dvije prateće knjige. Jedna duga priča.',introb:'Odaberi naslovnicu. Svaka knjiga ima svoju boju, svoj kut rata i prvu rečenicu zbog koje vrijedi stati.',
-  k3:'Odakle krenuti',h2c:'Troja vrata u isti rat.',k4:'Pročitaj prije odluke',h2d:'Početne stranice.',introd:'Izravno iz knjiga. Ako te prva stranica ne uhvati, zatvori karticu. (Odlomci su na engleskom, jer su objavljena izdanja engleska.)',
+  k2:'Knjige',h2b:'Tri romana. Jedna duga priča.',introb:'Odaberi naslovnicu. Svaka knjiga ima svoju boju, svoj kut rata i prvu stranicu zbog koje vrijedi stati.',
+  k4:'Pročitaj prije odluke',h2d:'Početne stranice.',introd:'Izravno iz knjiga. Ako te prva stranica ne uhvati, zatvori karticu. (Odlomci su na engleskom, jer su objavljena izdanja engleska.)',
   k5:'Likovi',h2e:'Ljudi koje vrijedi pratiti u tamu.',k6:'Proslijedi dalje',h2f:'Znaš nekoga tko žudi za pravom svemirskom operom?',
   closep:'Ove knjige nemaju marketinški proračun ni poznato ime iza sebe. Imaju samo čitatelje koji pričaju drugim čitateljima. Ako te je neka naslovnica uhvatila, pošalji link dalje.',
   copy:'Kopiraj link',cta3:'Natrag na knjige',foot:'Kćeri zvijezda piše i izdaje Tankred Kralj, Osijek, Hrvatska.',
-  prev:'← Prethodna',next:'Sljedeća →',isbn:'ISBN',buy:'Nabavi knjigu',read:'Pročitaj početak',copied:'Link kopiran. Hvala ti.',copyfail:'Kopiraj ovu adresu: ',
-  d1m:'Početak',d1t:'Kreni od I. knjige',d1p:'Prati priču redom kojim se odvija, stanicu po stanicu.',d1g:'Otvori Tri stanice →',
-  d2m:'Vojnik',d2t:'Kreni sa Sanderom',d2p:'Ratna priča koja se događa prije svega ostalog, od kišovitog brda do karte na generalovu stolu.',d2g:'Otvori Sandera →',
-  d3m:'Misterij',d3t:'Kreni s Napuštenom',d3p:'Smrznuta civilizacija, žena izvan svog vremena i ruševine koje pamte više nego što bi smjele.',d3g:'Otvori Napuštenu →'}
+  prev:'← Prethodna',next:'Sljedeća →',isbn:'ISBN',buy:'Nabavi knjigu',read:'Pročitaj početak',copied:'Link kopiran. Hvala ti.',copyfail:'Kopiraj ovu adresu: '}
 };
 const $=s=>document.querySelector(s);
 const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -408,11 +385,7 @@ function frame(id,c1,c2,art,lines,sub,small){
 const COVER={
  1:()=>frame(1,'#0b2a66','#050818',`<circle cx="200" cy="440" r="230" fill="#1d5fc4" opacity=".28"/><g stroke-width="1.5" stroke-dasharray="3 6" fill="none"><line x1="200" y1="120" x2="100" y2="270" stroke="#7fc0ff"/><line x1="200" y1="120" x2="300" y2="270" stroke="#7fc0ff"/><line x1="100" y1="270" x2="300" y2="270" stroke="#7fc0ff"/></g>`+[[200,120],[100,270],[300,270]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="34" fill="#6fb0ff" opacity=".22"/><circle cx="${x}" cy="${y}" r="16" fill="#6fb0ff" opacity=".35"/><ellipse cx="${x}" cy="${y}" rx="26" ry="7" fill="none" stroke="#bfe0ff" stroke-width="1.4" transform="rotate(-16 ${x} ${y})"/><rect x="${x-6}" y="${y-6}" width="12" height="12" rx="2.5" fill="#050818" stroke="#fff" stroke-width="2"/>`).join(''),['THREE','STATIONS'],'','DAUGHTERS OF THE STARS · I'),
  2:()=>frame(2,'#5a1a06','#0a0512',`<circle cx="200" cy="215" r="150" fill="#ff7a2f" opacity=".14"/>`+[[0,62],[78,142],[158,218],[236,300],[318,356]].map(([a,b],i)=>{const m=(a+b)/2*Math.PI/180,d=(i%2?9:-5);return `<path d="${arc(200+Math.cos(m)*d,215+Math.sin(m)*d,108,a,b)}" fill="none" stroke="${i%2?'#ff9a5c':'#ffc27a'}" stroke-width="${i%2?12:16}" stroke-linecap="butt"/>`}).join('')+`<path d="M150 285L245 140" stroke="#fff3d6" stroke-width="3" stroke-linecap="round"/><path d="M150 285L245 140" stroke="#ffb06a" stroke-width="12" opacity=".35" stroke-linecap="round"/>`+Array.from({length:22},(_,i)=>{const r=rng(i*13+5);return `<circle cx="${(180+r()*80).toFixed(0)}" cy="${(130+r()*160).toFixed(0)}" r="${(r()*2.2+.6).toFixed(1)}" fill="#ffd9a0"/>`}).join(''),['LOST,','FOUND &','FORGED'],'','DAUGHTERS OF THE STARS · II'),
- 3:()=>frame(3,'#06322a','#050816',`<defs><clipPath id="up3"><polygon points="0,0 400,0 400,60 0,330"/></clipPath><clipPath id="dn3"><polygon points="0,330 400,60 400,420 0,420"/></clipPath><radialGradient id="pl3" cx=".35" cy=".3"><stop offset="0" stop-color="#7ff2c8"/><stop offset=".5" stop-color="#14946a"/><stop offset="1" stop-color="#05261f"/></radialGradient></defs><g clip-path="url(#up3)" transform="translate(-9 -7)"><circle cx="200" cy="205" r="112" fill="url(#pl3)"/></g><g clip-path="url(#dn3)" transform="translate(9 7)"><circle cx="200" cy="205" r="112" fill="url(#pl3)"/></g><path d="M80 262L322 135" stroke="#eafff7" stroke-width="2.4"/><path d="M80 262L322 135" stroke="#4fe3b3" stroke-width="14" opacity=".28"/><circle cx="200" cy="198" r="9" fill="#fff"/><circle cx="200" cy="198" r="26" fill="#ff7fb0" opacity=".28"/>`,['ENEMIES','WITHIN'],'','DAUGHTERS OF THE STARS · III'),
- 4:()=>frame(4,'#4a0f3d','#070618',`<ellipse cx="200" cy="230" rx="215" ry="46" fill="none" stroke="#ffb3d1" stroke-width="3" opacity=".35" transform="rotate(-20 200 230)"/><circle cx="270" cy="270" r="136" fill="#cf4f84"/><circle cx="270" cy="270" r="136" fill="url(#sh4)"/><defs><radialGradient id="sh4" cx=".28" cy=".25"><stop offset="0" stop-color="#ffd0e2" stop-opacity=".9"/><stop offset=".45" stop-color="#cf4f84" stop-opacity="0"/><stop offset="1" stop-color="#05030f" stop-opacity=".85"/></radialGradient></defs><ellipse cx="200" cy="230" rx="215" ry="46" fill="none" stroke="#ffd0e2" stroke-width="5" stroke-dasharray="240 600" stroke-dashoffset="-420" opacity=".85" transform="rotate(-20 200 230)"/><ellipse cx="92" cy="168" rx="30" ry="52" fill="#00e0ff" opacity=".18"/><ellipse cx="92" cy="168" rx="22" ry="42" fill="#06142a" stroke="#c9f6ff" stroke-width="3"/><circle cx="92" cy="176" r="2" fill="#fff"/><circle cx="86" cy="156" r="1.4" fill="#9ff"/><circle cx="98" cy="188" r="1.6" fill="#fff"/>`,['THE OTHER','WORLD'],'','DAUGHTERS OF THE STARS · IV'),
- 5:()=>frame(5,'#0b3a44','#040a12',`<circle cx="270" cy="120" r="70" fill="#bff3ff" opacity=".10"/><circle cx="270" cy="120" r="34" fill="#bff3ff" opacity=".2"/><circle cx="270" cy="120" r="10" fill="#fff"/><path d="M270 60V180M210 120H330" stroke="#dff9ff" stroke-width="1.2" opacity=".6"/><g fill="#020a10"><path d="M0 400V300l30-10 8-70 26 6 4 74 30-20 18 36 26-20 6 40 34-62 22 12 12-46 28 4 10 60 36-30 18 60 44 10 20 50 40-18 24-60 24 20V400z" transform="translate(0 -60)"/><path d="M60 340l6-90 28-8 8 98zM250 350l14-120 30 6 4 114z"/></g><path d="M62 252l-10 -22 22-4zM262 230l-8-26 26 2z" fill="#9fe7f5" opacity=".5"/><g fill="#9fe7f5" opacity=".75"><circle cx="150" cy="330" r="3"/><rect x="147.5" y="333" width="5" height="12" rx="2"/><circle cx="166" cy="332" r="2.6"/><rect x="163.8" y="334.6" width="4.4" height="10" rx="2"/></g>`,['ABANDONED'],'','DAUGHTERS OF THE STARS · COMPANION'),
- 6:()=>frame(6,'#4a1d09','#0a0608',`<circle cx="262" cy="150" r="108" fill="#ff9a4a" opacity=".13"/><circle cx="262" cy="150" r="64" fill="#ffb26a" opacity=".25"/><circle cx="262" cy="150" r="38" fill="#fff0d4"/>`+Array.from({length:12},(_,i)=>{const a=i*30*Math.PI/180;return `<line x1="${(262+Math.cos(a)*46).toFixed(0)}" y1="${(150+Math.sin(a)*46).toFixed(0)}" x2="${(262+Math.cos(a)*(i%2?66:90)).toFixed(0)}" y2="${(150+Math.sin(a)*(i%2?66:90)).toFixed(0)}" stroke="#ffd29a" stroke-width="2" opacity=".55"/>`}).join('')+Array.from({length:46},(_,i)=>{const r=rng(i*7+2);const x=r()*420-10,y=r()*380;return `<line x1="${x.toFixed(0)}" y1="${y.toFixed(0)}" x2="${(x-6).toFixed(0)}" y2="${(y+16).toFixed(0)}" stroke="#cfd8ff" stroke-width=".9" opacity=".22"/>`}).join('')+`<path d="M0 380L60 330 120 345 200 290 290 330 360 300 400 320V420H0z" fill="#07050a"/><path d="M196 292L180 300 150 380 190 380z" fill="#000" opacity=".0"/><polygon points="200,291 188,295 -10,420 70,420" fill="#000" opacity=".55"/><g fill="#000"><circle cx="200" cy="273" r="5"/><path d="M194 279h12l2 18h-6l-1 -8-1 8h-6z"/></g>`,['SANDER'],'In the Shadow of the Stars','DAUGHTERS OF THE STARS · COMPANION'),
- 7:()=>frame(7,'#2a1d05','#05050e',`<circle cx="200" cy="205" r="150" fill="#ffcf6b" opacity=".08"/><circle cx="200" cy="205" r="104" fill="none" stroke="#ffcf6b" stroke-width="2" opacity=".5"/><circle cx="200" cy="205" r="84" fill="#ffd98a" opacity=".92"/><circle cx="224" cy="190" r="86" fill="#07060f"/><circle cx="200" cy="205" r="86" fill="none" stroke="#fff3d0" stroke-width="3" opacity=".9" stroke-dasharray="120 500" stroke-dashoffset="-260"/>`,['BOOK V'],'In the works','DAUGHTERS OF THE STARS · V')
+ 3:()=>frame(3,'#06322a','#050816',`<defs><clipPath id="up3"><polygon points="0,0 400,0 400,60 0,330"/></clipPath><clipPath id="dn3"><polygon points="0,330 400,60 400,420 0,420"/></clipPath><radialGradient id="pl3" cx=".35" cy=".3"><stop offset="0" stop-color="#7ff2c8"/><stop offset=".5" stop-color="#14946a"/><stop offset="1" stop-color="#05261f"/></radialGradient></defs><g clip-path="url(#up3)" transform="translate(-9 -7)"><circle cx="200" cy="205" r="112" fill="url(#pl3)"/></g><g clip-path="url(#dn3)" transform="translate(9 7)"><circle cx="200" cy="205" r="112" fill="url(#pl3)"/></g><path d="M80 262L322 135" stroke="#eafff7" stroke-width="2.4"/><path d="M80 262L322 135" stroke="#4fe3b3" stroke-width="14" opacity=".28"/><circle cx="200" cy="198" r="9" fill="#fff"/><circle cx="200" cy="198" r="26" fill="#ff7fb0" opacity=".28"/>`,['ENEMIES','WITHIN'],'','DAUGHTERS OF THE STARS · III')
 };
 function coverSVG(id){return COVER[id]()}
 
@@ -443,13 +416,8 @@ function renderDetail(){
   tilt();
 }
 function go(d){cur=(cur+d+BOOKS.length)%BOOKS.length;renderDetail();renderThumbs()}
-function renderDoors(){
-  const t=T[lang],d=[{k:'d1',id:1},{k:'d2',id:6},{k:'d3',id:5}];
-  $('#doors').innerHTML=d.map(x=>`<button class="door" style="--c:var(${ACC[x.id]})" data-id="${x.id}"><div class="mono">${t[x.k+'m']}</div><h3>${t[x.k+'t']}</h3><p>${t[x.k+'p']}</p><div class="go">${t[x.k+'g']}</div></button>`).join('');
-  document.querySelectorAll('.door').forEach(b=>b.onclick=()=>{cur=BOOKS.findIndex(x=>x.id==b.dataset.id);renderDetail();renderThumbs();$('#series').scrollIntoView({behavior:RM?'auto':'smooth'})});
-}
 function renderPages(){
-  const tb=$('#tabs');tb.innerHTML=PAGES.map((p,i)=>`<button role="tab" aria-selected="${i===pageIdx}" data-i="${i}">${p.tab[lang]}</button>`).join('');
+  const tb=$('#tabs');tb.style.display=PAGES.length>1?'flex':'none';tb.innerHTML=PAGES.map((p,i)=>`<button role="tab" aria-selected="${i===pageIdx}" data-i="${i}">${p.tab[lang]}</button>`).join('');
   tb.querySelectorAll('button').forEach(b=>b.onclick=()=>{pageIdx=+b.dataset.i;renderPages()});
   const p=PAGES[pageIdx];
   $('#pageBody').innerHTML=p.p.map(x=>`<p>${x}</p>`).join('')+`<div class="src">${p.src[lang]}</div>`;
@@ -471,7 +439,7 @@ function applyLang(){
   document.querySelectorAll('[data-t]').forEach(e=>{if(t[e.dataset.t]!==undefined)e.textContent=t[e.dataset.t]});
   $('#langEN').setAttribute('aria-pressed',lang==='en');$('#langHR').setAttribute('aria-pressed',lang==='hr');
   document.title=lang==='hr'?'Kćeri zvijezda':'Daughters of the Stars';
-  renderThumbs();renderDetail();renderDoors();renderPages();renderCast();renderTicker();renderLinks();
+  renderThumbs();renderDetail();renderPages();renderCast();renderTicker();renderLinks();
 }
 $('#langEN').onclick=()=>{lang='en';try{localStorage.setItem('dots-lang',lang)}catch(e){}applyLang()};
 $('#langHR').onclick=()=>{lang='hr';try{localStorage.setItem('dots-lang',lang)}catch(e){}applyLang()};

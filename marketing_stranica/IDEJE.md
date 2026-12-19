@@ -3,6 +3,7 @@
 Ovo je trajna bilješka za buduće sesije. Redoslijed rada: **prvo riješiti početnu stranicu**, tek onda ideju ispod.
 
 ## Stanje (19. 12.)
+- Na stranici su zasad samo knjige I.–III. Knjige IV., V., Abandoned i Sander namjerno su uklonjene (zbog spoilera i da ne zbunjuju); dodati kasnije po nalogu autora.
 - Prva verzija početne stranice: `daughters_of_the_stars.html` (EN/HR, tamna i svijetla tema). Naslovnice su generirana SVG grafika, ne prave naslovnice.
 - Čeka se od autora: slike (~10; planeti i likovi), koje su 2 knjige već izašle, linkovi za kupnju, odobrenje opisa knjiga i likova.
 - Statusi knjiga zasad su neutralni („Novel“, „Companion“). Kad se zna koje su dvije izašle, označiti ih „Out now“.
