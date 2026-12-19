@@ -27,6 +27,8 @@ Zamisao:
 - Tablica prisutnosti: lik, lokacija, od (t), do (t), izvor (knjiga i poglavlje). Može se izvesti iz `timeline_raw.csv` (stupci `likovi`, `t_mjeseci`, poglavlja) uz ručnu provjeru.
 - Pazi na spoilere: stranica je marketinška, pa možda skriti kasnija zbivanja ili prikazati samo do odabrane knjige.
 
+- Gumbi „Available on Amazon“ (hero, polica za I. i II., završni dio, podnožje) trenutno otvaraju Amazonovo pretraživanje po naslovu. Pravi linkovi upisuju se u `LINKS` na vrhu skripte ({1:'https://…',2:'https://…'}); `AMZ(id)` ih tada koristi umjesto pretrage.
+
 ## Karta sustava (stranica)
 - Autorova velika karta (slika 14.webp u sesiji: Veridia, Vesper, Janus, Caleum, Merod, Orbus, Saret, Wellos, Aegis/Krios, Vaelis, Kalem, Neraxus, Aetherna/Raxen, Ger/Archeron, Zimyet, Tessok/Imrel/Ovaru…) sadrži spoilere. Na javnoj stranici je izrezak samo s četiri svijeta: Veridia, Vesper, Janus i Aegis (orbitalna stanica iznad planeta Krios), s pravim relativnim položajima s autorove karte, ali u mom crtežu.
 - Putovanja iz I. knjige: Vesper je 2 h od Veridije; jurišna flota od Vespera do Janusa 6–8 h. Udaljenosti nisu u mjerilu.

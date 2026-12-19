@@ -252,8 +252,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-bet
       <h1><span data-t="h1">Daughters of the Stars</span></h1>
       <p class="lead" data-t="lead">Three isolated stations on the edge of the Federation. A war with the Sedars. And the people who keep the lights on while the sky burns.</p>
       <div class="cta">
-        <a class="btn primary" href="#series" data-t="cta1">Meet the books →</a>
-        <a class="btn" href="#pages" data-t="cta2">Read a first page</a>
+        <a class="btn primary" id="heroAmz" href="#" target="_blank" rel="noopener" data-t="amz">Available on Amazon</a>
+        <a class="btn" href="#series" data-t="cta1">Meet the books →</a>
       </div>
       <div class="facts mono">
         <span><b data-count="3">3</b><i style="font-style:normal" data-t="f1">books</i></span>
@@ -350,7 +350,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-bet
   <h2 data-t="h2f">Know someone who misses real space opera?</h2>
   <p data-t="closep">These books have no marketing budget and no famous name behind them. They only have readers who tell other readers. If one of these covers got you, send the link on.</p>
   <div class="cta">
-    <button class="btn primary" id="copyBtn" data-t="copy">Copy the link</button>
+    <a class="btn primary" id="closeAmz" href="#" target="_blank" rel="noopener" data-t="amz">Available on Amazon</a>
+    <button class="btn" id="copyBtn" data-t="copy">Copy the link</button>
     <a class="btn" href="#series" data-t="cta3">Back to the books</a>
   </div>
   <div class="copied" id="copied" role="status"></div>
@@ -364,7 +365,9 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-bet
 
 <script>
 /* ---- Fill these in when you have them: a store link per book id (1,2,3,4,5,6). Buttons appear automatically. ---- */
-const LINKS={};  /* e.g. {1:'https://…', 6:'https://…'} */
+const LINKS={};
+/* Until direct product links are added to LINKS, the Amazon buttons open an Amazon search for the title. */
+const AMZ=id=>LINKS[id]||('https://www.amazon.com/s?k='+encodeURIComponent('Tankred Kralj '+({1:'Three Stations',2:'Lost, Found & Forged'}[id]||'Daughters of the Stars')));  /* e.g. {1:'https://…', 6:'https://…'} */
 
 const ACC={1:'--b1',2:'--b2',3:'--b3',4:'--b4',5:'--b5',6:'--b6',7:'--b7'};
 const BOOKS=[
@@ -401,7 +404,7 @@ const T={
   cv:'Vesper · Anya & Frank',cj:'Janus · Naya & Adrian',ca:'Aegis · Jana & David',mv:'home world',ms:'twin suns · hub of the chain',mj:'on the front line',ma:'orbital station above Krios',r1:'≈ 2 h by ship',r2:'6–8 h · assault fleet',mg:'gas giant',mapnote:'Schematic. Travel times come from the book; distances are not to scale.',k5:'The cast',h2e:'People worth following into the dark.',k6:'Pass it on',h2f:'Know someone who misses real space opera?',
   closep:'These books have no marketing budget and no famous name behind them. They only have readers who tell other readers. If one of these covers got you, send the link on.',
   copy:'Copy the link',cta3:'Back to the books',foot:'Daughters of the Stars is written and published by Tankred Kralj, Osijek, Croatia.',
-  prev:'← Previous',next:'Next →',isbn:'ISBN',buy:'Get the book',read:'Read the opening',first:'Start with Book I',copied:'Link copied. Thank you.',copyfail:'Copy this address: '},
+  prev:'← Previous',next:'Next →',isbn:'ISBN',buy:'Available on Amazon',amz:'Available on Amazon',read:'Read the opening',first:'Start with Book I',copied:'Link copied. Thank you.',copyfail:'Copy this address: '},
  hr:{brand:'Kćeri zvijezda',nav1:'Stanice',nav2:'Knjige',nav3:'Pročitaj stranicu',nav4:'Likovi',eyebrow:'Svemirska saga Tankreda Kralja',h1:'Kćeri zvijezda',
   lead:'Tri osamljene stanice na rubu Federacije. Rat sa Sedarima. I ljudi koji drže svjetla upaljenima dok nebo gori.',cta1:'Upoznaj knjige →',cta2:'Pročitaj prvu stranicu',f1:'knjiga',f2:'stanice',f3:'priča',f4:'primirje',
   k1:'Svijet',h2a:'Tri stanice. Tri vrste nevolje.',introa:'Projekt Tri stanice postavio je po jedan stup u svaki kut osamljene granice. Nijedna nije građena za rat, a sve su završile usred njega.',
@@ -413,7 +416,7 @@ const T={
   cv:'Vesper · Anja i Frank',cj:'Janus · Naja i Adrian',ca:'Aegis · Jana i David',mv:'matični svijet',ms:'dva sunca · čvorište lanca',mj:'prva crta bojišnice',ma:'orbitalna stanica iznad Kriosa',r1:'≈ 2 h brodom',r2:'6–8 h · jurišna flota',mg:'plinoviti div',mapnote:'Shema. Vremena putovanja su iz knjige; udaljenosti nisu u mjerilu.',k5:'Likovi',h2e:'Ljudi koje vrijedi pratiti u tamu.',k6:'Proslijedi dalje',h2f:'Znaš nekoga tko žudi za pravom svemirskom operom?',
   closep:'Ove knjige nemaju marketinški proračun ni poznato ime iza sebe. Imaju samo čitatelje koji pričaju drugim čitateljima. Ako te je neka naslovnica uhvatila, pošalji link dalje.',
   copy:'Kopiraj link',cta3:'Natrag na knjige',foot:'Kćeri zvijezda piše i izdaje Tankred Kralj, Osijek, Hrvatska.',
-  prev:'← Prethodna',next:'Sljedeća →',isbn:'ISBN',buy:'Nabavi knjigu',read:'Pročitaj početak',first:'Kreni od I. knjige',copied:'Link kopiran. Hvala ti.',copyfail:'Kopiraj ovu adresu: '}
+  prev:'← Prethodna',next:'Sljedeća →',isbn:'ISBN',buy:'Dostupno na Amazonu',amz:'Dostupno na Amazonu',read:'Pročitaj početak',first:'Kreni od I. knjige',copied:'Link kopiran. Hvala ti.',copyfail:'Kopiraj ovu adresu: '}
 };
 const $=s=>document.querySelector(s);
 const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -461,7 +464,7 @@ function renderDetail(){
   const det=$('#detail');setAccent(det,b.id);
   $('#bigCover').innerHTML=coverSVG(b.id);$('#bigCover').style.setProperty('--glow',`var(${ACC[b.id]})`);
   const other=lang==='en'?BOOKS.find(x=>x.id===b.id).hr.t:BOOKS.find(x=>x.id===b.id).en.t;
-  const link=LINKS[b.id]?`<a class="btn primary" style="color:#1b1200;margin-top:6px" href="${LINKS[b.id]}" target="_blank" rel="noopener">${t.buy}</a>`:'';
+  const url=b.id<3?AMZ(b.id):LINKS[b.id];const link=url?`<a class="btn primary" style="color:#1b1200;margin-top:6px" href="${url}" target="_blank" rel="noopener">${t.buy}</a>`:'';
   const pg=PAGES.find(p=>p.id===b.id);
   const lk=L.locked;const rd=lk?`<button class="btn" style="color:var(--fg);border-color:var(--line);margin-top:6px" data-first="1">${t.first}</button>`:pg?`<button class="btn" style="color:var(--fg);border-color:var(--line);margin-top:6px" data-open="${b.id}">${t.read}</button>`:'';
   $('#info').innerHTML=`<div class="meta"><span class="mono pill ${b.id<3?'on':''}">${L.st}</span><span class="mono" style="color:var(--muted)">${L.k}</span></div>
@@ -492,7 +495,8 @@ function renderTicker(){
   $('#tickerRow').innerHTML=h+h;
 }
 function renderLinks(){
-  const items=BOOKS.filter(b=>LINKS[b.id]).map(b=>`<a href="${LINKS[b.id]}" target="_blank" rel="noopener">${b[lang].t}</a>`);
+  $('#heroAmz').href=AMZ(1);$('#closeAmz').href=AMZ(1);
+  const items=BOOKS.filter(b=>b.id<3||LINKS[b.id]).map(b=>`<a href="${b.id<3?AMZ(b.id):LINKS[b.id]}" target="_blank" rel="noopener">${b[lang].t}</a>`);
   $('#links').innerHTML=items.join('');
 }
 function applyLang(){
