@@ -533,7 +533,7 @@ function setAccent(el,id){el.style.setProperty('--c',`var(${ACC[id]})`)}
 function renderThumbs(){
   const th=$('#thumbs');th.innerHTML='';
   BOOKS.forEach((b,i)=>{const btn=document.createElement('button');btn.setAttribute('aria-pressed',i===cur);btn.setAttribute('aria-label',b[lang].t);btn.innerHTML=`<span class="tc">${coverSVG(b.id)}</span>`;btn.onclick=()=>{cur=i;renderDetail();renderThumbs();};th.appendChild(btn)});
-  const on=th.querySelector('[aria-pressed="true"]');if(on&&!RM)on.scrollIntoView({block:'nearest',inline:'center',behavior:'smooth'});
+  const on=th.querySelector('[aria-pressed="true"]');if(on&&th.scrollWidth>th.clientWidth)th.scrollTo({left:on.offsetLeft-(th.clientWidth-on.offsetWidth)/2,behavior:RM?'auto':'smooth'});
 }
 function renderDetail(){
   const b=bk(),L=b[lang],t=T[lang];
