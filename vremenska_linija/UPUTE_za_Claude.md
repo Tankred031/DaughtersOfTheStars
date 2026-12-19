@@ -1,0 +1,36 @@
+# Upute za pokretanje (zalijepiti prije zadatka)
+
+```
+Koristi SAMO najnovije datoteke:
+- 3_Uljezi_HR_FINAL_2026-11-18_boja_imena.docx
+- Part_4_The_Other_World_EN_2026-12-01_cisto.md (IV, engleska verzija; brojevi 124–181)
+- Nove Kronike_2026-11-22_sinkornizacija.docx (18 poglavlja + naslovi 19–24)
+- Abandoned_paperback_5.5x8.5.pdf (Napuštena, završeno izdanje, 38 poglavlja)
+- Sander_In_the_Shadow_of_the_Stars_paperback_5.5x8.5.pdf (Sanderova priča, završeno izdanje, 28 poglavlja)
+(I. i II. dio: zadnje poslane verzije.) Ako u mapi postoje starije kopije, ignoriraj ih.
+
+I.–III. dio su zaključani i objavljeni: koristi ih samo kao sidra. Sudare rješavaj u
+IV., V., Napuštenoj ili Kronikama. Ako je sudar moguće riješiti samo u I.–III.,
+označi ga KRITIČNO.
+
+ZATVORENO – ne prijavljuj ponovno:
+- Zerunova ruka: gubi je u Kronikama 8 (Atentat, Alvaro). U IV 130 i Kronikama 6 ruka
+  se ne spominje. U Kronikama 10 (Sylys) K3REV9EL mijenja staru protezu novom.
+- Tekla: "otišao prije dvije godine" znači iz Tulukova tima, ne iz službe.
+  Aktivan je u IV 144, 149 i Kronikama 15.
+- IV 132 (EN) = Kronike 6; U EN IV suđenja više nema; Jana se vraća u IV 147 (~t0+74,3) = Kronike 12
+- (stari broj: IV 130 =) Kronike 6 (napad na S-14), "Šest godina ranije", ~t0+0,5 mj.
+- Napad na Vesper postoji u I. dijelu (isti dan kao napad na Janus).
+- Sylys je između misija u laboratoriju K3REV9EL-a; s Teklom ide na zadatke (IV 149).
+- Kronike 22. 11.: K7 „Jednu brišem, drugu pišem“ je uklonjen (S30 riješen); K7 Zarobljenica = III 121 (Saret); K19, K22–K24 su samo naslovi; K21 ~t0+227.
+- Napuštena 38: trajanje kapsula (20–30 tisuća god.) ↔ Sandra ~500 000 god. spavanja (S34/E10) je zatvoreno po tvom nalogu.
+- Suđenje Zerunu (S29, Kronike 6 ↔ III 105): riješeno po tvom nalogu.
+- Kronike su pisane iz sedarske perspektive: što Sedari ne vide, ne piše se.
+- Najina trudnoća u IV 161 i IV 170–173 su dvije različite trudnoće.
+- Janus je u sustavu Caleuma, ne Vaelisa.
+- U III (18. 11.) nema suđenja: Martin zaključuje da je žrtva Zerunov klon (III 105).
+```
+
+
+## Marketinška stranica
+Bilješke i ideje (uključujući kartu svemira s točkicama likova kroz vrijeme) su u `marketing_stranica/IDEJE.md`. Prvo treba dovršiti početnu stranicu.

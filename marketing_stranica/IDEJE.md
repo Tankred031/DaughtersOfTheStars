@@ -1,0 +1,24 @@
+# Marketinška stranica „Kćeri zvijezda“: bilješke i ideje
+
+Ovo je trajna bilješka za buduće sesije. Redoslijed rada: **prvo riješiti početnu stranicu**, tek onda ideju ispod.
+
+## Stanje (19. 12.)
+- Prva verzija početne stranice: `daughters_of_the_stars.html` (EN/HR, tamna i svijetla tema). Naslovnice su generirana SVG grafika, ne prave naslovnice.
+- Čeka se od autora: slike (~10; planeti i likovi), koje su 2 knjige već izašle, linkovi za kupnju, odobrenje opisa knjiga i likova.
+- Statusi knjiga zasad su neutralni („Novel“, „Companion“). Kad se zna koje su dvije izašle, označiti ih „Out now“.
+- U `LINKS` na vrhu skripte upisuju se linkovi za kupnju po knjizi (1–6); gumbi se pojave sami.
+
+## Ideja za zasebnu stranicu: karta svemira + vremenski tok + likovi kao točkice
+Autor kaže: ima kartu svemira, a vremenski tok već imamo (`vremenska_linija/`).
+
+Zamisao:
+1. **Karta svemira** kao podloga (autor je ima, treba je priložiti).
+2. **Vremenski tok** (os vremena, t0 = III 86) kao klizač/traka ispod ili uz kartu.
+3. **Likovi kao točkice** na planetima/stanicama. Pomicanjem kroz vrijeme točkice se pojavljuju i nestaju, a ako lik putuje prateći radnju, točkica se seli s planeta na planet (npr. Naya: Janus → Caleum → Aegis…).
+4. Treba definirati **tko je na kojem planetu i kad se pali i gasi** (od kada do kada je lik na kojoj lokaciji).
+5. **Opseg u početku:** samo I. knjiga, pa II. knjiga, ne dalje (da se ne ide previše naprijed). Ostale knjige dodajemo poslije, jednu po jednu.
+
+Što će trebati kad se do toga dođe:
+- Slika karte svemira + koordinate stanica i planeta (Janus, Vesper, Aegis, Caleum, Veridija, Vaelis, Saret, Neraxos…).
+- Tablica prisutnosti: lik, lokacija, od (t), do (t), izvor (knjiga i poglavlje). Može se izvesti iz `timeline_raw.csv` (stupci `likovi`, `t_mjeseci`, poglavlja) uz ručnu provjeru.
+- Pazi na spoilere: stranica je marketinška, pa možda skriti kasnija zbivanja ili prikazati samo do odabrane knjige.
