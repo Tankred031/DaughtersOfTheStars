@@ -91,13 +91,14 @@ h2{font-size:clamp(1.7rem,4vw,2.9rem);max-width:18em}
 .duo{position:relative;height:clamp(320px,44vw,520px);display:grid;place-items:center}
 .dcov{position:absolute;width:clamp(120px,15vw,200px);padding:0;border:0;background:none;cursor:pointer;border-radius:6px 12px 12px 6px;box-shadow:0 30px 70px -20px rgba(0,0,0,.8),0 0 90px -25px var(--g);transition:transform .35s cubic-bezier(.2,.7,.2,1)}
 .dcov:focus-visible{outline:2px solid #ffb547;outline-offset:4px}
+.dcov.top{z-index:3!important}
 .dcov img{display:block;width:100%;height:auto;border-radius:inherit}
 .dcov.d1{--g:#4c9bff;left:50%;z-index:1;transform:translateX(-128%) translateY(14px) rotate(-8deg)}
 .dcov.d2{--g:#6fb0ff;left:50%;z-index:2;transform:translateX(-50%) translateY(-12px) rotate(-1deg)}
 .dcov.d3{--g:#ff9a5c;left:50%;z-index:1;transform:translateX(28%) translateY(26px) rotate(7deg)}
-@media (hover:hover) and (pointer:fine){.dcov.d1:hover{z-index:4;transform:translateX(-124%) translateY(0) rotate(-5deg) scale(1.06)}}
-@media (hover:hover) and (pointer:fine){.dcov.d2:hover{z-index:4;transform:translateX(-50%) translateY(-22px) rotate(0) scale(1.06)}}
-@media (hover:hover) and (pointer:fine){.dcov.d3:hover{z-index:4;transform:translateX(24%) translateY(12px) rotate(4deg) scale(1.06)}}
+@media (hover:hover) and (pointer:fine){.dcov.d1:hover{z-index:4!important;transform:translateX(-124%) translateY(0) rotate(-5deg) scale(1.06)}}
+@media (hover:hover) and (pointer:fine){.dcov.d2:hover{z-index:4!important;transform:translateX(-50%) translateY(-22px) rotate(0) scale(1.06)}}
+@media (hover:hover) and (pointer:fine){.dcov.d3:hover{z-index:4!important;transform:translateX(24%) translateY(12px) rotate(4deg) scale(1.06)}}
 @media (max-width:860px){.duo{height:340px}}
 .sthead{max-width:46em}
 .tri article{padding:0}
@@ -335,7 +336,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-bet
     </div>
     <div class="duo rise" style="animation-delay:.15s">
       <button class="dcov d1" data-pick="1" aria-label="Three Stations, Book One"><img src="img/cover1.webp" alt="Three Stations, Book One cover" width="720" height="1125"></button>
-      <button class="dcov d2" data-pick="2" aria-label="Lost, Found and Forged, Book Two"><img src="img/cover2.webp" alt="Lost, Found and Forged, Book Two cover" width="720" height="1125"></button>
+      <button class="dcov d2 top" data-pick="2" aria-label="Lost, Found and Forged, Book Two"><img src="img/cover2.webp" alt="Lost, Found and Forged, Book Two cover" width="720" height="1125"></button>
       <button class="dcov d3" data-pick="3" aria-label="Enemies Within, Book Three"><img src="img/cover3.webp" alt="Enemies Within, Book Three cover" width="720" height="1125"></button>
     </div>
   </div>
@@ -801,7 +802,10 @@ function renderFollow(){
   $('#fprev').setAttribute('aria-label',lang==='hr'?'Prethodna knjiga':'Previous book');$('#fnext').setAttribute('aria-label',lang==='hr'?'Sljedeća knjiga':'Next book');
   F_INST.forEach(f=>f.render());
 }
-document.querySelector('.duo').addEventListener('pointerleave',()=>{const a=document.activeElement;if(a&&a.classList&&a.classList.contains('dcov'))a.blur()});
+(function(){const duo=document.querySelector('.duo'),cv=[...duo.querySelectorAll('.dcov')];
+const raise=c=>{cv.forEach(x=>x.classList.toggle('top',x===c))};
+cv.forEach(c=>{c.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse'||e.pointerType==='pen')raise(c)});c.addEventListener('click',()=>raise(c));c.addEventListener('focus',()=>raise(c))});
+duo.addEventListener('pointerleave',()=>{const a=document.activeElement;if(a&&a.classList&&a.classList.contains('dcov'))a.blur()})})();
 applyLang();observe();
 document.querySelectorAll('.tri article').forEach(a=>a.classList.add('shift'));observe();
 </script>
