@@ -90,13 +90,14 @@ h2{font-size:clamp(1.7rem,4vw,2.9rem);max-width:18em}
 /* hero covers */
 .duo{position:relative;height:clamp(320px,44vw,520px);display:grid;place-items:center}
 .dcov{position:absolute;width:clamp(120px,15vw,200px);padding:0;border:0;background:none;cursor:pointer;border-radius:6px 12px 12px 6px;box-shadow:0 30px 70px -20px rgba(0,0,0,.8),0 0 90px -25px var(--g);transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.dcov:focus-visible{outline:2px solid #ffb547;outline-offset:4px}
 .dcov img{display:block;width:100%;height:auto;border-radius:inherit}
 .dcov.d1{--g:#4c9bff;left:50%;z-index:1;transform:translateX(-128%) translateY(14px) rotate(-8deg)}
 .dcov.d2{--g:#6fb0ff;left:50%;z-index:2;transform:translateX(-50%) translateY(-12px) rotate(-1deg)}
 .dcov.d3{--g:#ff9a5c;left:50%;z-index:1;transform:translateX(28%) translateY(26px) rotate(7deg)}
-.dcov.d1:hover,.dcov.d1:focus-visible{z-index:4;transform:translateX(-124%) translateY(0) rotate(-5deg) scale(1.06)}
-.dcov.d2:hover,.dcov.d2:focus-visible{z-index:4;transform:translateX(-50%) translateY(-22px) rotate(0) scale(1.06)}
-.dcov.d3:hover,.dcov.d3:focus-visible{z-index:4;transform:translateX(24%) translateY(12px) rotate(4deg) scale(1.06)}
+@media (hover:hover) and (pointer:fine){.dcov.d1:hover{z-index:4;transform:translateX(-124%) translateY(0) rotate(-5deg) scale(1.06)}}
+@media (hover:hover) and (pointer:fine){.dcov.d2:hover{z-index:4;transform:translateX(-50%) translateY(-22px) rotate(0) scale(1.06)}}
+@media (hover:hover) and (pointer:fine){.dcov.d3:hover{z-index:4;transform:translateX(24%) translateY(12px) rotate(4deg) scale(1.06)}}
 @media (max-width:860px){.duo{height:340px}}
 .sthead{max-width:46em}
 .tri article{padding:0}
@@ -149,6 +150,9 @@ h2{font-size:clamp(1.7rem,4vw,2.9rem);max-width:18em}
 .tri article>.mono{margin-top:20px!important}
 .tri article p{padding-bottom:24px!important}
 @media (max-width:860px){.tri article,.tri article:nth-child(n+4){grid-column:span 6}}
+.cast{align-items:start}
+.char.wide{grid-column:span 2}
+.char .cpic.wide{aspect-ratio:3/2;object-position:50% 40%}
 .char .cpic{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 12%;border-radius:10px;margin-bottom:12px;display:block}
 /* follow the characters */
 .fgrid{display:grid;grid-template-columns:minmax(0,400px) minmax(0,1fr);gap:clamp(20px,4vw,48px);margin-top:36px;align-items:start}
@@ -266,7 +270,7 @@ h2{font-size:clamp(1.7rem,4vw,2.9rem);max-width:18em}
 .char .glyph{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;font-family:var(--display);font-weight:700;font-size:1.3rem;color:#fff;background:conic-gradient(from 210deg,var(--c),#0b1240 70%,var(--c))}
 .char h3{font-size:1.15rem}
 .char p{margin:0;color:var(--muted);font-size:.98rem;line-height:1.5}
-@media (max-width:480px){.cast{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:480px){.char.wide{grid-column:auto}.cast{grid-template-columns:minmax(0,1fr)}}
 
 /* closing */
 .close{text-align:center;background:var(--sp0);color:var(--sp-fg);position:relative;overflow:hidden;isolation:isolate}
@@ -464,6 +468,7 @@ const CAST=[
  {n:'David',c:'--b2',g:'D',en:'Jana’s colleague on Aegis. Keeps telling her the sensors show nothing unusual.',hr:'Janin kolega na Aegisu. Stalno joj govori da senzori ne pokazuju ništa neobično.'},
  {n:'Katarina',c:'--b7',g:'K',en:'A battle-hardened army major sent to audit Vesper. She arrives with unusual cargo and a cigarette.',hr:'Iskusna majorica poslana u reviziju Vespera. Stiže s neobičnim teretom i cigaretom.'},
  {n:'Jana',c:'--b4',g:'J',en:'Stationed on Aegis, with the uneasy feeling that someone is watching her.',hr:'Služi na Aegisu s nelagodnim osjećajem da je netko promatra.'},
+ {n:'Three Amigos',c:'--b6',g:'3',img:'img/cast_amigos.webp',wide:true,en:'Three technicians who step onto Aegis looking like living caricatures.',hr:'Tri tehničara koji staju na Aegis kao žive karikature.'},
  {n:'Sander',c:'--b8',g:'S',en:'A Navy lieutenant sent to Aegis to restore order. Calm, calculating, and always two moves ahead.',hr:'Poručnik mornarice poslan na Aegis da vrati red. Smiren, proračunat i uvijek dva poteza ispred.'},
  {n:'Laura',c:'--b9',g:'L',img:'img/cast_laura.webp',en:'A botanist, the admiral’s daughter, and not someone to cross.',hr:'Botaničarka, admiralova kći i netko s kim se ne treba zavaditi.'}
 ];
@@ -570,7 +575,7 @@ function renderPages(){
   $('#pageBody').innerHTML=p.p.map(x=>`<p>${x}</p>`).join('')+`<div class="src">${p.src[lang]}</div>`;
 }
 function renderCast(){
-  $('#castGrid').innerHTML=CAST.map(c=>`<article class="char shift" style="--c:var(${c.c})">${c.img?`<img class="cpic" src="${c.img}" alt="Portrait of ${c.n}" loading="lazy" width="560" height="700">`:`<div class="glyph" aria-hidden="true">${c.g}</div>`}<h3>${c.n}</h3><p>${c[lang]}</p></article>`).join('');
+  $('#castGrid').innerHTML=CAST.map(c=>`<article class="char shift${c.wide?' wide':''}" style="--c:var(${c.c})">${c.img?`<img class="cpic${c.wide?' wide':''}" src="${c.img}" alt="Portrait of ${c.n}" loading="lazy" width="560" height="700">`:`<div class="glyph" aria-hidden="true">${c.g}</div>`}<h3>${c.n}</h3><p>${c[lang]}</p></article>`).join('');
   observe();
 }
 function renderTicker(){
@@ -791,6 +796,7 @@ function renderFollow(){
   $('#fprev').setAttribute('aria-label',lang==='hr'?'Prethodna knjiga':'Previous book');$('#fnext').setAttribute('aria-label',lang==='hr'?'Sljedeća knjiga':'Next book');
   F_INST.forEach(f=>f.render());
 }
+document.querySelector('.duo').addEventListener('pointerleave',()=>{const a=document.activeElement;if(a&&a.classList&&a.classList.contains('dcov'))a.blur()});
 applyLang();observe();
 document.querySelectorAll('.tri article').forEach(a=>a.classList.add('shift'));observe();
 </script>
