@@ -3,7 +3,7 @@
 Ovo je trajna bilješka za buduće sesije. Redoslijed rada: **prvo riješiti početnu stranicu**, tek onda ideju ispod.
 
 ## Stanje (19. 12.)
-- Slike (img/): naslovnice I. i II. knjige, tri stanice (Vesper = pustinja, Janus = močvara, Aegis = led) i tri portreta posada. Poveznica slika → stanica je moja procjena iz teksta (Vesper bakreni pijesak, Janus močvara, Aegis smrznuti planet); potvrđeno od autora: portret Vespera = Anja i Frank, Janusa = Naja i Adrian; portret Aegisa još bez imena.
+- Slike (img/): naslovnice I. i II. knjige, tri stanice (Vesper = pustinja, Janus = močvara, Aegis = led) i tri portreta posada. Poveznica slika → stanica je moja procjena iz teksta (Vesper bakreni pijesak, Janus močvara, Aegis smrznuti planet); potvrđeno od autora: portret Vespera = Anja i Frank, Janusa = Naja i Adrian; portret Aegisa = Jana i David.
 - III. knjiga (Enemies Within) još nije izašla: na stranici je zaključana (crno-bijela, zamućena naslovnica s lokotom, bez opisa i bez odlomka). Kad izađe: maknuti `locked:true` u BOOKS, vratiti opis i dodati odlomak (Uljezi 84 „Blue Corridor“).
 - Likovi na stranici: Laura je zasad izostavljena jer se njezin dolazak na Aegis događa tek u III. knjizi.
 - Na stranici su zasad samo knjige I.–III. Knjige IV., V., Abandoned i Sander namjerno su uklonjene (zbog spoilera i da ne zbunjuju); dodati kasnije po nalogu autora.

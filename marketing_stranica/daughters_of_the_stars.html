@@ -101,11 +101,15 @@ h2{font-size:clamp(1.7rem,4vw,2.9rem);max-width:18em}
 .tri article>*:not(.ph){margin-left:26px;margin-right:26px}
 .tri .ph{display:block;width:100%;height:190px;object-fit:cover;margin:0 0 22px}
 .tri article p{padding-bottom:26px}
-.crews{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:44px;align-items:end}
+.crews{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:44px}
 .crews figure{margin:0;position:relative;border-radius:14px;overflow:hidden;background:var(--sp0)}
-.crews img{display:block;width:100%;height:auto}
+.crews figure{aspect-ratio:2/3}
+.crews img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 18%;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.crews figure:hover img,.crews figure:focus-within img{transform:scale(1.07)}
+.crews figure::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 1px rgba(255,255,255,.12);pointer-events:none}
 .crews figcaption{position:absolute;inset:auto 0 0 0;padding:44px 18px 16px;background:linear-gradient(transparent,rgba(3,5,15,.9));color:#fff}
-@media (max-width:700px){.crews{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:700px){.crews{grid-template-columns:minmax(0,1fr);max-width:380px}}
+@media (prefers-reduced-motion:reduce){.crews img{transition:none}.crews figure:hover img{transform:none}}
 .cast{margin-top:16px}
 .cover{position:relative}
 .thumbs button{position:relative}
@@ -380,6 +384,7 @@ const CAST=[
  {n:'Frank',c:'--b6',g:'F',en:'The technician who got there first. Five years of experience, three hours of head start.',hr:'Tehničar koji je stigao prvi. Pet godina iskustva i tri sata prednosti.'},
  {n:'Naya',c:'--b3',g:'N',en:'Goes into the unknown on Janus and comes back to a war she did not choose.',hr:'Na Janusu ulazi u nepoznato i vraća se u rat koji nije birala.'},
  {n:'Adrian',c:'--b5',g:'A',en:'Steady hands on the Janus console when the signal comes in.',hr:'Mirne ruke za konzolom na Janusu kad stigne signal.'},
+ {n:'David',c:'--b2',g:'D',en:'Jana’s colleague on Aegis. Keeps telling her the sensors show nothing unusual.',hr:'Janin kolega na Aegisu. Stalno joj govori da senzori ne pokazuju ništa neobično.'},
  {n:'Jana',c:'--b4',g:'J',en:'Stationed on Aegis, with the uneasy feeling that someone is watching her.',hr:'Služi na Aegisu s nelagodnim osjećajem da je netko promatra.'}
 ];
 const PAGES=[
@@ -397,7 +402,7 @@ const T={
   s3m:'Station III',s3:'A frozen world with two moons, the farthest and most isolated outpost, with an orbital station hanging above the ice and ancient structures buried deep beneath it.',
   k2:'The books',h2b:'Three novels. One long story.',introb:'Pick a cover. Each book has its own colour, its own corner of the war, and a first page worth stopping for.',
   k4:'Read before you decide',h2d:'The opening pages.',introd:'Straight from the books. If the first page does not hook you, close the tab.',
-  cv:'Vesper · Anya & Frank',cj:'Janus · Naya & Adrian',ca:'Aegis',mv:'home world',ms:'twin suns · hub of the chain',mj:'on the front line',ma:'most distant outpost',r1:'≈ 2 h by ship',r2:'6–8 h · assault fleet',mg:'gas giant',mapnote:'Schematic. Travel times come from the book; distances are not to scale.',k5:'The cast',h2e:'People worth following into the dark.',k6:'Pass it on',h2f:'Know someone who misses real space opera?',
+  cv:'Vesper · Anya & Frank',cj:'Janus · Naya & Adrian',ca:'Aegis · Jana & David',mv:'home world',ms:'twin suns · hub of the chain',mj:'on the front line',ma:'most distant outpost',r1:'≈ 2 h by ship',r2:'6–8 h · assault fleet',mg:'gas giant',mapnote:'Schematic. Travel times come from the book; distances are not to scale.',k5:'The cast',h2e:'People worth following into the dark.',k6:'Pass it on',h2f:'Know someone who misses real space opera?',
   closep:'These books have no marketing budget and no famous name behind them. They only have readers who tell other readers. If one of these covers got you, send the link on.',
   copy:'Copy the link',cta3:'Back to the books',foot:'Daughters of the Stars is written and published by Tankred Kralj, Osijek, Croatia.',
   prev:'← Previous',next:'Next →',isbn:'ISBN',buy:'Get the book',read:'Read the opening',first:'Start with Book I',copied:'Link copied. Thank you.',copyfail:'Copy this address: '},
@@ -409,7 +414,7 @@ const T={
   s3m:'Stanica III',s3:'Smrznuti svijet s dva mjeseca, najdalja i najizoliranija postaja, s orbitalnom stanicom iznad leda i drevnim građevinama zakopanima duboko ispod njega.',
   k2:'Knjige',h2b:'Tri romana. Jedna duga priča.',introb:'Odaberi naslovnicu. Svaka knjiga ima svoju boju, svoj kut rata i prvu stranicu zbog koje vrijedi stati.',
   k4:'Pročitaj prije odluke',h2d:'Početne stranice.',introd:'Izravno iz knjiga. Ako te prva stranica ne uhvati, zatvori karticu. (Odlomci su na engleskom, jer su objavljena izdanja engleska.)',
-  cv:'Vesper · Anja i Frank',cj:'Janus · Naja i Adrian',ca:'Aegis',mv:'matični svijet',ms:'dva sunca · čvorište lanca',mj:'prva crta bojišnice',ma:'najudaljenija postaja',r1:'≈ 2 h brodom',r2:'6–8 h · jurišna flota',mg:'plinoviti div',mapnote:'Shema. Vremena putovanja su iz knjige; udaljenosti nisu u mjerilu.',k5:'Likovi',h2e:'Ljudi koje vrijedi pratiti u tamu.',k6:'Proslijedi dalje',h2f:'Znaš nekoga tko žudi za pravom svemirskom operom?',
+  cv:'Vesper · Anja i Frank',cj:'Janus · Naja i Adrian',ca:'Aegis · Jana i David',mv:'matični svijet',ms:'dva sunca · čvorište lanca',mj:'prva crta bojišnice',ma:'najudaljenija postaja',r1:'≈ 2 h brodom',r2:'6–8 h · jurišna flota',mg:'plinoviti div',mapnote:'Shema. Vremena putovanja su iz knjige; udaljenosti nisu u mjerilu.',k5:'Likovi',h2e:'Ljudi koje vrijedi pratiti u tamu.',k6:'Proslijedi dalje',h2f:'Znaš nekoga tko žudi za pravom svemirskom operom?',
   closep:'Ove knjige nemaju marketinški proračun ni poznato ime iza sebe. Imaju samo čitatelje koji pričaju drugim čitateljima. Ako te je neka naslovnica uhvatila, pošalji link dalje.',
   copy:'Kopiraj link',cta3:'Natrag na knjige',foot:'Kćeri zvijezda piše i izdaje Tankred Kralj, Osijek, Hrvatska.',
   prev:'← Prethodna',next:'Sljedeća →',isbn:'ISBN',buy:'Nabavi knjigu',read:'Pročitaj početak',first:'Kreni od I. knjige',copied:'Link kopiran. Hvala ti.',copyfail:'Kopiraj ovu adresu: '}
