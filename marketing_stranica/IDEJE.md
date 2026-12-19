@@ -50,3 +50,9 @@ Zamisao:
 - Vremena iz `timeline_raw.csv`. Iznimka: dolazak Katarine stavljen na t = −9,4 jer tekst (poglavlje 18) kaže „u drugom mjesecu nakon što je otišao [Frank]“; u CSV-u je −9,8 (to je najvjerojatnije malo prerano, vrijedi provjeriti u vremenskoj liniji).
 - Frank odlazi s Vespera prvim šatlom (poglavlje 15, ~−10,4); što je poslije s njim nije prikazano (spoiler).
 - II. knjiga još nije na karti: treba odluku koja mjesta (Caleum, orbitalna postaja, neprijateljski teritorij) smiju biti na karti i koliki dio II. se smije prikazati.
+
+## Karta s točkicama — II. knjiga (karusel)
+- Sekcija `#follow` je sada karusel: po jedan slajd po knjizi (strelice, tipke ← →, pilule, swipe na mobitelu). Konfiguracija je u `F_BOOKS` (likovi, boravci po stanicama, događaji).
+- II. knjiga: prozor t = −8 … −5 (prva 3 mjeseca, poglavlja 54–63). Caleum je dodan na kartu u sustavu Janusa (samo na II. slajdu). Naya i Frank su „izvan karte“ cijelo vrijeme (zarobljeni; ne prikazuje se gdje).
+- Namjerno izostavljeno u II.: Laura (služba, spoiler), Dina/Tom, Jana-odlazak (~−4,95), operacije Bridge/Jump i sve nakon −5. Ako treba dalje, treba provjeriti gdje je Jana nakon −4,95 i gdje su Naya i Frank.
+- Naslov police: „One long story. More books on the way.“ Hero: „2 books out“.

@@ -1,5 +1,5 @@
 <title>Daughters of the Stars</title>
-<meta name="claude:search" content="Marketing page for the science-fiction book series Daughters of the Stars by Tankred Kralj: the first three novels set around three remote space stations and the people who keep them running. Browse the covers, read opening pages, meet the characters, switch between English and Croatian. Dark starfield look with a light theme option. Also known as a space opera author site or book series landing page.">
+<meta name="claude:search" content="Marketing page for the science-fiction book series Daughters of the Stars by Tankred Kralj: the first novels set around three remote space stations and the people who keep them running. Browse the covers, read opening pages, meet the characters, switch between English and Croatian. Dark starfield look with a light theme option. Also known as a space opera author site or book series landing page.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Unbounded:wght@300;500;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <style>
@@ -173,6 +173,23 @@ h2{font-size:clamp(1.7rem,4vw,2.9rem);max-width:18em}
 @media (max-width:900px){.fgrid{grid-template-columns:minmax(0,1fr)}.fmapwrap{max-width:420px;margin-inline:auto;width:100%}}
 @media (max-width:520px){.lane{grid-template-columns:104px minmax(0,1fr)}.lph{left:130px}.ln small{display:none}.fctl .btn{min-width:84px}}
 @media (prefers-reduced-motion:reduce){.fdot{transition:none}.fring.pop{animation:none}}
+
+.fnavrow{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-top:30px;flex-wrap:wrap}
+.fpills{display:flex;gap:8px;flex-wrap:wrap}
+.fpill{font:500 .74rem var(--mono);letter-spacing:.1em;text-transform:uppercase;background:transparent;color:var(--fg);border:1px solid var(--line);border-radius:999px;padding:9px 15px;cursor:pointer}
+.fpill.on{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.farrows{display:flex;gap:8px}
+.farrow{display:grid;place-items:center;width:42px;height:42px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--fg);cursor:pointer}
+.farrow:hover:not(:disabled){border-color:#ffb547;color:#ffb547}
+.farrow:disabled{opacity:.35;cursor:default}
+.fviewport{overflow:hidden;margin-top:18px}
+.ftrack{display:flex;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.fslide{flex:0 0 100%;min-width:0;padding:2px}
+.fhead{color:var(--muted);margin:6px 0 0}
+.fslide .fgrid{margin-top:20px}
+.lt b.off{background:repeating-linear-gradient(90deg,color-mix(in srgb,var(--fg) 30%,transparent) 0 6px,transparent 6px 11px);opacity:1}
+.lt .offt{position:absolute;right:4px;top:-7px;font:400 .62rem var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);background:var(--card);padding:0 6px}
+@media (prefers-reduced-motion:reduce){.ftrack{transition:none}}
 /* three stations */
 .tri{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;margin-top:0}
 .tri article{padding:26px;background:var(--card);border:1px solid var(--line);border-radius:14px;position:relative;overflow:hidden;transition:transform .25s}
@@ -292,7 +309,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-bet
         <a class="btn" href="#series" data-t="cta1">Meet the books →</a>
       </div>
       <div class="facts mono">
-        <span><b data-count="3">3</b><i style="font-style:normal" data-t="f1">books</i></span>
+        <span><b data-count="2">2</b><i style="font-style:normal" data-t="f1">books out</i></span>
         <span><b data-count="3">3</b><i style="font-style:normal" data-t="f2">stations</i></span>
         <span><b data-count="1">1</b><i style="font-style:normal" data-t="f3">story</i></span>
         
@@ -354,17 +371,12 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-bet
 <section id="follow"><div class="wrap">
   <div class="mono kicker" data-t="kf">Follow the characters</div>
   <h2 data-t="h2fl">Watch the lights go on, and off.</h2>
-  <p class="intro" data-t="introf">Drag the slider or press play. Every dot is a person: it lights up when they reach a station and goes dark when they leave. Book I, its first fourteen months.</p>
-  <div class="fgrid">
-    <div class="fmapwrap"><div class="mapframe" id="fmapHost"></div></div>
-    <div class="fpanel">
-      <div class="fnow"><div class="fmon"><span id="fm">7</span><small><span data-t="fmonth">Month</span> · <span data-t="fof">of 14</span></small></div></div>
-      <p class="fcap" id="fcap" aria-live="polite"></p>
-      <div class="fctl"><button class="btn primary" id="fplay" type="button">Play</button><input id="frange" type="range" min="0" max="139" step="1" value="115" aria-label="Time in months"></div>
-      <div class="lanes" id="lanes"></div>
-      <p class="fend"><span data-t="fend">The map stops here. What happens next is in the book.</span> <a class="btn primary" id="fendAmz" href="#" target="_blank" rel="noopener" data-t="amz">Available on Amazon</a></p>
-    </div>
+  <p class="intro" data-t="introf"></p>
+  <div class="fnavrow">
+    <div class="fpills" role="group" aria-label="Book"><button type="button" class="fpill on" data-i="0"></button><button type="button" class="fpill" data-i="1"></button></div>
+    <div class="farrows"><button type="button" class="farrow" id="fprev" aria-label="Previous book"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" class="farrow" id="fnext" aria-label="Next book"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button></div>
   </div>
+  <div class="fviewport" id="fviewport"><div class="ftrack" id="ftrack"></div></div>
 </div></section>
 
 <section class="shelf" id="series"><div class="wrap">
@@ -446,25 +458,25 @@ const PAGES=[
 const TICK={en:['Three stations. One border.','The enemy is already inside.','Nobody comes back the same.'],
             hr:['Tri stanice. Jedna granica.','Neprijatelj je već unutra.','Nitko se ne vrati isti.']};
 const T={
- en:{kf:'Follow the characters',h2fl:'Watch the lights go on, and off.',introf:'Drag the slider or press play. Every dot is a person: it lights up when they reach a station and goes dark when they leave. Book I, its first fourteen months.',fmonth:'Month',fof:'of 14',fplay:'Play',fpause:'Pause',fend:'The map stops here. What happens next is in the book.',brand:'Daughters of the Stars',nav1:'The stations',nav2:'The books',nav3:'Read a page',nav4:'The cast',eyebrow:'A space-opera series by Tankred Kralj',h1:'Daughters of the Stars',
-  lead:'Three isolated stations on the edge of the Federation. A signal from the dark. And the people who keep the lights on while the unknown closes in.',cta1:'Meet the books →',cta2:'Read a first page',f1:'books',f2:'stations',f3:'story',f4:'truce',
+ en:{kf:'Follow the characters',h2fl:'Watch the lights go on, and off.',introf:'Drag the slider or press play. Every dot is a person: it lights up when they reach a place and goes dark when they leave. Use the arrows to switch books.',mc:'new base · Janus system',fmonth:'Month',fof:'of 14',fplay:'Play',fpause:'Pause',fend:'The map stops here. What happens next is in the book.',brand:'Daughters of the Stars',nav1:'The stations',nav2:'The books',nav3:'Read a page',nav4:'The cast',eyebrow:'A space-opera series by Tankred Kralj',h1:'Daughters of the Stars',
+  lead:'Three isolated stations on the edge of the Federation. A signal from the dark. And the people who keep the lights on while the unknown closes in.',cta1:'Meet the books →',cta2:'Read a first page',f1:'books out',f2:'stations',f3:'story',f4:'truce',
   k1:'The setting',h2a:'Three stations. Three kinds of trouble.',introa:'The Three Stations Project put one outpost in each corner of a lonely border. None of them was built for what is coming, and all of them end up in the middle of it.',
   s1m:'Station I',s1:'A cold, sandy world under twin suns, with a base dug deep against minus-120-degree nights. The hub of the defensive chain, and a new officer who has to make it hers.',
   s2m:'Station II',s2:'A swamp moon in the shadow of a gas giant. Every Long Night the water rises and the fog turns to acid. The front line, and the place where a signal comes in.',
   s3m:'Station III',s3:'The farthest and most isolated outpost: an orbital station above the frozen world of Krios, with ancient structures buried deep beneath the ice.',
-  k2:'The books',h2b:'Three novels. One long story.',introb:'Pick a cover. Each book has its own colour, its own corner of the story, and a first page worth stopping for.',
+  k2:'The books',h2b:'One long story. More books on the way.',introb:'Pick a cover. Each book has its own colour, its own corner of the story, and a first page worth stopping for.',
   k4:'Read before you decide',h2d:'The opening pages.',introd:'Straight from the books. If the first page does not hook you, close the tab.',
   cv:'Vesper · Anya & Frank',cj:'Janus · Naya & Adrian',ca:'Aegis · Jana & David',mv:'home world',ms:'twin suns · hub of the chain',mj:'on the front line',ma:'orbital station above Krios',r1:'≈ 2 h by ship',r2:'6–8 h · assault fleet',mg:'gas giant',mapnote:'Schematic. Travel times come from the book; distances are not to scale.',k5:'The cast',h2e:'People worth following into the dark.',k6:'Pass it on',h2f:'Know someone who misses real space opera?',
   closep:'These books have no marketing budget and no famous name behind them. They only have readers who tell other readers. If one of these covers got you, send the link on.',
   copy:'Copy the link',cta3:'Back to the books',foot:'Daughters of the Stars is written and published by Tankred Kralj, Osijek, Croatia.',
   prev:'← Previous',next:'Next →',isbn:'ISBN',buy:'Available on Amazon',amz:'Available on Amazon',read:'Read the opening',first:'Start with Book I',copied:'Link copied. Thank you.',copyfail:'Copy this address: '},
- hr:{kf:'Prati likove',h2fl:'Gledaj kako se svjetla pale i gase.',introf:'Povuci klizač ili pritisni Pokreni. Svaka točkica je jedna osoba: pali se kad stigne na stanicu, a gasi kad je napusti. I. knjiga, prvih četrnaest mjeseci.',fmonth:'Mjesec',fof:'od 14',fplay:'Pokreni',fpause:'Pauza',fend:'Karta staje ovdje. Što se dalje događa, piše u knjizi.',brand:'Kćeri zvijezda',nav1:'Stanice',nav2:'Knjige',nav3:'Pročitaj stranicu',nav4:'Likovi',eyebrow:'Svemirska saga Tankreda Kralja',h1:'Kćeri zvijezda',
-  lead:'Tri osamljene stanice na rubu Federacije. Signal iz tame. I ljudi koji drže svjetla upaljenima dok se nepoznato približava.',cta1:'Upoznaj knjige →',cta2:'Pročitaj prvu stranicu',f1:'knjiga',f2:'stanice',f3:'priča',f4:'primirje',
+ hr:{kf:'Prati likove',h2fl:'Gledaj kako se svjetla pale i gase.',introf:'Povuci klizač ili pritisni Pokreni. Svaka točkica je jedna osoba: pali se kad stigne na mjesto, a gasi kad ga napusti. Strelicama mijenjaš knjigu.',mc:'nova baza · sustav Janusa',fmonth:'Mjesec',fof:'od 14',fplay:'Pokreni',fpause:'Pauza',fend:'Karta staje ovdje. Što se dalje događa, piše u knjizi.',brand:'Kćeri zvijezda',nav1:'Stanice',nav2:'Knjige',nav3:'Pročitaj stranicu',nav4:'Likovi',eyebrow:'Svemirska saga Tankreda Kralja',h1:'Kćeri zvijezda',
+  lead:'Tri osamljene stanice na rubu Federacije. Signal iz tame. I ljudi koji drže svjetla upaljenima dok se nepoznato približava.',cta1:'Upoznaj knjige →',cta2:'Pročitaj prvu stranicu',f1:'knjige vani',f2:'stanice',f3:'priča',f4:'primirje',
   k1:'Svijet',h2a:'Tri stanice. Tri vrste nevolje.',introa:'Projekt Tri stanice postavio je po jedan stup u svaki kut osamljene granice. Nijedna nije građena za ono što dolazi, a sve su završile usred toga.',
   s1m:'Stanica I',s1:'Hladan, pjeskovit svijet pod dva sunca, s bazom ukopanom u zemlju zbog noći od minus 120 stupnjeva. Čvorište obrambenog lanca i nova časnica koja ga mora učiniti svojim.',
   s2m:'Stanica II',s2:'Močvarni mjesec u sjeni plinovitog diva. Svake Duge noći voda se podigne, a magla postane kiselina. Prva crta bojišnice i mjesto gdje stiže signal.',
   s3m:'Stanica III',s3:'Najdalja i najizoliranija postaja: orbitalna stanica iznad smrznutog svijeta Krios, s drevnim građevinama zakopanima duboko ispod leda.',
-  k2:'Knjige',h2b:'Tri romana. Jedna duga priča.',introb:'Odaberi naslovnicu. Svaka knjiga ima svoju boju, svoj kut priče i prvu stranicu zbog koje vrijedi stati.',
+  k2:'Knjige',h2b:'Jedna duga priča. Još knjiga stiže.',introb:'Odaberi naslovnicu. Svaka knjiga ima svoju boju, svoj kut priče i prvu stranicu zbog koje vrijedi stati.',
   k4:'Pročitaj prije odluke',h2d:'Početne stranice.',introd:'Izravno iz knjiga. Ako te prva stranica ne uhvati, zatvori karticu. (Odlomci su na engleskom, jer su objavljena izdanja engleska.)',
   cv:'Vesper · Anja i Frank',cj:'Janus · Naja i Adrian',ca:'Aegis · Jana i David',mv:'matični svijet',ms:'dva sunca · čvorište lanca',mj:'prva crta bojišnice',ma:'orbitalna stanica iznad Kriosa',r1:'≈ 2 h brodom',r2:'6–8 h · jurišna flota',mg:'plinoviti div',mapnote:'Shema. Vremena putovanja su iz knjige; udaljenosti nisu u mjerilu.',k5:'Likovi',h2e:'Ljudi koje vrijedi pratiti u tamu.',k6:'Proslijedi dalje',h2f:'Znaš nekoga tko žudi za pravom svemirskom operom?',
   closep:'Ove knjige nemaju marketinški proračun ni poznato ime iza sebe. Imaju samo čitatelje koji pričaju drugim čitateljima. Ako te je neka naslovnica uhvatila, pošalji link dalje.',
@@ -557,7 +569,7 @@ function applyLang(){
   document.querySelectorAll('[data-t]').forEach(e=>{if(t[e.dataset.t]!==undefined)e.textContent=t[e.dataset.t]});
   $('#langEN').setAttribute('aria-pressed',lang==='en');$('#langHR').setAttribute('aria-pressed',lang==='hr');
   document.title=lang==='hr'?'Kćeri zvijezda':'Daughters of the Stars';
-  renderThumbs();renderDetail();renderPages();renderCast();renderTicker();renderLinks();if(typeof renderFollow==='function'&&typeof fBuild==='function')renderFollow();
+  renderThumbs();renderDetail();renderPages();renderCast();renderTicker();renderLinks();if(typeof renderFollow==='function')renderFollow();
 }
 $('#langEN').onclick=()=>{lang='en';try{localStorage.setItem('dots-lang',lang)}catch(e){}applyLang()};
 $('#langHR').onclick=()=>{lang='hr';try{localStorage.setItem('dots-lang',lang)}catch(e){}applyLang()};
@@ -613,81 +625,140 @@ sky($('#sky'),{n:1700,seed:11});sky($('#sky2'),{n:1100,seed:29});
 document.querySelectorAll('.sysmap .node').forEach(n=>{const go=()=>{const m={vesper:0,janus:1,aegis:2}[n.dataset.st];if(m===undefined)return;const cards=document.querySelectorAll('.tri article');cards.forEach(c=>c.classList.remove('hl'));cards[m].classList.add('hl');cards[m].scrollIntoView({behavior:RM?'auto':'smooth',block:'center'})};n.onclick=go;n.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go()}}});
 document.querySelectorAll('.tri article').forEach((c,i)=>{const st=['vesper','janus','aegis'][i];const n=document.querySelector('.sysmap .node[data-st="'+st+'"]');c.addEventListener('mouseenter',()=>n&&n.classList.add('on'));c.addEventListener('mouseleave',()=>n&&n.classList.remove('on'))});
 
-/* ---------- follow the characters (Book I) ---------- */
-const F_T0=-22.5,F_MAX=139;
-const F_CH=[
- {id:'anya',n:'Anya',hn:'Anja',c:'--b1',st:'vesper',a:195,iv:[[-22.5,99]]},
- {id:'frank',n:'Frank',hn:'Frank',c:'--b6',st:'vesper',a:225,iv:[[-22.5,-10.4]]},
- {id:'kat',n:'Katarina',hn:'Katarina',c:'--b7',st:'vesper',a:255,iv:[[-9.4,99]]},
- {id:'naya',n:'Naya',hn:'Naja',c:'--b3',st:'janus',a:165,iv:[[-16.5,99]]},
- {id:'adrian',n:'Adrian',hn:'Adrian',c:'--b5',st:'janus',a:205,iv:[[-16.5,99]]},
- {id:'jana',n:'Jana',hn:'Jana',c:'--b4',st:'aegis',a:330,iv:[[-22,99]]},
- {id:'david',n:'David',hn:'David',c:'--b2',st:'aegis',a:0,iv:[[-22,-14.5],[-11.5,99]]}
+/* ---------- follow the characters (one slide per book) ---------- */
+const F_ST={vesper:{x:362,y:625,en:'Vesper',hr:'Vesper'},janus:{x:229,y:104,en:'Janus',hr:'Janus'},aegis:{x:567,y:1103,en:'Aegis',hr:'Aegis'},caleum:{x:380,y:210,en:'Caleum',hr:'Caleum'}};
+const F_CALEUM='<path d="M244 112 Q310 140 372 198" stroke="#7fd0ff" stroke-opacity=".55" stroke-width="1.2" stroke-dasharray="3 6" fill="none"/><g><circle cx="380" cy="210" r="30" fill="url(#hl)" opacity=".4"/><circle cx="380" cy="210" r="9" fill="#0a1a2a" stroke="#9fe0ff" stroke-width="2.4"/><text x="400" y="206" class="ml">CALEUM</text><text x="400" y="223" class="ms" data-t="mc">new base · Janus system</text></g>';
+const F_BOOKS=[
+ {id:1,t0:-22.5,max:139,start:115,months:14,extra:'',
+  head:{en:'Book I · Three Stations · the first fourteen months',hr:'I. knjiga · Tri stanice · prvih četrnaest mjeseci'},pill:{en:'Book I',hr:'I. knjiga'},
+  chars:[
+   {id:'anya',n:'Anya',hn:'Anja',c:'--b1',stays:[{st:'vesper',a:195,iv:[[-22.5,99]]}]},
+   {id:'frank',n:'Frank',hn:'Frank',c:'--b6',stays:[{st:'vesper',a:225,iv:[[-22.5,-10.4]]}]},
+   {id:'kat',n:'Katarina',hn:'Katarina',c:'--b7',stays:[{st:'vesper',a:255,iv:[[-9.4,99]]}]},
+   {id:'naya',n:'Naya',hn:'Naja',c:'--b3',stays:[{st:'janus',a:165,iv:[[-16.5,99]]}]},
+   {id:'adrian',n:'Adrian',hn:'Adrian',c:'--b5',stays:[{st:'janus',a:205,iv:[[-16.5,99]]}]},
+   {id:'jana',n:'Jana',hn:'Jana',c:'--b4',stays:[{st:'aegis',a:330,iv:[[-22,99]]}]},
+   {id:'david',n:'David',hn:'David',c:'--b2',stays:[{st:'aegis',a:0,iv:[[-22,-14.5],[-11.5,99]]}]}
+  ],
+  ev:[
+   {t:-22.5,en:'Anya arrives on Vesper. Frank got there three hours earlier.',hr:'Anja stiže na Vesper. Frank je stigao tri sata prije.'},
+   {t:-22,en:'Jana arrives on Aegis. David, Technician First Class, is already there.',hr:'Jana stiže na Aegis. David, tehničar prve klase, već je tamo.'},
+   {t:-16.5,en:'Naya and Adrian reach Janus on the same shuttle.',hr:'Naja i Adrian stižu na Janus istim šatlom.'},
+   {t:-14.5,en:'David leaves Aegis.',hr:'David napušta Aegis.'},
+   {t:-11.5,en:'David is back on Aegis.',hr:'David je opet na Aegisu.'},
+   {t:-10.4,en:'Frank leaves Vesper on the first shuttle out.',hr:'Frank napušta Vesper prvim šatlom.'},
+   {t:-9.4,en:'Major Katarina lands on Vesper with unusual cargo.',hr:'Majorica Katarina slijeće na Vesper s neobičnim teretom.'}
+  ]},
+ {id:2,t0:-8,max:29,start:10,months:3,extra:F_CALEUM,
+  head:{en:'Book II · Lost, Found & Forged · the first three months',hr:'II. knjiga · Prekaljene · prva tri mjeseca'},pill:{en:'Book II',hr:'II. knjiga'},
+  chars:[
+   {id:'anya',n:'Anya',hn:'Anja',c:'--b1',stays:[{st:'vesper',a:195,iv:[[-8,-7.4]]},{st:'caleum',a:188,iv:[[-7.4,99]]}]},
+   {id:'kat',n:'Katarina',hn:'Katarina',c:'--b7',stays:[{st:'vesper',a:255,iv:[[-8,-7.4]]},{st:'caleum',a:276,iv:[[-7.4,99]]}]},
+   {id:'adrian',n:'Adrian',hn:'Adrian',c:'--b5',stays:[{st:'vesper',a:225,iv:[[-7.5,-7.4]]},{st:'caleum',a:232,iv:[[-7.4,99]]}]},
+   {id:'naya',n:'Naya',hn:'Naja',c:'--b3',off:true,stays:[]},
+   {id:'frank',n:'Frank',hn:'Frank',c:'--b6',off:true,stays:[]},
+   {id:'jana',n:'Jana',hn:'Jana',c:'--b4',stays:[{st:'aegis',a:330,iv:[[-8,99]]}]},
+   {id:'david',n:'David',hn:'David',c:'--b2',stays:[{st:'aegis',a:0,iv:[[-8,99]]}]}
+  ],
+  ev:[
+   {t:-8,en:'Where are Naya and Frank? The map does not say.',hr:'Gdje su Naja i Frank? Karta ne kaže.'},
+   {t:-7.5,en:'Adrian is sent to Vesper, to the last station on the line.',hr:'Adrian je poslan na Vesper, na zadnju stanicu u nizu.'},
+   {t:-7.4,en:'Anya, Katarina and Adrian leave Vesper for a new base on Caleum.',hr:'Anja, Katarina i Adrian napuštaju Vesper i odlaze u novu bazu na Calemu.'}
+  ]}
 ];
-const F_ST={vesper:{x:362,y:625,en:'Vesper',hr:'Vesper'},janus:{x:229,y:104,en:'Janus',hr:'Janus'},aegis:{x:567,y:1103,en:'Aegis',hr:'Aegis'}};
-const F_EV=[
- {t:-22.5,en:'Anya arrives on Vesper. Frank got there three hours earlier.',hr:'Anja stiže na Vesper. Frank je stigao tri sata prije.'},
- {t:-22,en:'Jana arrives on Aegis. David, Technician First Class, is already there.',hr:'Jana stiže na Aegis. David, tehničar prve klase, već je tamo.'},
- {t:-16.5,en:'Naya and Adrian reach Janus on the same shuttle.',hr:'Naja i Adrian stižu na Janus istim šatlom.'},
- {t:-14.5,en:'David leaves Aegis.',hr:'David napušta Aegis.'},
- {t:-11.5,en:'David is back on Aegis.',hr:'David je opet na Aegisu.'},
- {t:-10.4,en:'Frank leaves Vesper on the first shuttle out.',hr:'Frank napušta Vesper prvim šatlom.'},
- {t:-9.4,en:'Major Katarina lands on Vesper with unusual cargo.',hr:'Majorica Katarina slijeće na Vesper s neobičnim teretom.'}
-];
-const F_SPAN=F_MAX/10;
-let fState={},fPrev=null,fTimer=null,fReady=false;
-function fOn(c,t){return c.iv.some(([a,b])=>t>=a&&t<b)}
-function fBuild(){
-  if(fReady)return;fReady=true;
-  const base=document.querySelector('#stations .sysmap');if(!base)return;
+const F_INST=[];let fCur=0,fBuilt=false;
+function fOn(iv,t){return iv.some(([a,b])=>t>=a&&t<b)}
+function fSlideHTML(b,i){return `<div class="fslide" data-i="${i}"${i?' inert aria-hidden="true"':''}><p class="mono fhead"></p><div class="fgrid"><div class="fmapwrap"><div class="mapframe fmapHost"></div></div><div class="fpanel"><div class="fnow"><div class="fmon"><span class="fm">1</span><small><span class="fmw">Month</span> · <span class="fmo"></span></small></div></div><p class="fcap" aria-live="polite"></p><div class="fctl"><button class="btn primary fplay" type="button">Play</button><input class="frange" type="range" min="0" max="${b.max}" step="1" value="${b.start}"></div><div class="lanes"></div><p class="fend"><span class="fendt"></span> <a class="btn primary fendamz" href="#" target="_blank" rel="noopener"></a></p></div></div></div>`}
+function fMake(b,root){
+  const q=s=>root.querySelector(s);
+  const base=document.querySelector('#stations .sysmap');
   const m=base.cloneNode(true);m.classList.add('fmap');m.removeAttribute('role');m.setAttribute('aria-hidden','true');
   m.querySelectorAll('.node').forEach(n=>{n.removeAttribute('tabindex');n.removeAttribute('role')});
-  const NS='http://www.w3.org/2000/svg',g=document.createElementNS(NS,'g');
-  F_CH.forEach(c=>{
-    const s=F_ST[c.st],r=46,x=s.x+r*Math.cos(c.a*Math.PI/180),y=s.y+r*Math.sin(c.a*Math.PI/180);
+  if(b.extra)m.insertAdjacentHTML('beforeend',b.extra);
+  const NS='http://www.w3.org/2000/svg',g=document.createElementNS(NS,'g'),dots=[];
+  b.chars.forEach(c=>c.stays.forEach(sy=>{
+    const s=F_ST[sy.st],r=46,x=s.x+r*Math.cos(sy.a*Math.PI/180),y=s.y+r*Math.sin(sy.a*Math.PI/180);
     const w=document.createElementNS(NS,'g');w.setAttribute('transform',`translate(${x.toFixed(1)} ${y.toFixed(1)})`);
-    w.innerHTML=`<circle class="fring" r="11" style="stroke:var(${c.c})"></circle><g class="fdot" data-id="${c.id}"><circle class="halo" r="19" style="fill:var(${c.c})"></circle><circle class="core" r="11" style="fill:var(${c.c})"></circle><text>${c.n[0]}</text><title></title></g>`;
-    g.appendChild(w);
-  });
-  m.appendChild(g);$('#fmapHost').appendChild(m);
-  const lanes=$('#lanes');
-  lanes.innerHTML=F_CH.map(c=>{
-    const bars=c.iv.map(([a,b])=>{const A=Math.max(a,F_T0),B=Math.min(b,F_T0+F_SPAN);return `<b style="left:${((A-F_T0)/F_SPAN*100).toFixed(2)}%;width:${((B-A)/F_SPAN*100).toFixed(2)}%;background:var(${c.c})"></b>`}).join('');
-    return `<div class="lane" data-id="${c.id}"><span class="ln"><i style="background:var(${c.c})"></i><span class="lnn"></span> <small></small></span><div class="lt">${bars}</div></div>`;
-  }).join('')+'<div class="lph"><i id="fph"></i></div>';
-  const rg=$('#frange');
-  rg.addEventListener('input',()=>{fStop();fSet(+rg.value)});
-  $('#fplay').onclick=()=>{
-    if(fTimer){fStop();return}
-    if(+rg.value>=F_MAX)rg.value=0;
-    $('#fplay').textContent=T[lang].fpause;
-    fTimer=setInterval(()=>{const v=+rg.value+1;rg.value=v;fSet(v);if(v>=F_MAX)fStop()},85);
+    w.innerHTML=`<circle class="fring" r="11" style="stroke:var(${c.c})"></circle><g class="fdot"><circle class="halo" r="19" style="fill:var(${c.c})"></circle><circle class="core" r="11" style="fill:var(${c.c})"></circle><text>${c.n[0]}</text><title></title></g>`;
+    g.appendChild(w);dots.push({c,sy,el:w.querySelector('.fdot'),ring:w.querySelector('.fring'),on:undefined});
+  }));
+  m.appendChild(g);q('.fmapHost').appendChild(m);
+  const span=b.max/10;
+  q('.lanes').innerHTML=b.chars.map(c=>{
+    let bars;
+    if(c.off)bars='<b class="off" style="left:0;width:100%"></b><span class="offt"></span>';
+    else bars=c.stays.map(sy=>sy.iv.map(([a,z])=>{const A=Math.max(a,b.t0),Z=Math.min(z,b.t0+span);if(Z<=A)return '';return `<b style="left:${((A-b.t0)/span*100).toFixed(2)}%;width:${((Z-A)/span*100).toFixed(2)}%;background:var(${c.c})"></b>`}).join('')).join('');
+    return `<div class="lane"><span class="ln"><i style="background:var(${c.c})"></i><span class="lnn"></span> <small></small></span><div class="lt">${bars}</div></div>`;
+  }).join('')+'<div class="lph"><i class="fph"></i></div>';
+  const rg=q('.frange'),btn=q('.fplay');let timer=null;
+  function stop(){if(timer){clearInterval(timer);timer=null}btn.textContent=T[lang].fplay}
+  function set(v){
+    const t=b.t0+v/10,L=lang;
+    q('.fm').textContent=Math.floor(v/10)+1;
+    dots.forEach(d=>{
+      const on=fOn(d.sy.iv,t);
+      if(d.on!==undefined&&d.on!==on){d.ring.classList.remove('pop');void d.ring.getBoundingClientRect();d.ring.classList.add('pop')}
+      d.on=on;d.el.classList.toggle('on',on);
+      d.el.querySelector('title').textContent=(L==='hr'?d.c.hn:d.c.n)+' · '+F_ST[d.sy.st][L];
+    });
+    let cap='';b.ev.forEach(e=>{if(t>=e.t-.001)cap=e[L]});
+    q('.fcap').textContent=cap;
+    q('.fph').style.left=(v/b.max*100)+'%';
+    rg.setAttribute('aria-valuetext',(L==='hr'?'Mjesec ':'Month ')+(Math.floor(v/10)+1)+(cap?': '+cap:''));
+  }
+  rg.addEventListener('input',()=>{stop();set(+rg.value)});
+  btn.onclick=()=>{
+    if(timer){stop();return}
+    if(+rg.value>=b.max)rg.value=0;
+    btn.textContent=T[lang].fpause;
+    timer=setInterval(()=>{const v=+rg.value+1;rg.value=v;set(v);if(v>=b.max)stop()},b.max>60?85:240);
   };
+  function render(){
+    const L=lang;
+    q('.fhead').textContent=b.head[L];
+    q('.fmw').textContent=T[L].fmonth;q('.fmo').textContent=(L==='hr'?'od ':'of ')+b.months;
+    q('.fendt').textContent=T[L].fend;const a=q('.fendamz');a.href=AMZ(b.id);a.textContent=T[L].amz;
+    root.querySelectorAll('.lane').forEach((l,i)=>{
+      const c=b.chars[i];l.querySelector('.lnn').textContent=L==='hr'?c.hn:c.n;
+      l.querySelector('small').textContent=c.off?'':(c.stays.length?(c.stays.length>1?'→ ':'')+F_ST[c.stays[c.stays.length-1].st][L]:'');
+      const o=l.querySelector('.offt');if(o)o.textContent=L==='hr'?'izvan karte':'off the map';
+    });
+    rg.setAttribute('aria-label',L==='hr'?'Vrijeme u mjesecima':'Time in months');
+    if(!timer)btn.textContent=T[L].fplay;
+    set(+rg.value);
+  }
+  return {render,stop};
 }
-function fStop(){if(fTimer){clearInterval(fTimer);fTimer=null}const b=$('#fplay');if(b)b.textContent=T[lang].fplay}
-function fSet(v){
-  const t=F_T0+v/10,L=lang;
-  $('#fm').textContent=Math.floor(v/10)+1;
-  F_CH.forEach(c=>{
-    const on=fOn(c,t),el=document.querySelector(`.fdot[data-id="${c.id}"]`);if(!el)return;
-    if(fState[c.id]!==undefined&&fState[c.id]!==on){const ring=el.parentNode.querySelector('.fring');ring.classList.remove('pop');void ring.getBoundingClientRect();ring.classList.add('pop')}
-    fState[c.id]=on;el.classList.toggle('on',on);
-    const nm=L==='hr'?c.hn:c.n,stn=F_ST[c.st][L];
-    el.querySelector('title').textContent=nm+' · '+stn+(on?'':' ('+(L==='hr'?'nije tu':'away')+')');
+function fGo(i){
+  fCur=Math.max(0,Math.min(F_BOOKS.length-1,i));
+  $('#ftrack').style.transform=`translateX(${-100*fCur}%)`;
+  document.querySelectorAll('#ftrack .fslide').forEach((s,k)=>{if(k===fCur){s.removeAttribute('inert');s.removeAttribute('aria-hidden')}else{s.setAttribute('inert','');s.setAttribute('aria-hidden','true')}});
+  document.querySelectorAll('.fpill').forEach((p,k)=>{p.classList.toggle('on',k===fCur);p.setAttribute('aria-pressed',k===fCur)});
+  $('#fprev').disabled=fCur===0;$('#fnext').disabled=fCur===F_BOOKS.length-1;
+  F_INST.forEach((f,k)=>{if(k!==fCur)f.stop()});
+}
+function fBuild(){
+  if(fBuilt)return;fBuilt=true;
+  if(!document.querySelector('#stations .sysmap'))return;
+  $('#ftrack').innerHTML=F_BOOKS.map(fSlideHTML).join('');
+  document.querySelectorAll('#ftrack .fslide').forEach((s,i)=>F_INST.push(fMake(F_BOOKS[i],s)));
+  $('#fprev').onclick=()=>fGo(fCur-1);$('#fnext').onclick=()=>fGo(fCur+1);
+  document.querySelectorAll('.fpill').forEach(p=>p.onclick=()=>fGo(+p.dataset.i));
+  document.addEventListener('keydown',e=>{
+    if(e.target.closest('input,textarea,button'))return;
+    const f=$('#follow').getBoundingClientRect(),s=$('#series').getBoundingClientRect();
+    if(f.top<innerHeight*.6&&f.bottom>innerHeight*.3&&!(s.top<innerHeight&&s.bottom>0)){if(e.key==='ArrowRight')fGo(fCur+1);if(e.key==='ArrowLeft')fGo(fCur-1)}
   });
-  let cap='';F_EV.forEach(e=>{if(t>=e.t-.001)cap=e[L]});
-  $('#fcap').textContent=cap;
-  $('#fph').style.left=(v/F_MAX*100)+'%';
-  const rg=$('#frange');rg.setAttribute('aria-valuetext',(L==='hr'?'Mjesec ':'Month ')+(Math.floor(v/10)+1)+(cap?': '+cap:''));
+  let sx=0,sy=0;const vp=$('#fviewport');
+  vp.addEventListener('touchstart',e=>{sx=e.touches[0].clientX;sy=e.touches[0].clientY},{passive:true});
+  vp.addEventListener('touchend',e=>{if(e.target.closest('input'))return;const dx=e.changedTouches[0].clientX-sx,dy=e.changedTouches[0].clientY-sy;if(Math.abs(dx)>70&&Math.abs(dy)<45)fGo(fCur+(dx<0?1:-1))},{passive:true});
+  fGo(0);
 }
 function renderFollow(){
-  fBuild();if(!fReady||!$('#lanes').children.length)return;
-  const L=lang;
-  document.querySelectorAll('#lanes .lane').forEach(l=>{const c=F_CH.find(x=>x.id===l.dataset.id);l.querySelector('.lnn').textContent=L==='hr'?c.hn:c.n;l.querySelector('small').textContent=F_ST[c.st][L]});
-  $('#frange').setAttribute('aria-label',L==='hr'?'Vrijeme u mjesecima':'Time in months');
-  $('#fendAmz').href=AMZ(1);
-  if(!fTimer)$('#fplay').textContent=T[L].fplay;
-  fSet(+$('#frange').value);
+  fBuild();if(!fBuilt||!F_INST.length)return;
+  document.querySelectorAll('.fpill').forEach((p,k)=>p.textContent=F_BOOKS[k].pill[lang]);
+  $('#fprev').setAttribute('aria-label',lang==='hr'?'Prethodna knjiga':'Previous book');$('#fnext').setAttribute('aria-label',lang==='hr'?'Sljedeća knjiga':'Next book');
+  F_INST.forEach(f=>f.render());
 }
 applyLang();observe();
 document.querySelectorAll('.tri article').forEach(a=>a.classList.add('shift'));observe();
