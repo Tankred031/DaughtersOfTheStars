@@ -138,6 +138,41 @@ h2{font-size:clamp(1.7rem,4vw,2.9rem);max-width:18em}
 .mapnote{color:var(--muted);margin:12px 2px 0}
 @media (max-width:900px){.sysgrid{grid-template-columns:minmax(0,1fr)}.mapcol{position:static;max-width:420px;margin-inline:auto}}
 .tri article.hl{border-color:var(--c);box-shadow:0 0 0 2px var(--c)}
+
+/* follow the characters */
+.fgrid{display:grid;grid-template-columns:minmax(0,400px) minmax(0,1fr);gap:clamp(20px,4vw,48px);margin-top:36px;align-items:start}
+.fmap .node{cursor:default}
+.fmap .node:hover .ml{fill:#f1f4ff}
+.fdot{transition:opacity .5s ease,transform .5s cubic-bezier(.2,.7,.2,1);transform-box:fill-box;transform-origin:center;opacity:0;transform:scale(.25)}
+.fdot.on{opacity:1;transform:scale(1)}
+.fdot .core{stroke:#fff;stroke-opacity:.85;stroke-width:1.6}
+.fdot .halo{opacity:.28}
+.fdot text{font:700 12.5px var(--mono);fill:#07101f;text-anchor:middle;dominant-baseline:central;pointer-events:none}
+.fring{fill:none;stroke-width:2;opacity:0;transform-box:fill-box;transform-origin:center}
+.fring.pop{animation:fring .9s ease-out}
+@keyframes fring{from{opacity:.9;transform:scale(1)}to{opacity:0;transform:scale(3.4)}}
+.fpanel{min-width:0}
+.fnow{display:flex;align-items:baseline;gap:18px;flex-wrap:wrap}
+.fmon{font:700 clamp(2.6rem,6vw,4rem)/1 var(--display,inherit);letter-spacing:-.02em}
+.fmon small{font:500 .78rem var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-left:8px}
+.fcap{margin:14px 0 0;min-height:3.2em;font-size:1.1rem;color:var(--fg)}
+.fctl{display:flex;gap:14px;align-items:center;margin:18px 0 26px}
+.fctl .btn{padding:10px 18px;flex:none;min-width:104px;justify-content:center}
+.fctl input[type=range]{flex:1;min-width:0;accent-color:#ffb547;height:32px;cursor:pointer}
+.lanes{position:relative;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--card)}
+.lane{display:grid;grid-template-columns:132px minmax(0,1fr);align-items:center;gap:10px;padding:6px 0}
+.ln{font-size:.95rem;display:flex;align-items:center;gap:8px;white-space:nowrap}
+.ln i{width:10px;height:10px;border-radius:50%;flex:none}
+.ln small{font:400 .68rem var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.lt{position:relative;height:10px;border-radius:6px;background:color-mix(in srgb,var(--fg) 10%,transparent)}
+.lt b{position:absolute;top:0;bottom:0;border-radius:6px;opacity:.9}
+.lph{position:absolute;top:8px;bottom:8px;left:158px;right:16px;pointer-events:none}
+.lph i{position:absolute;top:-4px;bottom:-4px;width:2px;margin-left:-1px;background:#ffb547;box-shadow:0 0 10px #ffb547}
+.fend{margin:22px 0 0;display:flex;gap:16px;align-items:center;flex-wrap:wrap;color:var(--muted)}
+.fend .btn{padding:11px 18px}
+@media (max-width:900px){.fgrid{grid-template-columns:minmax(0,1fr)}.fmapwrap{max-width:420px;margin-inline:auto;width:100%}}
+@media (max-width:520px){.lane{grid-template-columns:104px minmax(0,1fr)}.lph{left:130px}.ln small{display:none}.fctl .btn{min-width:84px}}
+@media (prefers-reduced-motion:reduce){.fdot{transition:none}.fring.pop{animation:none}}
 /* three stations */
 .tri{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;margin-top:0}
 .tri article{padding:26px;background:var(--card);border:1px solid var(--line);border-radius:14px;position:relative;overflow:hidden;transition:transform .25s}
@@ -316,6 +351,22 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-bet
   </div></div>
 </div></section>
 
+<section id="follow"><div class="wrap">
+  <div class="mono kicker" data-t="kf">Follow the characters</div>
+  <h2 data-t="h2fl">Watch the lights go on, and off.</h2>
+  <p class="intro" data-t="introf">Drag the slider or press play. Every dot is a person: it lights up when they reach a station and goes dark when they leave. Book I, its first fourteen months.</p>
+  <div class="fgrid">
+    <div class="fmapwrap"><div class="mapframe" id="fmapHost"></div></div>
+    <div class="fpanel">
+      <div class="fnow"><div class="fmon"><span id="fm">7</span><small><span data-t="fmonth">Month</span> · <span data-t="fof">of 14</span></small></div></div>
+      <p class="fcap" id="fcap" aria-live="polite"></p>
+      <div class="fctl"><button class="btn primary" id="fplay" type="button">Play</button><input id="frange" type="range" min="0" max="139" step="1" value="115" aria-label="Time in months"></div>
+      <div class="lanes" id="lanes"></div>
+      <p class="fend"><span data-t="fend">The map stops here. What happens next is in the book.</span> <a class="btn primary" id="fendAmz" href="#" target="_blank" rel="noopener" data-t="amz">Available on Amazon</a></p>
+    </div>
+  </div>
+</div></section>
+
 <section class="shelf" id="series"><div class="wrap">
   <div class="mono kicker" data-t="k2">The books</div>
   <h2 data-t="h2b">Three novels. One long story.</h2>
@@ -385,6 +436,7 @@ const CAST=[
  {n:'Naya',c:'--b3',g:'N',en:'Goes into the unknown on Janus, and nothing is the same after.',hr:'Na Janusu ulazi u nepoznato, i ništa poslije nije isto.'},
  {n:'Adrian',c:'--b5',g:'A',en:'Steady hands on the Janus console when the signal comes in.',hr:'Mirne ruke za konzolom na Janusu kad stigne signal.'},
  {n:'David',c:'--b2',g:'D',en:'Jana’s colleague on Aegis. Keeps telling her the sensors show nothing unusual.',hr:'Janin kolega na Aegisu. Stalno joj govori da senzori ne pokazuju ništa neobično.'},
+ {n:'Katarina',c:'--b7',g:'K',en:'A battle-hardened army major sent to audit Vesper. She arrives with unusual cargo and a cigarette.',hr:'Iskusna majorica poslana u reviziju Vespera. Stiže s neobičnim teretom i cigaretom.'},
  {n:'Jana',c:'--b4',g:'J',en:'Stationed on Aegis, with the uneasy feeling that someone is watching her.',hr:'Služi na Aegisu s nelagodnim osjećajem da je netko promatra.'}
 ];
 const PAGES=[
@@ -394,7 +446,7 @@ const PAGES=[
 const TICK={en:['Three stations. One border.','The enemy is already inside.','Nobody comes back the same.'],
             hr:['Tri stanice. Jedna granica.','Neprijatelj je već unutra.','Nitko se ne vrati isti.']};
 const T={
- en:{brand:'Daughters of the Stars',nav1:'The stations',nav2:'The books',nav3:'Read a page',nav4:'The cast',eyebrow:'A space-opera series by Tankred Kralj',h1:'Daughters of the Stars',
+ en:{kf:'Follow the characters',h2fl:'Watch the lights go on, and off.',introf:'Drag the slider or press play. Every dot is a person: it lights up when they reach a station and goes dark when they leave. Book I, its first fourteen months.',fmonth:'Month',fof:'of 14',fplay:'Play',fpause:'Pause',fend:'The map stops here. What happens next is in the book.',brand:'Daughters of the Stars',nav1:'The stations',nav2:'The books',nav3:'Read a page',nav4:'The cast',eyebrow:'A space-opera series by Tankred Kralj',h1:'Daughters of the Stars',
   lead:'Three isolated stations on the edge of the Federation. A signal from the dark. And the people who keep the lights on while the unknown closes in.',cta1:'Meet the books →',cta2:'Read a first page',f1:'books',f2:'stations',f3:'story',f4:'truce',
   k1:'The setting',h2a:'Three stations. Three kinds of trouble.',introa:'The Three Stations Project put one outpost in each corner of a lonely border. None of them was built for what is coming, and all of them end up in the middle of it.',
   s1m:'Station I',s1:'A cold, sandy world under twin suns, with a base dug deep against minus-120-degree nights. The hub of the defensive chain, and a new officer who has to make it hers.',
@@ -406,7 +458,7 @@ const T={
   closep:'These books have no marketing budget and no famous name behind them. They only have readers who tell other readers. If one of these covers got you, send the link on.',
   copy:'Copy the link',cta3:'Back to the books',foot:'Daughters of the Stars is written and published by Tankred Kralj, Osijek, Croatia.',
   prev:'← Previous',next:'Next →',isbn:'ISBN',buy:'Available on Amazon',amz:'Available on Amazon',read:'Read the opening',first:'Start with Book I',copied:'Link copied. Thank you.',copyfail:'Copy this address: '},
- hr:{brand:'Kćeri zvijezda',nav1:'Stanice',nav2:'Knjige',nav3:'Pročitaj stranicu',nav4:'Likovi',eyebrow:'Svemirska saga Tankreda Kralja',h1:'Kćeri zvijezda',
+ hr:{kf:'Prati likove',h2fl:'Gledaj kako se svjetla pale i gase.',introf:'Povuci klizač ili pritisni Pokreni. Svaka točkica je jedna osoba: pali se kad stigne na stanicu, a gasi kad je napusti. I. knjiga, prvih četrnaest mjeseci.',fmonth:'Mjesec',fof:'od 14',fplay:'Pokreni',fpause:'Pauza',fend:'Karta staje ovdje. Što se dalje događa, piše u knjizi.',brand:'Kćeri zvijezda',nav1:'Stanice',nav2:'Knjige',nav3:'Pročitaj stranicu',nav4:'Likovi',eyebrow:'Svemirska saga Tankreda Kralja',h1:'Kćeri zvijezda',
   lead:'Tri osamljene stanice na rubu Federacije. Signal iz tame. I ljudi koji drže svjetla upaljenima dok se nepoznato približava.',cta1:'Upoznaj knjige →',cta2:'Pročitaj prvu stranicu',f1:'knjiga',f2:'stanice',f3:'priča',f4:'primirje',
   k1:'Svijet',h2a:'Tri stanice. Tri vrste nevolje.',introa:'Projekt Tri stanice postavio je po jedan stup u svaki kut osamljene granice. Nijedna nije građena za ono što dolazi, a sve su završile usred toga.',
   s1m:'Stanica I',s1:'Hladan, pjeskovit svijet pod dva sunca, s bazom ukopanom u zemlju zbog noći od minus 120 stupnjeva. Čvorište obrambenog lanca i nova časnica koja ga mora učiniti svojim.',
@@ -505,7 +557,7 @@ function applyLang(){
   document.querySelectorAll('[data-t]').forEach(e=>{if(t[e.dataset.t]!==undefined)e.textContent=t[e.dataset.t]});
   $('#langEN').setAttribute('aria-pressed',lang==='en');$('#langHR').setAttribute('aria-pressed',lang==='hr');
   document.title=lang==='hr'?'Kćeri zvijezda':'Daughters of the Stars';
-  renderThumbs();renderDetail();renderPages();renderCast();renderTicker();renderLinks();
+  renderThumbs();renderDetail();renderPages();renderCast();renderTicker();renderLinks();if(typeof renderFollow==='function'&&typeof fBuild==='function')renderFollow();
 }
 $('#langEN').onclick=()=>{lang='en';try{localStorage.setItem('dots-lang',lang)}catch(e){}applyLang()};
 $('#langHR').onclick=()=>{lang='hr';try{localStorage.setItem('dots-lang',lang)}catch(e){}applyLang()};
@@ -560,6 +612,83 @@ sky($('#sky'),{n:1700,seed:11});sky($('#sky2'),{n:1100,seed:29});
 
 document.querySelectorAll('.sysmap .node').forEach(n=>{const go=()=>{const m={vesper:0,janus:1,aegis:2}[n.dataset.st];if(m===undefined)return;const cards=document.querySelectorAll('.tri article');cards.forEach(c=>c.classList.remove('hl'));cards[m].classList.add('hl');cards[m].scrollIntoView({behavior:RM?'auto':'smooth',block:'center'})};n.onclick=go;n.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go()}}});
 document.querySelectorAll('.tri article').forEach((c,i)=>{const st=['vesper','janus','aegis'][i];const n=document.querySelector('.sysmap .node[data-st="'+st+'"]');c.addEventListener('mouseenter',()=>n&&n.classList.add('on'));c.addEventListener('mouseleave',()=>n&&n.classList.remove('on'))});
+
+/* ---------- follow the characters (Book I) ---------- */
+const F_T0=-22.5,F_MAX=139;
+const F_CH=[
+ {id:'anya',n:'Anya',hn:'Anja',c:'--b1',st:'vesper',a:195,iv:[[-22.5,99]]},
+ {id:'frank',n:'Frank',hn:'Frank',c:'--b6',st:'vesper',a:225,iv:[[-22.5,-10.4]]},
+ {id:'kat',n:'Katarina',hn:'Katarina',c:'--b7',st:'vesper',a:255,iv:[[-9.4,99]]},
+ {id:'naya',n:'Naya',hn:'Naja',c:'--b3',st:'janus',a:165,iv:[[-16.5,99]]},
+ {id:'adrian',n:'Adrian',hn:'Adrian',c:'--b5',st:'janus',a:205,iv:[[-16.5,99]]},
+ {id:'jana',n:'Jana',hn:'Jana',c:'--b4',st:'aegis',a:330,iv:[[-22,99]]},
+ {id:'david',n:'David',hn:'David',c:'--b2',st:'aegis',a:0,iv:[[-22,-14.5],[-11.5,99]]}
+];
+const F_ST={vesper:{x:362,y:625,en:'Vesper',hr:'Vesper'},janus:{x:229,y:104,en:'Janus',hr:'Janus'},aegis:{x:567,y:1103,en:'Aegis',hr:'Aegis'}};
+const F_EV=[
+ {t:-22.5,en:'Anya arrives on Vesper. Frank got there three hours earlier.',hr:'Anja stiže na Vesper. Frank je stigao tri sata prije.'},
+ {t:-22,en:'Jana arrives on Aegis. David, Technician First Class, is already there.',hr:'Jana stiže na Aegis. David, tehničar prve klase, već je tamo.'},
+ {t:-16.5,en:'Naya and Adrian reach Janus on the same shuttle.',hr:'Naja i Adrian stižu na Janus istim šatlom.'},
+ {t:-14.5,en:'David leaves Aegis.',hr:'David napušta Aegis.'},
+ {t:-11.5,en:'David is back on Aegis.',hr:'David je opet na Aegisu.'},
+ {t:-10.4,en:'Frank leaves Vesper on the first shuttle out.',hr:'Frank napušta Vesper prvim šatlom.'},
+ {t:-9.4,en:'Major Katarina lands on Vesper with unusual cargo.',hr:'Majorica Katarina slijeće na Vesper s neobičnim teretom.'}
+];
+const F_SPAN=F_MAX/10;
+let fState={},fPrev=null,fTimer=null,fReady=false;
+function fOn(c,t){return c.iv.some(([a,b])=>t>=a&&t<b)}
+function fBuild(){
+  if(fReady)return;fReady=true;
+  const base=document.querySelector('#stations .sysmap');if(!base)return;
+  const m=base.cloneNode(true);m.classList.add('fmap');m.removeAttribute('role');m.setAttribute('aria-hidden','true');
+  m.querySelectorAll('.node').forEach(n=>{n.removeAttribute('tabindex');n.removeAttribute('role')});
+  const NS='http://www.w3.org/2000/svg',g=document.createElementNS(NS,'g');
+  F_CH.forEach(c=>{
+    const s=F_ST[c.st],r=46,x=s.x+r*Math.cos(c.a*Math.PI/180),y=s.y+r*Math.sin(c.a*Math.PI/180);
+    const w=document.createElementNS(NS,'g');w.setAttribute('transform',`translate(${x.toFixed(1)} ${y.toFixed(1)})`);
+    w.innerHTML=`<circle class="fring" r="11" style="stroke:var(${c.c})"></circle><g class="fdot" data-id="${c.id}"><circle class="halo" r="19" style="fill:var(${c.c})"></circle><circle class="core" r="11" style="fill:var(${c.c})"></circle><text>${c.n[0]}</text><title></title></g>`;
+    g.appendChild(w);
+  });
+  m.appendChild(g);$('#fmapHost').appendChild(m);
+  const lanes=$('#lanes');
+  lanes.innerHTML=F_CH.map(c=>{
+    const bars=c.iv.map(([a,b])=>{const A=Math.max(a,F_T0),B=Math.min(b,F_T0+F_SPAN);return `<b style="left:${((A-F_T0)/F_SPAN*100).toFixed(2)}%;width:${((B-A)/F_SPAN*100).toFixed(2)}%;background:var(${c.c})"></b>`}).join('');
+    return `<div class="lane" data-id="${c.id}"><span class="ln"><i style="background:var(${c.c})"></i><span class="lnn"></span> <small></small></span><div class="lt">${bars}</div></div>`;
+  }).join('')+'<div class="lph"><i id="fph"></i></div>';
+  const rg=$('#frange');
+  rg.addEventListener('input',()=>{fStop();fSet(+rg.value)});
+  $('#fplay').onclick=()=>{
+    if(fTimer){fStop();return}
+    if(+rg.value>=F_MAX)rg.value=0;
+    $('#fplay').textContent=T[lang].fpause;
+    fTimer=setInterval(()=>{const v=+rg.value+1;rg.value=v;fSet(v);if(v>=F_MAX)fStop()},85);
+  };
+}
+function fStop(){if(fTimer){clearInterval(fTimer);fTimer=null}const b=$('#fplay');if(b)b.textContent=T[lang].fplay}
+function fSet(v){
+  const t=F_T0+v/10,L=lang;
+  $('#fm').textContent=Math.floor(v/10)+1;
+  F_CH.forEach(c=>{
+    const on=fOn(c,t),el=document.querySelector(`.fdot[data-id="${c.id}"]`);if(!el)return;
+    if(fState[c.id]!==undefined&&fState[c.id]!==on){const ring=el.parentNode.querySelector('.fring');ring.classList.remove('pop');void ring.getBoundingClientRect();ring.classList.add('pop')}
+    fState[c.id]=on;el.classList.toggle('on',on);
+    const nm=L==='hr'?c.hn:c.n,stn=F_ST[c.st][L];
+    el.querySelector('title').textContent=nm+' · '+stn+(on?'':' ('+(L==='hr'?'nije tu':'away')+')');
+  });
+  let cap='';F_EV.forEach(e=>{if(t>=e.t-.001)cap=e[L]});
+  $('#fcap').textContent=cap;
+  $('#fph').style.left=(v/F_MAX*100)+'%';
+  const rg=$('#frange');rg.setAttribute('aria-valuetext',(L==='hr'?'Mjesec ':'Month ')+(Math.floor(v/10)+1)+(cap?': '+cap:''));
+}
+function renderFollow(){
+  fBuild();if(!fReady||!$('#lanes').children.length)return;
+  const L=lang;
+  document.querySelectorAll('#lanes .lane').forEach(l=>{const c=F_CH.find(x=>x.id===l.dataset.id);l.querySelector('.lnn').textContent=L==='hr'?c.hn:c.n;l.querySelector('small').textContent=F_ST[c.st][L]});
+  $('#frange').setAttribute('aria-label',L==='hr'?'Vrijeme u mjesecima':'Time in months');
+  $('#fendAmz').href=AMZ(1);
+  if(!fTimer)$('#fplay').textContent=T[L].fplay;
+  fSet(+$('#frange').value);
+}
 applyLang();observe();
 document.querySelectorAll('.tri article').forEach(a=>a.classList.add('shift'));observe();
 </script>

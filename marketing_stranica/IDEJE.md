@@ -42,3 +42,11 @@ Zamisao:
 - Izašle su I. i II. knjiga (Amazon: I. 16.11.2026., II. 7.12.2026.; Kindle $3.74, meki uvez $11.99 / $10.99).
 - Amazon gumbi traže „Tankred Kralj Daughters of the Stars“ (naslov serije, jer se po podnaslovu ne nalazi); izravni linkovi idu u `LINKS` kad ih bude.
 - Izravni Amazon linkovi su u `LINKS`: I. = https://www.amazon.com/dp/B0HRW4Z4LH (Kindle ASIN), II. = https://www.amazon.com/dp/953474283X (ISBN-10 mekog uveza). Hero i završni gumb vode na I. knjigu.
+
+## Karta s točkicama (I. knjiga) — napravljena
+- Sekcija `#follow` na stranici: klon karte sustava + klizač (14 mjeseci, od dolaska Anye na Vesper do ~mjeseca 14), gumb Play, tablica prisutnosti (trake po liku) i opis zadnjeg događaja.
+- Podaci su u JS-u (`F_CH`, `F_EV`): Anya, Frank, Katarina (Vesper); Naya, Adrian (Janus); Jana, David (Aegis). Točkica se pali/gasi i ima prsten pri promjeni.
+- Namjerno stane na t ≈ −8,6 (mjesec 14): nakon toga su glavni preokreti I. knjige (poglavlja 34–53), pa karta ne otkriva kraj.
+- Vremena iz `timeline_raw.csv`. Iznimka: dolazak Katarine stavljen na t = −9,4 jer tekst (poglavlje 18) kaže „u drugom mjesecu nakon što je otišao [Frank]“; u CSV-u je −9,8 (to je najvjerojatnije malo prerano, vrijedi provjeriti u vremenskoj liniji).
+- Frank odlazi s Vespera prvim šatlom (poglavlje 15, ~−10,4); što je poslije s njim nije prikazano (spoiler).
+- II. knjiga još nije na karti: treba odluku koja mjesta (Caleum, orbitalna postaja, neprijateljski teritorij) smiju biti na karti i koliki dio II. se smije prikazati.
