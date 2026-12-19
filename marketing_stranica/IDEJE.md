@@ -41,3 +41,4 @@ Zamisao:
 - Rat se ne spominje na stranici („nije sve rat u knjigama“); naglasak je na stanicama i ljudima.
 - Izašle su I. i II. knjiga (Amazon: I. 16.11.2026., II. 7.12.2026.; Kindle $3.74, meki uvez $11.99 / $10.99).
 - Amazon gumbi traže „Tankred Kralj Daughters of the Stars“ (naslov serije, jer se po podnaslovu ne nalazi); izravni linkovi idu u `LINKS` kad ih bude.
+- Izravni Amazon linkovi su u `LINKS`: I. = https://www.amazon.com/dp/B0HRW4Z4LH (Kindle ASIN), II. = https://www.amazon.com/dp/953474283X (ISBN-10 mekog uveza). Hero i završni gumb vode na I. knjigu.
