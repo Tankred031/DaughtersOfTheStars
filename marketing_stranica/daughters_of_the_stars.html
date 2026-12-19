@@ -93,8 +93,9 @@ h2{font-size:clamp(1.7rem,4vw,2.9rem);max-width:18em}
 .dcov img{display:block;width:100%;height:auto;border-radius:inherit}
 .dcov.d1{--g:#4c9bff;left:50%;transform:translateX(-94%) rotate(-7deg)}
 .dcov.d2{--g:#6fb0ff;left:50%;transform:translateX(-6%) translateY(36px) rotate(6deg)}
-.dcov.d1:hover{transform:translateX(-94%) translateY(-10px) rotate(-5deg)}
-.dcov.d2:hover{transform:translateX(-6%) translateY(26px) rotate(4deg)}
+.dcov.d1{z-index:1}.dcov.d2{z-index:2}
+.dcov.d1:hover,.dcov.d1:focus-visible{z-index:3;transform:translateX(-90%) translateY(-12px) rotate(-3deg) scale(1.04)}
+.dcov.d2:hover,.dcov.d2:focus-visible{z-index:3;transform:translateX(-10%) translateY(24px) rotate(3deg) scale(1.04)}
 @media (max-width:860px){.duo{height:340px}}
 .sthead{max-width:46em}
 .tri article{padding:0}
