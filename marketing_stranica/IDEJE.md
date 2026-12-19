@@ -34,3 +34,10 @@ Zamisao:
 - Putovanja iz I. knjige: Vesper je 2 h od Veridije; jurišna flota od Vespera do Janusa 6–8 h. Udaljenosti nisu u mjerilu.
 - Zvijezde na autorovoj karti (ružičasti prstenovi): jedna uz Janus (sustav s Caleumom i Merodom), dvije uz Vesper (dva sunca), jedna uz Veridiu, jedna uz Aegis/Krios.
 - Za buduću interaktivnu kartu s točkicama likova kroz vrijeme treba dodati ostale svjetove tek kad se otvore odgovarajuće knjige.
+
+
+## Odluke autora (prosinac)
+- Krios ostaje na karti (Aegis je orbitalna stanica iznad Kriosa).
+- Rat se ne spominje na stranici („nije sve rat u knjigama“); naglasak je na stanicama i ljudima.
+- Izašle su I. i II. knjiga (Amazon: I. 16.11.2026., II. 7.12.2026.; Kindle $3.74, meki uvez $11.99 / $10.99).
+- Amazon gumbi traže „Tankred Kralj Daughters of the Stars“ (naslov serije, jer se po podnaslovu ne nalazi); izravni linkovi idu u `LINKS` kad ih bude.
