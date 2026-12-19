@@ -28,6 +28,7 @@ Zamisao:
 - Pazi na spoilere: stranica je marketinška, pa možda skriti kasnija zbivanja ili prikazati samo do odabrane knjige.
 
 ## Karta sustava (stranica)
-- Autorova velika karta svemira (s Aetherna/Aeterna, Kalem, Neraxos, Vaelis, Caleum…) NE koristi se na javnoj stranici jer otkriva kasnije knjige i spoilere; imamo dvije verzije (11.webp, 12.webp u sesiji), ne vide se Vesper/Aegis/Veridia.
-- Na stranici je shematska karta koju sam nacrtao iz teksta I. knjige: Veridia (matični svijet), Vesper (2 h od Veridije, dva sunca), Janus (prva crta, mjesec uz plinovitog diva; 6–8 h od Vespera jurišnom flotom), Aegis (najudaljenija postaja). Udaljenosti nisu u mjerilu.
-- Za buduću interaktivnu kartu s točkicama likova potrebna je autorova karta u kojoj su stanice označene, ili da autor kaže gdje je što.
+- Autorova velika karta (slika 14.webp u sesiji: Veridia, Vesper, Janus, Caleum, Merod, Orbus, Saret, Wellos, Aegis/Krios, Vaelis, Kalem, Neraxus, Aetherna/Raxen, Ger/Archeron, Zimyet, Tessok/Imrel/Ovaru…) sadrži spoilere. Na javnoj stranici je izrezak samo s četiri svijeta: Veridia, Vesper, Janus i Aegis (orbitalna stanica iznad planeta Krios), s pravim relativnim položajima s autorove karte, ali u mom crtežu.
+- Putovanja iz I. knjige: Vesper je 2 h od Veridije; jurišna flota od Vespera do Janusa 6–8 h. Udaljenosti nisu u mjerilu.
+- Zvijezde na autorovoj karti (ružičasti prstenovi): jedna uz Janus (sustav s Caleumom i Merodom), dvije uz Vesper (dva sunca), jedna uz Veridiu, jedna uz Aegis/Krios.
+- Za buduću interaktivnu kartu s točkicama likova kroz vrijeme treba dodati ostale svjetove tek kad se otvore odgovarajuće knjige.
