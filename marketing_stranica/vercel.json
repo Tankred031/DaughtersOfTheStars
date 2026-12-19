@@ -1,0 +1,4 @@
+{
+  "cleanUrls": true,
+  "rewrites": [{ "source": "/", "destination": "/daughters_of_the_stars.html" }]
+}
