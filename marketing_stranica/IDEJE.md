@@ -60,3 +60,10 @@ Zamisao:
 ## Sekcija „The setting“ (siječanj)
 - Karta je maknuta iz sekcije sa stanicama (ostala samo u „Follow the characters“, kao `<template id="mapTpl">` iz kojeg se kloniraju karte). Umjesto nje pet kartica sa slikama: Vesper, Janus, Aegis, Veridia („Home world“), Caleum („New base · Book II“). Slike: `img/place_veridia.webp`, `img/place_caleum.webp`.
 - Tekst Veridie („two hours by ship from Vesper … a long way from the front line“) je moj; provjeriti.
+
+## Grana `knjiga-3` (III. knjiga „Enemies Within“ / „Uljezi“) — priprema za izlazak
+- III. je otključana: naslovnica u boji, „Out now“, opis, odlomak (poglavlje 86), treća naslovnica u hero dijelu, brojka „3 books out“, kartice likova Sander i Laura (Laura ima fotografiju `img/cast_laura.webp`).
+- Karusel „Follow the characters“ ima treći slajd (t −0,3 … +1,4; prva 2 mjeseca: Anya i Sander s Caleuma na Aegis, rođenje Nayina djeteta). Izostavljeno namjerno: Laurina uloga, sve nakon prvog mjeseca.
+- **Prije objave:** upisati izravni Amazon link za III. u `LINKS[3]` (zasad Amazon pretraga), pa spojiti granu u `main`.
+- Neiskorištene slike u `img/`: `extra_ships.webp` (letjelice u pustinji), `extra_ryusei.webp` (bitka u svemiru, brod „RYUSEI“) — čekaju odluku gdje idu.
+- Popravljen bug (i na `main`): pri učitavanju se stranica sama skrolala do police knjiga (scrollIntoView u renderThumbs).

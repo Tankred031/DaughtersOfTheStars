@@ -8,7 +8,7 @@
 :root{
   --bg:#EEF0F8; --bg2:#E1E5F3; --card:#F8F9FE; --fg:#10142B; --muted:#474E70; --line:#C3CAE2;
   --signal:#9A5300; --signal-ink:#fff;
-  --b1:#2a78d6; --b2:#d9561f; --b3:#14946a; --b4:#cf4f84; --b5:#1b8f8a; --b6:#a0522d; --b7:#a8761a;
+  --b1:#2a78d6; --b2:#d9561f; --b3:#14946a; --b4:#cf4f84; --b5:#1b8f8a; --b6:#a0522d; --b7:#a8761a; --b8:#6b4fc2; --b9:#b3304a;
   --sp0:#04061a; --sp1:#0b1240; --sp-fg:#eef1ff; --sp-muted:#a9b2da; --sp-line:rgba(190,205,255,.22);
   --display:'Unbounded','Arial Black',system-ui,sans-serif;
   --text:'Newsreader',Georgia,'Times New Roman',serif;
@@ -18,11 +18,11 @@
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
   --bg:#080b1e; --bg2:#0d1230; --card:#111738; --fg:#e9ecfa; --muted:#a0a8cc; --line:#262e5a;
   --signal:#ffb547; --signal-ink:#1b1200;
-  --b1:#4c9bff; --b2:#ff8a4c; --b3:#35d6a5; --b4:#ff7fb0; --b5:#5fe0d6; --b6:#e08a5a; --b7:#ffcf6b; color-scheme:dark}}
+  --b1:#4c9bff; --b2:#ff8a4c; --b3:#35d6a5; --b4:#ff7fb0; --b5:#5fe0d6; --b6:#e08a5a; --b7:#ffcf6b; --b8:#a98bff; --b9:#ff6b7f; color-scheme:dark}}
 :root[data-theme="dark"]{
   --bg:#080b1e; --bg2:#0d1230; --card:#111738; --fg:#e9ecfa; --muted:#a0a8cc; --line:#262e5a;
   --signal:#ffb547; --signal-ink:#1b1200;
-  --b1:#4c9bff; --b2:#ff8a4c; --b3:#35d6a5; --b4:#ff7fb0; --b5:#5fe0d6; --b6:#e08a5a; --b7:#ffcf6b; color-scheme:dark}
+  --b1:#4c9bff; --b2:#ff8a4c; --b3:#35d6a5; --b4:#ff7fb0; --b5:#5fe0d6; --b6:#e08a5a; --b7:#ffcf6b; --b8:#a98bff; --b9:#ff6b7f; color-scheme:dark}
 
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:72px}
@@ -89,13 +89,14 @@ h2{font-size:clamp(1.7rem,4vw,2.9rem);max-width:18em}
 
 /* hero covers */
 .duo{position:relative;height:clamp(320px,44vw,520px);display:grid;place-items:center}
-.dcov{position:absolute;width:clamp(150px,19vw,250px);padding:0;border:0;background:none;cursor:pointer;border-radius:6px 12px 12px 6px;box-shadow:0 30px 70px -20px rgba(0,0,0,.8),0 0 90px -25px var(--g);transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.dcov{position:absolute;width:clamp(120px,15vw,200px);padding:0;border:0;background:none;cursor:pointer;border-radius:6px 12px 12px 6px;box-shadow:0 30px 70px -20px rgba(0,0,0,.8),0 0 90px -25px var(--g);transition:transform .35s cubic-bezier(.2,.7,.2,1)}
 .dcov img{display:block;width:100%;height:auto;border-radius:inherit}
-.dcov.d1{--g:#4c9bff;left:50%;transform:translateX(-94%) rotate(-7deg)}
-.dcov.d2{--g:#6fb0ff;left:50%;transform:translateX(-6%) translateY(36px) rotate(6deg)}
-.dcov.d1{z-index:1}.dcov.d2{z-index:2}
-.dcov.d1:hover,.dcov.d1:focus-visible{z-index:3;transform:translateX(-90%) translateY(-12px) rotate(-3deg) scale(1.04)}
-.dcov.d2:hover,.dcov.d2:focus-visible{z-index:3;transform:translateX(-10%) translateY(24px) rotate(3deg) scale(1.04)}
+.dcov.d1{--g:#4c9bff;left:50%;z-index:1;transform:translateX(-128%) translateY(14px) rotate(-8deg)}
+.dcov.d2{--g:#6fb0ff;left:50%;z-index:2;transform:translateX(-50%) translateY(-12px) rotate(-1deg)}
+.dcov.d3{--g:#ff9a5c;left:50%;z-index:1;transform:translateX(28%) translateY(26px) rotate(7deg)}
+.dcov.d1:hover,.dcov.d1:focus-visible{z-index:4;transform:translateX(-124%) translateY(0) rotate(-5deg) scale(1.06)}
+.dcov.d2:hover,.dcov.d2:focus-visible{z-index:4;transform:translateX(-50%) translateY(-22px) rotate(0) scale(1.06)}
+.dcov.d3:hover,.dcov.d3:focus-visible{z-index:4;transform:translateX(24%) translateY(12px) rotate(4deg) scale(1.06)}
 @media (max-width:860px){.duo{height:340px}}
 .sthead{max-width:46em}
 .tri article{padding:0}
@@ -148,6 +149,7 @@ h2{font-size:clamp(1.7rem,4vw,2.9rem);max-width:18em}
 .tri article>.mono{margin-top:20px!important}
 .tri article p{padding-bottom:24px!important}
 @media (max-width:860px){.tri article,.tri article:nth-child(n+4){grid-column:span 6}}
+.char .cpic{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 12%;border-radius:10px;margin-bottom:12px;display:block}
 /* follow the characters */
 .fgrid{display:grid;grid-template-columns:minmax(0,400px) minmax(0,1fr);gap:clamp(20px,4vw,48px);margin-top:36px;align-items:start}
 .fmap .node{cursor:default}
@@ -318,7 +320,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-bet
         <a class="btn" href="#series" data-t="cta1">Meet the books →</a>
       </div>
       <div class="facts mono">
-        <span><b data-count="2">2</b><i style="font-style:normal" data-t="f1">books out</i></span>
+        <span><b data-count="3">3</b><i style="font-style:normal" data-t="f1">books out</i></span>
         <span><b data-count="3">3</b><i style="font-style:normal" data-t="f2">stations</i></span>
         <span><b data-count="1">1</b><i style="font-style:normal" data-t="f3">story</i></span>
         
@@ -327,6 +329,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-bet
     <div class="duo rise" style="animation-delay:.15s">
       <button class="dcov d1" data-pick="1" aria-label="Three Stations, Book One"><img src="img/cover1.webp" alt="Three Stations, Book One cover" width="720" height="1125"></button>
       <button class="dcov d2" data-pick="2" aria-label="Lost, Found and Forged, Book Two"><img src="img/cover2.webp" alt="Lost, Found and Forged, Book Two cover" width="720" height="1125"></button>
+      <button class="dcov d3" data-pick="3" aria-label="Enemies Within, Book Three"><img src="img/cover3.webp" alt="Enemies Within, Book Three cover" width="720" height="1125"></button>
     </div>
   </div>
 </div>
@@ -384,7 +387,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-bet
   <h2 data-t="h2fl">Watch the lights go on, and off.</h2>
   <p class="intro" data-t="introf"></p>
   <div class="fnavrow">
-    <div class="fpills" role="group" aria-label="Book"><button type="button" class="fpill on" data-i="0"></button><button type="button" class="fpill" data-i="1"></button></div>
+    <div class="fpills" role="group" aria-label="Book"><button type="button" class="fpill on" data-i="0"></button><button type="button" class="fpill" data-i="1"></button><button type="button" class="fpill" data-i="2"></button></div>
     <div class="farrows"><button type="button" class="farrow" id="fprev" aria-label="Previous book"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" class="farrow" id="fnext" aria-label="Next book"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button></div>
   </div>
   <div class="fviewport" id="fviewport"><div class="ftrack" id="ftrack"></div></div>
@@ -450,8 +453,8 @@ const BOOKS=[
         hr:{t:'Tri stanice',st:'Dostupno',tag:'Odavde sve počinje.',b:'Anja preuzima trogodišnju službu na Vesperu, hladnoj, derutnoj postaji gdje prvi tjedan izgleda kao popis koji se nikad ne skraćuje. Na Janusu posada slijedi signal u nepoznato. Na Aegisu netko je promatran. Tri stanice, jedna granica i nešto bliže nego što itko priznaje.',q:'„Anya stepped onto the station while the landing bay was still bustling with activity.“',k:'I. knjiga'}},
  {id:2,en:{t:'Lost, Found & Forged',st:'Out now',tag:'Nobody comes back the same.',b:'Stations fall. A new base rises on Caleum. Prisoners are taken, loyalties are tested, and some of the people who vanish return changed.',q:'“The light was blinding. Naya had no idea how long they had been beating and dragging her across the floor.”',k:'Book II'},
         hr:{t:'Prekaljene',st:'Dostupno',tag:'Nitko se ne vrati isti.',b:'Stanice padaju. Na Caleumu niče nova baza. Ljudi odlaze u zarobljeništvo, odanosti se kušaju, a neki od onih koji nestanu vrate se promijenjeni.',q:'„The light was blinding. Naya had no idea how long they had been beating and dragging her across the floor.“',k:'II. knjiga'}},
- {id:3,en:{t:'Enemies Within',st:'Coming soon',tag:'Locked until release.',b:'The third book is on its way. Until the door opens, start at the beginning.',q:'',k:'Book III',locked:true},
-        hr:{t:'Uljezi',st:'Uskoro',tag:'Zaključano do izlaska.',b:'Treća knjiga stiže. Dok se vrata ne otvore, kreni od početka.',q:'',k:'III. knjiga',locked:true}}
+ {id:3,en:{t:'Enemies Within',st:'Out now',tag:'Peace is not the same as safe.',b:'The truce is signed, the front goes quiet, and nobody on Aegis feels safe. A new commander arrives to restore order, old friendships are tested, and the enemy turns out to be closer than the border.',q:'“Anya took a strategically placed seat on the transport, where he was sure to see her.”',k:'Book III'},
+        hr:{t:'Uljezi',st:'Dostupno',tag:'Mir nije isto što i sigurno.',b:'Primirje je potpisano, fronta utihne, a nitko na Aegisu ne osjeća da je sigurno. Stiže novi zapovjednik da vrati red, stara prijateljstva dolaze na kušnju, a neprijatelj je bliže od granice.',q:'„Anya took a strategically placed seat on the transport, where he was sure to see her.“',k:'III. knjiga'}}
 ];
 const CAST=[
  {n:'Anya',c:'--b1',g:'A',en:'Arrives on Vesper for a three-year posting. Proud, impulsive, fast to learn, and the station is not on her side.',hr:'Dolazi na Vesper na trogodišnju službu. Ponosna, impulzivna, brzo uči, a postaja nije na njezinoj strani.'},
@@ -460,11 +463,15 @@ const CAST=[
  {n:'Adrian',c:'--b5',g:'A',en:'Steady hands on the Janus console when the signal comes in.',hr:'Mirne ruke za konzolom na Janusu kad stigne signal.'},
  {n:'David',c:'--b2',g:'D',en:'Jana’s colleague on Aegis. Keeps telling her the sensors show nothing unusual.',hr:'Janin kolega na Aegisu. Stalno joj govori da senzori ne pokazuju ništa neobično.'},
  {n:'Katarina',c:'--b7',g:'K',en:'A battle-hardened army major sent to audit Vesper. She arrives with unusual cargo and a cigarette.',hr:'Iskusna majorica poslana u reviziju Vespera. Stiže s neobičnim teretom i cigaretom.'},
- {n:'Jana',c:'--b4',g:'J',en:'Stationed on Aegis, with the uneasy feeling that someone is watching her.',hr:'Služi na Aegisu s nelagodnim osjećajem da je netko promatra.'}
+ {n:'Jana',c:'--b4',g:'J',en:'Stationed on Aegis, with the uneasy feeling that someone is watching her.',hr:'Služi na Aegisu s nelagodnim osjećajem da je netko promatra.'},
+ {n:'Sander',c:'--b8',g:'S',en:'A Navy lieutenant sent to Aegis to restore order. Calm, calculating, and always two moves ahead.',hr:'Poručnik mornarice poslan na Aegis da vrati red. Smiren, proračunat i uvijek dva poteza ispred.'},
+ {n:'Laura',c:'--b9',g:'L',img:'img/cast_laura.webp',en:'A botanist, the admiral’s daughter, and not someone to cross.',hr:'Botaničarka, admiralova kći i netko s kim se ne treba zavaditi.'}
 ];
 const PAGES=[
  {id:1,tab:{en:'Three Stations',hr:'Tri stanice'},src:{en:'Book I, chapter 1: “Arrival at Vesper”',hr:'I. knjiga, 1. poglavlje: „Arrival at Vesper“'},
-  p:['Anya stepped onto the station while the landing bay was still bustling with activity. Several people, carrying official equipment and personal luggage, were boarding the shuttle she had just arrived on. They paid her little heed. A droid came racing frantically toward the shuttle, weaving left and right on its wheels, forcing her to stop in her tracks to avoid a collision. She rolled her eyes and moved on. This would be her home for the next three years—perhaps longer, but certainly no less, she decided.','But she wouldn’t be alone here. She had been assigned a technician named Frank—a man with five years of experience who had arrived three hours before her. It was time for introductions—and for making the chain of command clear. Anya was proud, impulsive, and overbearing. Frank wouldn’t be a problem for her. The station itself, however, might be.','Vesper was not a luxury station. Most of the base was buried deep beneath the copper-hued sands, shielded from lethal nighttime temperatures and freezing storms. Beneath the landing bay and antennas stretched living quarters, technical sectors, greenhouses bathed in artificial light, and corridors that, at night, sounded as if someone were breathing behind the walls.']}
+  p:['Anya stepped onto the station while the landing bay was still bustling with activity. Several people, carrying official equipment and personal luggage, were boarding the shuttle she had just arrived on. They paid her little heed. A droid came racing frantically toward the shuttle, weaving left and right on its wheels, forcing her to stop in her tracks to avoid a collision. She rolled her eyes and moved on. This would be her home for the next three years—perhaps longer, but certainly no less, she decided.','But she wouldn’t be alone here. She had been assigned a technician named Frank—a man with five years of experience who had arrived three hours before her. It was time for introductions—and for making the chain of command clear. Anya was proud, impulsive, and overbearing. Frank wouldn’t be a problem for her. The station itself, however, might be.','Vesper was not a luxury station. Most of the base was buried deep beneath the copper-hued sands, shielded from lethal nighttime temperatures and freezing storms. Beneath the landing bay and antennas stretched living quarters, technical sectors, greenhouses bathed in artificial light, and corridors that, at night, sounded as if someone were breathing behind the walls.']},
+ {id:3,tab:{en:'Enemies Within',hr:'Uljezi'},src:{en:'Book III, chapter 86: “To Another World”',hr:'III. knjiga, 86. poglavlje: „To Another World“'},
+  p:['Anya took a strategically placed seat on the transport, where he was sure to see her. Several times she stood up and bent down, taking things out of her carry-on or putting them back. She knew he was watching her, and she liked it. It was only during the journey that he noticed her hairstyle and hair color had changed; her once-lush golden hair was now dark, straight, and sleek—much like Jana’s.','He was thinking about his plans for Aegis and knew a fierce conflict there was inevitable. This is a perfect chance to take the focus off myself. Anya is perfect for the role. With Jana, it would be almost impossible. After an hour, he fell asleep.','They stopped twice, picking up new passengers and dropping others off. He woke up every time, looked over the newcomers, and went back to dozing. Anya sat two rows ahead of him and paid him no attention during the flight. Finally, they docked at Aegis.','The welcome was cautious, cool, and formal, just as they had expected, since both sides wondered what the other was thinking. Lieutenant Tom and David were in front, with Dina and Laura behind them. Greetings were exchanged, and Laura stepped in to escort the lieutenant, taking him by the arm. Her voice, her charm, and her smile didn’t leave him indifferent.']}
 ];
 const TICK={en:['Three stations. One border.','The enemy is already inside.','Nobody comes back the same.'],
             hr:['Tri stanice. Jedna granica.','Neprijatelj je već unutra.','Nitko se ne vrati isti.']};
@@ -521,7 +528,7 @@ const COVER={
  2:()=>frame(2,'#5a1a06','#0a0512',`<circle cx="200" cy="215" r="150" fill="#ff7a2f" opacity=".14"/>`+[[0,62],[78,142],[158,218],[236,300],[318,356]].map(([a,b],i)=>{const m=(a+b)/2*Math.PI/180,d=(i%2?9:-5);return `<path d="${arc(200+Math.cos(m)*d,215+Math.sin(m)*d,108,a,b)}" fill="none" stroke="${i%2?'#ff9a5c':'#ffc27a'}" stroke-width="${i%2?12:16}" stroke-linecap="butt"/>`}).join('')+`<path d="M150 285L245 140" stroke="#fff3d6" stroke-width="3" stroke-linecap="round"/><path d="M150 285L245 140" stroke="#ffb06a" stroke-width="12" opacity=".35" stroke-linecap="round"/>`+Array.from({length:22},(_,i)=>{const r=rng(i*13+5);return `<circle cx="${(180+r()*80).toFixed(0)}" cy="${(130+r()*160).toFixed(0)}" r="${(r()*2.2+.6).toFixed(1)}" fill="#ffd9a0"/>`}).join(''),['LOST,','FOUND &','FORGED'],'','DAUGHTERS OF THE STARS · II'),
  3:()=>frame(3,'#06322a','#050816',`<defs><clipPath id="up3"><polygon points="0,0 400,0 400,60 0,330"/></clipPath><clipPath id="dn3"><polygon points="0,330 400,60 400,420 0,420"/></clipPath><radialGradient id="pl3" cx=".35" cy=".3"><stop offset="0" stop-color="#7ff2c8"/><stop offset=".5" stop-color="#14946a"/><stop offset="1" stop-color="#05261f"/></radialGradient></defs><g clip-path="url(#up3)" transform="translate(-9 -7)"><circle cx="200" cy="205" r="112" fill="url(#pl3)"/></g><g clip-path="url(#dn3)" transform="translate(9 7)"><circle cx="200" cy="205" r="112" fill="url(#pl3)"/></g><path d="M80 262L322 135" stroke="#eafff7" stroke-width="2.4"/><path d="M80 262L322 135" stroke="#4fe3b3" stroke-width="14" opacity=".28"/><circle cx="200" cy="198" r="9" fill="#fff"/><circle cx="200" cy="198" r="26" fill="#ff7fb0" opacity=".28"/>`,['ENEMIES','WITHIN'],'','DAUGHTERS OF THE STARS · III')
 };
-const COVERIMG={1:['img/cover1.webp','Three Stations, Book One'],2:['img/cover2.webp','Lost, Found & Forged, Book Two']};
+const COVERIMG={1:['img/cover1.webp','Three Stations, Book One'],2:['img/cover2.webp','Lost, Found & Forged, Book Two'],3:['img/cover3.webp','Enemies Within, Book Three']};
 function coverSVG(id){
   if(COVERIMG[id])return `<img src="${COVERIMG[id][0]}" alt="${COVERIMG[id][1]} cover" style="display:block;width:100%;height:100%;object-fit:cover;border-radius:inherit">`;
   if(id===3)return `<img src="img/cover3.webp" alt="Enemies Within, Book Three (not yet released)" style="display:block;width:100%;height:100%;object-fit:cover;border-radius:inherit;filter:grayscale(1) brightness(.5) contrast(1.15) blur(1.2px)"><div class="lock" aria-hidden="true"><i class="lc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></i><span class="mono">Coming soon</span></div>`;
@@ -540,10 +547,10 @@ function renderDetail(){
   const det=$('#detail');setAccent(det,b.id);
   $('#bigCover').innerHTML=coverSVG(b.id);$('#bigCover').style.setProperty('--glow',`var(${ACC[b.id]})`);
   const other=lang==='en'?BOOKS.find(x=>x.id===b.id).hr.t:BOOKS.find(x=>x.id===b.id).en.t;
-  const url=b.id<3?AMZ(b.id):LINKS[b.id];const link=url?`<a class="btn primary" style="color:#1b1200;margin-top:6px" href="${url}" target="_blank" rel="noopener">${t.buy}</a>`:'';
+  const url=b.id<=3?AMZ(b.id):LINKS[b.id];const link=url?`<a class="btn primary" style="color:#1b1200;margin-top:6px" href="${url}" target="_blank" rel="noopener">${t.buy}</a>`:'';
   const pg=PAGES.find(p=>p.id===b.id);
   const lk=L.locked;const rd=lk?`<button class="btn" style="color:var(--fg);border-color:var(--line);margin-top:6px" data-first="1">${t.first}</button>`:pg?`<button class="btn" style="color:var(--fg);border-color:var(--line);margin-top:6px" data-open="${b.id}">${t.read}</button>`:'';
-  $('#info').innerHTML=`<div class="meta"><span class="mono pill ${b.id<3?'on':''}">${L.st}</span><span class="mono" style="color:var(--muted)">${L.k}</span></div>
+  $('#info').innerHTML=`<div class="meta"><span class="mono pill ${b.id<=3?'on':''}">${L.st}</span><span class="mono" style="color:var(--muted)">${L.k}</span></div>
   <h3>${L.t}</h3>${other!==L.t&&b.id<7?`<div class="alt">${other}</div>`:''}
   <div class="tag">${L.tag}</div><p>${L.b}</p>${L.q?`<blockquote>${L.q}</blockquote>`:''}
   ${b.isbn?`<div class="mono isbn">${t.isbn} ${b.isbn}</div>`:''}
@@ -563,7 +570,7 @@ function renderPages(){
   $('#pageBody').innerHTML=p.p.map(x=>`<p>${x}</p>`).join('')+`<div class="src">${p.src[lang]}</div>`;
 }
 function renderCast(){
-  $('#castGrid').innerHTML=CAST.map(c=>`<article class="char shift" style="--c:var(${c.c})"><div class="glyph" aria-hidden="true">${c.g}</div><h3>${c.n}</h3><p>${c[lang]}</p></article>`).join('');
+  $('#castGrid').innerHTML=CAST.map(c=>`<article class="char shift" style="--c:var(${c.c})">${c.img?`<img class="cpic" src="${c.img}" alt="Portrait of ${c.n}" loading="lazy" width="560" height="700">`:`<div class="glyph" aria-hidden="true">${c.g}</div>`}<h3>${c.n}</h3><p>${c[lang]}</p></article>`).join('');
   observe();
 }
 function renderTicker(){
@@ -572,7 +579,7 @@ function renderTicker(){
 }
 function renderLinks(){
   $('#heroAmz').href=AMZ(1);$('#closeAmz').href=AMZ(1);
-  const items=BOOKS.filter(b=>b.id<3||LINKS[b.id]).map(b=>`<a href="${b.id<3?AMZ(b.id):LINKS[b.id]}" target="_blank" rel="noopener">${b[lang].t}</a>`);
+  const items=BOOKS.filter(b=>b.id<=3||LINKS[b.id]).map(b=>`<a href="${b.id<=3?AMZ(b.id):LINKS[b.id]}" target="_blank" rel="noopener">${b[lang].t}</a>`);
   $('#links').innerHTML=items.join('');
 }
 function applyLang(){
@@ -673,6 +680,22 @@ const F_BOOKS=[
    {t:-8,en:'Where are Naya and Frank? The map does not say.',hr:'Gdje su Naja i Frank? Karta ne kaže.'},
    {t:-7.5,en:'Adrian is sent to Vesper, to the last station on the line.',hr:'Adrian je poslan na Vesper, na zadnju stanicu u nizu.'},
    {t:-7.4,en:'Anya, Katarina and Adrian leave Vesper for a new base on Caleum.',hr:'Anja, Katarina i Adrian napuštaju Vesper i odlaze u novu bazu na Calemu.'}
+  ]},
+ {id:3,t0:-0.3,max:14,start:8,months:2,extra:F_CALEUM,
+  head:{en:'Book III · Enemies Within · the first two months',hr:'III. knjiga · Uljezi · prva dva mjeseca'},pill:{en:'Book III',hr:'III. knjiga'},
+  chars:[
+   {id:'naya',n:'Naya',hn:'Naja',c:'--b3',stays:[{st:'caleum',a:165,iv:[[-0.3,99]]}]},
+   {id:'jana',n:'Jana',hn:'Jana',c:'--b4',stays:[{st:'caleum',a:200,iv:[[-0.3,99]]}]},
+   {id:'adrian',n:'Adrian',hn:'Adrian',c:'--b5',stays:[{st:'caleum',a:235,iv:[[-0.3,99]]}]},
+   {id:'anya',n:'Anya',hn:'Anja',c:'--b1',stays:[{st:'caleum',a:270,iv:[[-0.3,-0.05]]},{st:'aegis',a:282,iv:[[-0.05,99]]}]},
+   {id:'sander',n:'Sander',hn:'Sander',c:'--b8',stays:[{st:'caleum',a:305,iv:[[-0.3,-0.05]]},{st:'aegis',a:318,iv:[[-0.05,99]]}]},
+   {id:'david',n:'David',hn:'David',c:'--b2',stays:[{st:'aegis',a:356,iv:[[-0.3,99]]}]}
+  ],
+  ev:[
+   {t:-0.3,en:'The peace talks drag on. Jana shares a room with Anya, and her heart with David, who stayed behind on Aegis.',hr:'Mirovni pregovori se otežu. Jana dijeli sobu s Anjom, a srce s Davidom, koji je ostao na Aegisu.'},
+   {t:-0.05,en:'Sander and Anya reach Aegis to restore order, just as the truce with the Sedars takes effect.',hr:'Sander i Anja stižu na Aegis da vrate red, baš kad primirje sa Sedarima stupa na snagu.'},
+   {t:0.5,en:'The first dinner on Aegis, an introduction for the new commanders.',hr:'Prva večera na Aegisu, upoznavanje s novim zapovjednicima.'},
+   {t:1,en:'On Caleum, Naya’s baby is born. The footage reaches Aegis the same day.',hr:'Na Calemu se rađa Nayino dijete. Snimka stiže na Aegis istog dana.'}
   ]}
 ];
 const F_INST=[];let fCur=0,fBuilt=false;
