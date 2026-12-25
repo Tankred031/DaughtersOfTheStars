@@ -30,6 +30,7 @@ ZATVORENO – ne prijavljuj ponovno:
 - Kronike 22. 11.: K7 „Jednu brišem, drugu pišem“ je uklonjen (S30 riješen); K7 Zarobljenica = III 121 (Saret); K19, K22–K24 su samo naslovi; K21 ~t0+223.
 - Napuštena 38: trajanje kapsula (20–30 tisuća god.) ↔ Sandra ~500 000 god. spavanja (S34/E10) je zatvoreno po tvom nalogu.
 - S35 / E11: Zvrk u Napuštenoj 1 ima 26 (odluka korisnika; u datoteci od 13. 12. još piše 23, u novoj provjeriti „twenty-six“). Ne prijavljivati ponovno.
+- Zanemareno po nalogu korisnika (25. 12.), ne prijavljivati na hrvatskoj liniji: S8, S9, S20, S32, S36, S37, S38. Pojedinosti su u sudari.md.
 - S33 / E9 (IV 147 „A few weeks“): riješeno u izdanju za tisak.
 - S31: V na liniji počinje od 183, iza IV (nalog korisnika). Ako nova datoteka V već počinje od 183, ne pomicati.
 - V 214 (Anja i Naja, S10) i V 215 (mlađa Anja, S11): riješeno u verziji 176–221.
