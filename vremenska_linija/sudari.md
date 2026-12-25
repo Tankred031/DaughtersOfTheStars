@@ -1,7 +1,7 @@
 # Sudari u vremenskoj liniji: Kćeri zvijezda × Sedarske kronike
 
 > Vrijeme je u mjesecima u odnosu na t0 (III 86). Sve procjene „~“ vidi u `timeline_raw.csv` (stupci `t_mjeseci`, `razlog`).
-> **Izvori:** I.–III. dio iz objavljenih engleskih izdanja (konačne verzije 5,5×8,5); hrvatski rukopis I.–III. nije izdanje pa ga ne koristim. IV. (engleska verzija od 1. 12.: Part_4_The_Other_World_EN_2026-12-01_cisto.md), V. (Kceri_zvijezda_V_HR_176-221.docx za 176–221; ostatak, sada 222–259, iz starog DIO V.docx), Kronike (22. 11., sinkronizacija), Napuštena (Abandoned_paperback_5.5x8.5.pdf, 38 poglavlja) i Sanderova priča (Sander_In_the_Shadow_of_the_Stars_paperback_5.5x8.5.pdf, 28 poglavlja) iz završenih engleskih izdanja. I.–III. dio su objavljeni i služe kao sidra; ispravci se predlažu u IV., V., Napuštenoj, Kronikama i Sanderovoj priči.
+> **Izvori:** I.–III. dio iz objavljenih engleskih izdanja (konačne verzije 5,5×8,5); hrvatski rukopis I.–III. nije izdanje pa ga ne koristim. IV. (hrvatska verzija od 3. 12.: 4_Drugi_Svijet_HR_2026-12-03_cisto.docx; ista struktura kao engleska od 1. 12.), V. (Kceri_zvijezda_V_HR_176-221.docx za 176–221; ostatak, sada 222–259, iz starog DIO V.docx), Kronike (22. 11., sinkronizacija), Napuštena (Abandoned_paperback_5.5x8.5.pdf, 38 poglavlja) i Sanderova priča (Sander_In_the_Shadow_of_the_Stars_paperback_5.5x8.5.pdf, 28 poglavlja) iz završenih engleskih izdanja. I.–III. dio su objavljeni i služe kao sidra; ispravci se predlažu u IV., V., Napuštenoj, Kronikama i Sanderovoj priči.
 
 ## Težina: visoka
 
@@ -22,8 +22,25 @@
   - Izvor provjere: provjereno u tekstu; već na tvom popisu (V. dio / sitnice)
   - Roman V 186: „Govorio je Julio visoki mladić, svojih možda 25 godina.“; uz to Julio već ima sina (Nacho).
   - Roman V 186: „Sander je preminuo prije više od 20 godina lokalnog vremena.“
-  - Roman IV 180 (EN): Lira pokazuje „trudnički trbuh“, Sander je živ (~t0+108 mj.); V 186 ~t0+314 mj. → ~17 god.
+  - Roman IV 180: Lira pokazuje „trudnički trbuh“, Sander je živ (~t0+103 mj.); V 186 ~t0+314 mj. → ~17 god.
   - Prijedlog: „Lokalno vrijeme“ može objasniti sve troje ako se izričito kaže da ondje vrijeme teče brže (ili da su godine kraće). Dovoljna je jedna rečenica u 186.
+
+- [ ] **S31 · Brojevi poglavlja: IV završava sa 181 (HR i EN), a V počinje sa 176**
+  - Lokacije: Roman IV 181; Roman V 176
+  - Ispraviti u: Roman V
+  - Izvor provjere: provjereno (IV HR 3. 12.; V HR 25. 12.)
+  - Roman IV (HR 3. 12.): Poglavlja 124–181: „Potraga“ … „Okupljanje“ (isto i EN 1. 12.).
+  - Roman V (HR 176–221): Počinje s „176. Kuhinja“, pa se brojevi 176–181 ponavljaju u obje knjige.
+  - Prijedlog: V treba početi sa 182: ovaj dio postaje 182–227 (svaki broj +6).
+
+- [ ] **S38 · Carstvo se u Kronikama odvaja ~18 mjeseci kasnije nego u IV („sedam godina“)**
+  - Lokacije: Kronike 13; Kronike 14; Roman IV 161
+  - Ispraviti u: Kronike
+  - Izvor provjere: provjereno u tekstu
+  - Kronike 13: „I tako je prošlo sedam godina“ (od K9–K11, ~t0+8,5) → ~t0+93; na kraju poglavlja: „Od Federacije se odvojio dio i proglasio Carstvom.“
+  - Kronike 14: „Koliko je već prošlo? Sedam godina!“
+  - Roman IV 161: Otcjepljenje „jutros u 8 sati“, istih dana kad i 157–162, malo nakon Janina povratka (147, ~t0+74,3) → ~t0+74,7, tj. ~5,5 god. nakon K9–K11.
+  - Prijedlog: K13: „I tako je prošlo više od pet godina“; K14: „Više od pet godina!“. Tada se slažu i K15 („prije deset mjeseci“) i K16 („prije pet mjeseci“).
 
 - [ ] **S35 · Zvrk (mlađa Anja) ima 23 u Napuštenoj, a po liniji ~28**
   - Lokacije: Napuštena 1; Roman III 88; Roman V 219
@@ -34,16 +51,16 @@
   - Roman V 219: Isti događaj ~t0+338 mj. → ~28 god. V je ne navodi dob, samo da je najmlađa u ekspediciji.
   - Prijedlog: U Napuštenoj 1 „twenty-three“ → „twenty-eight“ (u V ne treba ništa mijenjati).
 
-- [ ] **S32 · IV (EN): nakon Janina povratka (~t0+74,3) nema izričitog intervala do poglavlja 157**
-  - Lokacije: Roman IV 147; Roman IV 154; Roman IV 157
-  - Ispraviti u: Roman IV
-  - Izvor provjere: provjereno u tekstu; namjera nije jasna
-  - Roman IV 147: „Jana and Derun had returned to this side after almost two months“; „seven years earlier“ od I. dijela → ~t0+74,3.
-  - Roman IV 124–154: sve do Janina povratka stane u ~2,5 mjeseca (124 = t0+72 po „Six years“).
-  - Roman IV 157–181: ostavljeno na kanonskoj raspodjeli (~t0+84,6 … +108) jer IV traje ~3 god.; tekst nema oznaku koja bi popunila ~t0+75…84.
-  - Prijedlog: dodati kratku napomenu (npr. „Osam mjeseci kasnije“ u 157 ili 158; u 158 već stoji „working on it for eight months“), ili skratiti IV.
-
 ## Težina: niska
+
+- [ ] **S32 · IV 158: na ključu rade „osam mjeseci“, a za ključeve znaju najviše dva**
+  - Lokacije: Roman IV 158; Roman IV 141; Roman IV 147
+  - Ispraviti u: Roman IV
+  - Izvor provjere: provjereno u tekstu (HR 3. 12. i EN 1. 12.)
+  - Roman IV 158: „Neki ključ, kažu, DNK, energija brave... Rade na tome osam mjeseci, a ništa.“ (EN: „working on it for eight months“)
+  - Roman IV 141: Za dva ključa i bravu prvi put doznaju tek dok je Jana s druge strane.
+  - Roman IV 147 / 157: Jana je odsutna „gotovo dva mjeseca“, a 157–158 se nastavljaju izravno na 152–154.
+  - Prijedlog: 158: „osam tjedana“ (EN: „eight weeks“).
 
 - [ ] **S9 · Elias: „liječio sam ti mamu prije, vuf 20 godina“ — po liniji ~27 god.**
   - Lokacije: Roman V 202; Roman I 31
@@ -52,14 +69,6 @@
   - Roman V 202: „Znam ti mamu. Ja sam Elias Nar, liječio sam ti mamu prije, vuf 20 godina.“
   - Roman I 31 (EN izdanje): Naya liječena ~t0−9,6 mj. (Elias Nar); V 202 ~t0+320 mj. → ~27,5 god.
   - Prijedlog: „prije skoro trideset godina“.
-
-- [ ] **S31 · Brojevi poglavlja: IV (EN) završava sa 181, a V (HR) počinje sa 176**
-  - Lokacije: Roman IV 181; Roman V 176
-  - Ispraviti u: Roman V
-  - Izvor provjere: provjereno (IV EN 1. 12.; V HR 25. 12.)
-  - Roman IV (EN 1. 12.): Poglavlja 124–181 (58 poglavlja): „The Hunt“ … „The Gathering“.
-  - Roman V (HR 176–221): Počinje s „176. Kuhinja“; slaže se s hrvatskom IV (123–175), ali ne s engleskom.
-  - Prijedlog: Hrvatski rukopis može ostati 176. U engleskom izdanju V treba početi sa 182 (ovaj dio je tada 182–227).
 
 - [ ] **S36 · Naja „povremeno dolazila“ na Caleum, a Mariju zadnji put vidjela u pelenama**
   - Lokacije: Roman V 184; Roman V 207
@@ -77,16 +86,10 @@
   - Roman V 215/221: „Došle smo godinu i pol nakon pada“; Mirjana: „Sofia, zar ne? Šesnaest godina.“
   - Prijedlog: U 221 „Sedamnaest godina“ ili u 209 „petnaestogodišnjakinja“.
 
-- [ ] **S33 · IV 146: „A few months had passed since Ricardo’s trip to Aegis“, a put na Aegis (135) spada u isto razdoblje od ~2 mjeseca**
-  - Lokacije: Roman IV 146; Roman IV 135
-  - Ispraviti u: Roman IV
-  - Izvor provjere: provjereno u tekstu
-  - Roman IV 146: „At the same time, in a neighboring constellation. A few months had passed since Ricardo’s trip to Aegis.“
-  - Roman IV 135 / 147: Ricardo na Aegisu u isto vrijeme dok je Jana odsutna (~2 mjeseca).
-  - Prijedlog: „A few weeks had passed…“.
-
 ## Zatvoreno (provjereno u IV od 31. 10. ili po tvom objašnjenju; vidi napomene)
 
+- [x] **S33 · IV 146 „nekoliko mjeseci“ od Ricardova puta**: riješeno u IV HR 3. 12.: „Prošlo je nekoliko tjedana“ (engleska verzija od 1. 12. još ima „A few months“, vidi E9)
+- [x] **S32 (stari oblik) · praznina ~t0+75…84 u IV**: nije sudar: 157 se nastavlja izravno na 154, a vrijeme prolazi u 163 („Tjedni su postali mjeseci“) do „dvije godine odgode“ u 165. Ostalo je samo „osam mjeseci“ u 158 (novi S32)
 - [x] **S10 · Anja „površno poznavala“ Naju**: riješeno (provjereno u V 176–221): 207 sada kaže „kao da se njih dvije ne poznaju godinama“, a scena je hladno podbadanje
 - [x] **S11 · Anja „mlađi kadar“ i „nije pravi terenac“**: riješeno (provjereno): 208 govori o mlađoj Anji, a „Zvrk je bila pravi terenac“
 
@@ -130,8 +133,8 @@ Nema otvorenih nesklada u objavljenim knjigama (I–III). Provjera među englesk
 - K5: „ona mlada poručnica je trudna“ ↔ II 79 / III 84 (Naja trudna). Slaže se; i Frank iz K4 daje vrijeme začeća ~t0−8 mj. → porod III 88 ~t0+1 mj. (devet mjeseci).
 - K8 Atentat ↔ III 121 („preostao je samo još jedan – Zerun“): slaže se, ~t0+8 mj.
 - K9 („Nismo ga vidjeli već tri dana, možda i četiri, pet“) ↔ K8: Zerun nestaje nakon atentata. Slaže se.
-- K18 (Isplata): Jana ubija Zeruna (~t0+106,5) ↔ V 177: „Alvaro se šalio da je to možda Zerun, ali po doktrini, to nije bilo moguće“ — slaže se (Zerun je mrtav). Zerunova mehanička ruka (K11/K18) ↔ IV 125.
-- K13 Carstvo se odvaja od Federacije (~t0+92 do +96 mj.) ↔ IV 161 (EN: „proclaimed secession… became an empire“, ~t0+88,6 mj.). Razlika ~4–7 mj. je u granici nesigurnosti; slaže se.
+- K18 (Isplata): Jana ubija Zeruna (~t0+102,5) ↔ V 177: „Alvaro se šalio da je to možda Zerun, ali po doktrini, to nije bilo moguće“ — slaže se (Zerun je mrtav). Zerunova mehanička ruka (K11/K18) ↔ IV 125.
+- K13 Carstvo se odvaja od Federacije ↔ IV 161 (~t0+74,7): ne slaže se s „sedam godina“, vidi S38.
 - Napuštena 24 ↔ V 246/247 (Naja mrtva, kosti na Orbusu): slaže se kao ishod; pojedinosti vidi kandidate NV1–NV4 ispod.
 - K6 ↔ IV 132 (EN): isti napad (S-14, Janandga, odred N-203, Tekla Zerunov zamjenik, Sylys u kapsuli) — slaže se. K10 („škripava proteza“, nova ruka) ↔ IV 125/130 (mehanička ruka) — slaže se (u novoj verziji IV 130 ruku ne spominje). Vrijeme: K6 je namjerno ~tjedan dana nakon razmjene (S24 zatvoren).
 - K16 (Podzemni ratovi) ↔ IV 165 (EN): Neraxos, „Sander? I Konrad. Zajedno.“, Federacija se iskrcala „prije točno tih 5 mjeseci“ ↔ kampanja „gotovo pola godine“; Anja („satnice“) i Dina na rotaciji kod Konrada ↔ IV 160 „Anja i Dina su… na rotaciji kod Konrada“ — slaže se (~t0+101 mj.). Ime „Neraxos“ je sada ujednačeno.
@@ -141,25 +144,27 @@ Nema otvorenih nesklada u objavljenim knjigama (I–III). Provjera među englesk
 - K6 (kraj): Zerun kod suđenja „pobjeda“ ↔ III 105: u III (18. 11.) suđenja nema → S29 riješen po tvom nalogu.
 
 - K7 (Zarobljenica) ↔ III 121 (EN „Operation ‘Hunt and Flash’“): Jana sama na Saretu, roj paukova, udarac glavom, ogrlica se kvari, Jana se budi i vraća na brod — K7 kaže da je Jana-klon zadnje čega će se sjećati „roj paukova i da je lupila glavom“. Slaže se; K7 ~t0+8,05, K8 Atentat ~t0+8,1.
-- K20/K21 (pad na Ignis, hodočašće na Aeternu) ↔ V 254 („Raxen, Aeterna ili kako već…“): Aeterna se u V pojavljuje kao mjesto hrama/postaje, vrijeme ~t0+342 mj. — nema vremenskog sukoba (K21 ~t0+227 mj.).
+- K20/K21 (pad na Ignis, hodočašće na Aeternu) ↔ V 254 („Raxen, Aeterna ili kako već…“): Aeterna se u V pojavljuje kao mjesto hrama/postaje, vrijeme ~t0+342 mj. — nema vremenskog sukoba (K21 ~t0+223 mj.).
 
-## Napomene o IV (EN, 1. 12.)
+## Napomene o IV (HR 3. 12., EN 1. 12.)
 
-- IV je sada 58 poglavlja, 124–181 (prije 123–175), a izvor su engleski tekst; naslovi su „engleski (hrvatski)“, a „(novo)“ označava poglavlja bez hrvatskog naslova: 124, 127, 137, 148–151, 155, 156, 167.
-- Čvrsta sidra iz teksta: 124 = t0+72 („Six years had passed since Laura arrived on Aegis“); 147 = ~t0+74,3 („almost two months“ nakon Janina nestanka i „seven years earlier“ od I. dijela); 132 i 145 su flashbackovi (~t0+0,5 i ~t0+8).
-- Zbog toga je poglavlja 124–156 sabijeno u ~2,5 mjeseca (prije raspoređeno do ~t0+84); 157+ ostalo na staroj raspodjeli (vidi S32).
-- Riješeno samim novim tekstom: S28 (dvije 123), IV dio S29 (suđenje u IV 125).
-- Nove pojave: Pablo se u poglavljima javlja kao Pablo / Ricardo / Johan; V mora pomaknuti brojeve (S31).
+- 58 poglavlja, 124–181, u obje verzije istim redom. Naslovi na liniji su „engleski (hrvatski)“; hrvatski su naslovi sada iz tvoje datoteke.
+- Čvrsta sidra: 124 = t0+72 („Šest godina je prošlo“); 147 = ~t0+74,3 („gotovo dva mjeseca“, „prije sedam godina“); 132 i 145 su flashbackovi (~t0+0,5 i ~t0+8).
+- **Nova raspodjela 153–181** (prije je bila procjena do t0+108): 152 → 153 → 154 → 157 → 158/159 → 162 teku iz dana u dan (~t0+74,4…74,8); 163 su mjeseci rata (~t0+85, „već godinu i više“); 165 završava ~t0+98,8 („dvije godine odgode“, 3 mj. puta + „gotovo pola godine“); 166–180 su nekoliko tjedana (~t0+99…100,6); 181 je pola godine nakon čistke (~t0+106,8).
+- Slaže se: Maria je novorođenče u 181 i ima 17 u V 176; Gordon preuzima Aegis (V: bojnik Gordon); Pobjeda odlazi u Carstvo (V 202: carska fregata). Fusnote: I 32 (vitamini), I 47 i Sander 22 (sjekirica) upućuju na prava poglavlja; Sander 24 spominje odlazak na Vaelis.
+- Kandidat (nije sudar): u 175 i 177 Bepo tvrdi da je Soraja trudna, a u 181 (oko sedam mjeseci kasnije) i u V nema ni trudnoće ni djeteta.
+- Hrvatska verzija ima, a engleska nema: 146 „nekoliko tjedana“; 165 paluba 14 i Sanderova satnija pred bunkerima (te „osam minuta“ i „četvrtina posade“ umjesto „twenty minutes“ i „half the crew“); 174 šala s vodenjakom i limunadom; 175 tučnjava Naje i Soraje; 177 Bepovo objašnjenje tko su bili Teo i Rafo.
+- Pablo se javlja kao Pablo / Ricardo; Johan je u hrvatskoj verziji zaseban lik (Maksov posrednik).
 
 ## Napomene o verziji Kronika od 22. 11.
 
 - Sada 18 poglavlja s tekstom (K1–K18) i šest dodanih naslova 19–24. Sadržaj u datoteci kaže 18 poglavlja, a ispod su 19–24 kao skica.
 - Uklonjeno je bivše K7 „Jednu brišem, drugu pišem“ (Stefan, diplomatska misija, prvi stakleni kavez, Naja-klon „nekoliko mjeseci poslije“). Njegova scena na Neraxosu (Amilar, klon u kapsuli, „suđenje“) sada je kraj K6. K8…K19 su se zbog toga pomaknuli za jedan (stari K8 Zarobljenica je novi K7 itd.). S30 je time riješen.
-- K19 „Vartuk“, K22 „Tulukov povratak“, K23 „Diple (Aulos)“ i K24 „Magični broj 3“ nemaju teksta; njihov položaj na liniji određen je samo redoslijedom (~t0+106,8 i ~t0+227,5…228,5) pa ih tretiraj kao rezervirana mjesta.
-- K20 ima naslov „Tekla protiv Pendara“, ali tekst ispod njega je pad transporta na Ignis (Jana i Landris); moguće da su naslovi 19–20 zamijenjeni ili da tekst ide pod drugi naslov. Smjestio sam ga po sadržaju (~t0+107).
-- K21 „Hodočasnici“: „Deset godina kasnije“ od pada na Ignis → ~t0+227 mj. (~18,9 god.). Zato je na glavnoj osi dodan drugi rez (t0+20 … t0+25), a prvi je skraćen na t0+10 … t0+18.
+- K19 „Vartuk“, K22 „Tulukov povratak“, K23 „Diple (Aulos)“ i K24 „Magični broj 3“ nemaju teksta; njihov položaj na liniji određen je samo redoslijedom (~t0+102,7 i ~t0+223,5…224,5) pa ih tretiraj kao rezervirana mjesta.
+- K20 ima naslov „Tekla protiv Pendara“, ali tekst ispod njega je pad transporta na Ignis (Jana i Landris); moguće da su naslovi 19–20 zamijenjeni ili da tekst ide pod drugi naslov. Smjestio sam ga po sadržaju (~t0+103).
+- K21 „Hodočasnici“: „Deset godina kasnije“ od pada na Ignis → ~t0+223 mj. (~18,6 god.). Zato je na glavnoj osi dodan drugi rez (t0+20 … t0+25), a prvi je skraćen na t0+10 … t0+18.
 - Naja-klon u K17/K18 sada se zove Landris (prije Elizabeta/Betsi/Beti).
-- U IV/V je Jana na Caleumu (po K7 to je Janin klon); u K21 je „prava“ Jana na Ignisu ~t0+227. Nije sukob ako je namjerno; vrijedi provjeriti hoće li V (~t0+312) negdje spomenuti originala.
+- U IV/V je Jana na Caleumu (po K7 to je Janin klon); u K21 je „prava“ Jana na Ignisu ~t0+223. Nije sukob ako je namjerno; vrijedi provjeriti hoće li V (~t0+312) negdje spomenuti originala.
 
 ## Napomene o završenim izdanjima Napuštene i Sanderove priče
 
