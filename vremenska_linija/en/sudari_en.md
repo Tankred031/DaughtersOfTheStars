@@ -6,18 +6,18 @@
 
 Među objavljenim izdanjima (I–III) nema otvorenih nesklada. U IV (izdanje za tisak) je jedan otvoren, a u Abandoned nijedan:
 
-- [ ] **E8 · IV 158: „They’ve been working on it for eight months“, a za ključeve znaju najviše dva mjeseca**
-  - Lokacije: Roman IV 158; Roman IV 141; Roman IV 147
+- [ ] **E8 · IV 159: „They’ve been working on it for eight months“, a za ključeve znaju najviše dva mjeseca**
+  - Lokacije: Roman IV 159; Roman IV 142; Roman IV 148
   - Ispraviti u: Roman IV
-  - Za ključeve i bravu prvi put doznaju u 141, dok je Jana s druge strane („almost two months“, 147); 157–158 se nastavljaju izravno na 152–154.
-  - Prijedlog: „eight weeks“. (Stara primjedba o praznini ~t0+75…84 otpada: vrijeme prolazi u 163, „Weeks became months“, do „two years of delay“ u 165.)
+  - Za ključeve i bravu prvi put doznaju u 142, dok je Jana s druge strane („almost two months“, 148); 158–159 se nastavljaju izravno na 153–155.
+  - Prijedlog: „eight weeks“. (Stara primjedba o praznini ~t0+75…84 otpada: vrijeme prolazi u 164, „Weeks became months“, do „two years of delay“ u 166.)
 
 
 
 ## Zatvoreno (po tvom nalogu)
 
-- **E12** Brojevi poglavlja IV: riješeno po tvom nalogu: IV počinje sa 124 (124–181). U datoteci za tisak još treba pomaknuti 125–182 za jedan, u naslovima i u sadržaju.
-- **E9** IV 146 „A few months had passed“: riješeno u izdanju za tisak („A few weeks“).
+- **E12** Brojevi poglavlja: IV počinje sa 125 po tvom nalogu (broja 124 nema).
+- **E9** IV 147 „A few months had passed“: riješeno u izdanju za tisak („A few weeks“).
 - **E3** Mo-kra / Mo’kra: zatvoreno (u konačnom III je svugdje „Mo’kra“).
 - **E5** Soraya „lieutenant of Sander’s rank“ (III 121) ↔ „Captain Soraya“ (III 122): zatvoreno.
 - **E1** Anya pozdravlja Liru kao „poznato lice“ (II 77), a Lira je prvi put u I 50: zatvoreno.
@@ -71,17 +71,17 @@ Među objavljenim izdanjima (I–III) nema otvorenih nesklada. U IV (izdanje za 
 - Opis događaja za većinu poglavlja u `timeline_en.csv` je prva rečenica poglavlja na engleskom; ručni opisi (hrvatski) postoje samo za ključna poglavlja.
 
 
-## IV (EN, izdanje za tisak, poglavlja 124–181; u datoteci 125–182) na liniji
+## IV (EN, izdanje za tisak, poglavlja 125–182) na liniji
 
 - Izvor: `The_Other_World_paperback_5.5x8.5.docx`. Na osi je dodan rez t0+1 … t0+6 (nema poglavlja).
-- **Čvrsta sidra:** 124 = t0+72 („Six years had passed since Laura arrived on Aegis“); 147 = ~t0+74,3 („almost two months“ od Janina nestanka u 127, i „seven years earlier“ od I. dijela, ~t0−10 mj.). Flashbackovi: 132 „Six years earlier…“ (~t0+0,5, isti napad kao Kronike 6) i 145 („a few years earlier… after Alvaro’s raid on Saret“, ~t0+8).
-- Poglavlja 124–162 stanu u ~3 mjeseca; 163 su mjeseci rata (~t0+85), 165 završava ~t0+98,8 („two years of delay“), 166–180 su nekoliko tjedana (~t0+99…100,6), a 181 je pola godine nakon čistke (~t0+106,8).
-- **Slaže se s I–III:** „Jana… picked up Naya and Frank seven years earlier“ (IV 147) ↔ I (~t0−10 mj.); Max „retired almost seven years“ (IV 130); „Mr. Konrad… six years“ u IV 137; Zerunova mehanička ruka (IV 138, 147) ↔ III 121; Naya „Pregnant again“ (IV 166) uz I–III trudnoću (III 88).
+- **Čvrsta sidra:** 125 = t0+72 („Six years had passed since Laura arrived on Aegis“); 148 = ~t0+74,3 („almost two months“ od Janina nestanka u 128, i „seven years earlier“ od I. dijela, ~t0−10 mj.). Flashbackovi: 133 „Six years earlier…“ (~t0+0,5, isti napad kao Kronike 6) i 146 („a few years earlier… after Alvaro’s raid on Saret“, ~t0+8).
+- Poglavlja 125–163 stanu u ~3 mjeseca; 164 su mjeseci rata (~t0+85), 166 završava ~t0+98,8 („two years of delay“), 167–181 su nekoliko tjedana (~t0+99…100,6), a 182 je pola godine nakon čistke (~t0+106,8).
+- **Slaže se s I–III:** „Jana… picked up Naya and Frank seven years earlier“ (IV 148) ↔ I (~t0−10 mj.); Max „retired almost seven years“ (IV 131); „Mr. Konrad… six years“ u IV 138; Zerunova mehanička ruka (IV 139, 148) ↔ III 121; Naya „Pregnant again“ (IV 167) uz I–III trudnoću (III 88).
 - Pablo se u IV javlja kao Pablo i Ricardo; Johan je zaseban lik (Maxov posrednik).
 
 ## Abandoned (završeno izdanje, 38 poglavlja) na liniji
 
-- Poglavlja 1–2 su sadašnjost (~t0+338,2 i +338,3, uz V 225; V nije u ovoj verziji), 3–38 su na zasebnoj osi „prošlost“ (godine od Nayina ulaska u vrtlog, ~500 000 god. ranije; Abandoned 3 = godina 0).
+- Poglavlja 1–2 su sadašnjost (~t0+338,2 i +338,3, uz V 226; V nije u ovoj verziji), 3–38 su na zasebnoj osi „prošlost“ (godine od Nayina ulaska u vrtlog, ~500 000 god. ranije; Abandoned 3 = godina 0).
 - Ključne točke: 12 ≈ g. 4; 14 „After almost nine years, you are Leona“ ≈ g. 8,8; 15 (Nora se rađa) ≈ g. 11,8; 20 „Twenty years had passed since Leona's wedding“ ≈ g. 28,8; 23–38 ≈ g. 29. Vremena 12–22 su procjene (~).
 - **Zatvoreno po tvom nalogu:** E11 (Abandoned 1: Zip ima 26, a ne 23; ispravlja se u tekstu).
 - **Zatvoreno po tvom nalogu:** E10 (Abandoned 38: kapsule 20–30 tisuća godina ↔ Sandra ~500 000 godina).
