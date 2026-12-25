@@ -3,7 +3,7 @@
 > Vrijeme je u mjesecima u odnosu na t0 (III 86). Sve procjene „~“ vidi u `timeline_raw.csv` (stupci `t_mjeseci`, `razlog`).
 > **Pravilo:** engleska verzija je master; hrvatska se koristi samo za knjige koje engleske nemaju (V. dio, Kronike).
 >
-> **Izvori:** I.–III. dio iz objavljenih engleskih izdanja (konačne verzije 5,5×8,5); hrvatski rukopis I.–III. nije izdanje pa ga ne koristim. IV. (englesko izdanje za tisak: The_Other_World_paperback_5.5x8.5.docx; u njemu su brojevi 125–182, na liniji 124–181, vidi S39; hrvatska od 3. 12. samo za hrvatske naslove), V. (Kceri_zvijezda_V_HR_176-221.docx za 182–227, u datoteci još 176–221; ostatak, sada 228–265, iz starog DIO V.docx), Kronike (22. 11., sinkronizacija), Napuštena (Abandoned_EN_FINAL_2026-12-13.docx, 38 poglavlja; tekst jednak PDF-u Abandoned_paperback_5.5x8.5.pdf) i Sanderova priča (Sander_In_the_Shadow_of_the_Stars_paperback_5.5x8.5.pdf, 28 poglavlja) iz završenih engleskih izdanja. I.–III. dio su objavljeni i služe kao sidra; ispravci se predlažu u IV., V., Napuštenoj, Kronikama i Sanderovoj priči.
+> **Izvori:** I.–III. dio iz objavljenih engleskih izdanja (konačne verzije 5,5×8,5); hrvatski rukopis I.–III. nije izdanje pa ga ne koristim. IV. (englesko izdanje za tisak: The_Other_World_paperback_5.5x8.5.docx; u njemu su brojevi 125–182, na liniji 124–181 po tvom nalogu; hrvatska od 3. 12. samo za hrvatske naslove), V. (Kceri_zvijezda_V_HR_176-221.docx za 182–227, u datoteci još 176–221; ostatak, sada 228–265, iz starog DIO V.docx), Kronike (22. 11., sinkronizacija), Napuštena (Abandoned_EN_FINAL_2026-12-13.docx, 38 poglavlja; tekst jednak PDF-u Abandoned_paperback_5.5x8.5.pdf) i Sanderova priča (Sander_In_the_Shadow_of_the_Stars_paperback_5.5x8.5.pdf, 28 poglavlja) iz završenih engleskih izdanja. I.–III. dio su objavljeni i služe kao sidra; ispravci se predlažu u IV., V., Napuštenoj, Kronikama i Sanderovoj priči.
 
 ## Težina: visoka
 
@@ -17,14 +17,6 @@
   - Prijedlog: V 250–251 (V. dio): „stoljećima“ → „pola milijuna godina“ (ili „bezbroj tisućljeća“).
 
 ## Težina: srednja
-
-- [ ] **S39 · Brojevi poglavlja: III završava sa 123, a IV za tisak počinje sa 125**
-  - Lokacije: Roman III 123; Roman IV 124
-  - Ispraviti u: Roman IV
-  - Izvor provjere: provjereno u datotekama za tisak
-  - Roman III (objavljeno): Zadnje poglavlje: „123. New Testament“.
-  - Roman IV (za tisak): Prvo poglavlje: „125. The Hunt“, zadnje „182. The Gathering“; poglavlja 124 nema nigdje.
-  - Prijedlog: Prije tiska pomaknuti IV za jedan: 124–181 (naslovi i sadržaj). Na liniji je zato IV i dalje 124–181.
 
 - [ ] **S8 · Julio izgleda 25 i ima sina, a po liniji ima ~17; Sander mrtav „više od 20 godina“**
   - Lokacije: Roman V 192; Roman IV 180
@@ -81,6 +73,7 @@
 
 ## Zatvoreno (provjereno u IV od 31. 10. ili po tvom objašnjenju; vidi napomene)
 
+- [x] **S39 · III završava sa 123, a IV za tisak počinje sa 125**: riješeno po tvom nalogu: IV počinje sa 124 (124–181). U datoteci za tisak još treba pomaknuti 125–182 za jedan, u naslovima i u sadržaju.
 - [x] **S35 · Zvrk (mlađa Anja) ima 23 u Napuštenoj 1**: riješeno po tvom nalogu: točno je 26 („twenty-six“, ispravljaš u Abandoned). Slaže se s izričitim godinama: Zvrk „oko sedam“ u IV 166, Maria se rađa do 181 i ima 19 u V 227. Moja linija daje ~28 zbog „šest godina“ (IV 124) i „dvije godine odgode“ (IV 165), ali to nije sudar.
 - [x] **S31 · V počinje sa 176, a IV završava sa 181**: riješeno po tvom nalogu: V na liniji počinje od 182 (u datoteci V još treba prenumerirati 176–221 u 182–227)
 - [x] **S33 · IV 146 „A few months“ od Ricardova puta**: riješeno u EN izdanju za tisak: „A few weeks had passed“
