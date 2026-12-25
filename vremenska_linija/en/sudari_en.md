@@ -20,7 +20,7 @@ Među objavljenim izdanjima (I–III) nema otvorenih nesklada. U IV (EN, 1. 12.)
 - [ ] **E11 · Abandoned 1: „twenty-three-year-old daughter Anya, nicknamed Zip“, a po liniji ima ~28**
   - Lokacije: Abandoned 1; Roman III 88
   - Ispraviti u: Abandoned
-  - Rođena je u III 88 (~t0+1 mj.), a Abandoned 1 je ~t0+338 mj. (uz V 219).
+  - Rođena je u III 88 (~t0+1 mj.), a Abandoned 1 je ~t0+338 mj. (uz V 225).
   - Prijedlog: „twenty-eight-year-old“.
 
 ## Zatvoreno (po tvom nalogu)
@@ -88,6 +88,6 @@ Među objavljenim izdanjima (I–III) nema otvorenih nesklada. U IV (EN, 1. 12.)
 
 ## Abandoned (završeno izdanje, 38 poglavlja) na liniji
 
-- Poglavlja 1–2 su sadašnjost (~t0+338,2 i +338,3, uz V 219; V nije u ovoj verziji), 3–38 su na zasebnoj osi „prošlost“ (godine od Nayina ulaska u vrtlog, ~500 000 god. ranije; Abandoned 3 = godina 0).
+- Poglavlja 1–2 su sadašnjost (~t0+338,2 i +338,3, uz V 225; V nije u ovoj verziji), 3–38 su na zasebnoj osi „prošlost“ (godine od Nayina ulaska u vrtlog, ~500 000 god. ranije; Abandoned 3 = godina 0).
 - Ključne točke: 12 ≈ g. 4; 14 „After almost nine years, you are Leona“ ≈ g. 8,8; 15 (Nora se rađa) ≈ g. 11,8; 20 „Twenty years had passed since Leona's wedding“ ≈ g. 28,8; 23–38 ≈ g. 29. Vremena 12–22 su procjene (~).
 - **Zatvoreno po tvom nalogu:** E10 (Abandoned 38: kapsule 20–30 tisuća godina ↔ Sandra ~500 000 godina).
