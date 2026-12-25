@@ -5,9 +5,15 @@
 >
 > **Izvori:** I.–III. dio iz objavljenih engleskih izdanja (konačne verzije 5,5×8,5); hrvatski rukopis I.–III. nije izdanje pa ga ne koristim. IV. (englesko izdanje za tisak: The_Other_World_paperback_5.5x8.5.docx; brojevi 125–182; hrvatska od 3. 12. samo za hrvatske naslove), V. (Kceri_zvijezda_V_HR_176-221.docx za 183–228, u datoteci još 176–221; ostatak, sada 229–266, iz starog DIO V.docx), Kronike (22. 11., sinkronizacija), Napuštena (Abandoned_EN_FINAL_2026-12-13.docx, 38 poglavlja; tekst jednak PDF-u Abandoned_paperback_5.5x8.5.pdf) i Sanderova priča (Sander_In_the_Shadow_of_the_Stars_paperback_5.5x8.5.pdf, 28 poglavlja) iz završenih engleskih izdanja. I.–III. dio su objavljeni i služe kao sidra; ispravci se predlažu u IV., V., Napuštenoj, Kronikama i Sanderovoj priči.
 
-## Težina: visoka
+## Otvoreni sudari
 
-- [ ] **S20 · Sandra: „spavala si stoljećima“ (V), a Valani su nestali prije ~500 000 godina**
+Nema otvorenih sudara na hrvatskoj liniji.
+
+## Zanemareno po tvom nalogu (25. 12.)
+
+Nisu ispravljeni u tekstu, ali se više ne prijavljuju i nisu na grafu.
+
+- [x] **S20 · Sandra: „spavala si stoljećima“ (V), a Valani su nestali prije ~500 000 godina**
   - Lokacije: Roman V 252; Roman V 251; Napuštena 34
   - Ispraviti u: Napuštena, Roman V
   - Izvor provjere: provjereno u tekstu
@@ -16,9 +22,7 @@
   - Napuštena 34: „The deviation in stellar positions corresponds to their motion over a period of approximately five hundred thousand years.“
   - Prijedlog: V 251–252 (V. dio): „stoljećima“ → „pola milijuna godina“ (ili „bezbroj tisućljeća“).
 
-## Težina: srednja
-
-- [ ] **S8 · Julio izgleda 25 i ima sina, a po liniji ima ~17; Sander mrtav „više od 20 godina“**
+- [x] **S8 · Julio izgleda 25 i ima sina, a po liniji ima ~17; Sander mrtav „više od 20 godina“**
   - Lokacije: Roman V 193; Roman IV 181
   - Ispraviti u: Roman V
   - Izvor provjere: provjereno u tekstu; već na tvom popisu (V. dio / sitnice)
@@ -27,7 +31,7 @@
   - Roman IV 181: Lira pokazuje „her pregnant belly“, Sander je živ (~t0+103 mj.); V 193 ~t0+314 mj. → ~17 god.
   - Prijedlog: „Lokalno vrijeme“ može objasniti sve troje ako se izričito kaže da ondje vrijeme teče brže (ili da su godine kraće). Dovoljna je jedna rečenica u 193.
 
-- [ ] **S38 · Carstvo se u Kronikama odvaja ~18 mjeseci kasnije nego u IV („sedam godina“)**
+- [x] **S38 · Carstvo se u Kronikama odvaja ~18 mjeseci kasnije nego u IV („sedam godina“)**
   - Lokacije: Kronike 13; Kronike 14; Roman IV 162
   - Ispraviti u: Kronike
   - Izvor provjere: provjereno u tekstu
@@ -36,9 +40,7 @@
   - Roman IV 162: Otcjepljenje „this morning at eight o’clock“, istih dana kad i 158–163, malo nakon Janina povratka (148, ~t0+74,3) → ~t0+74,7, tj. ~5,5 god. nakon K9–K11.
   - Prijedlog: K13: „I tako je prošlo više od pet godina“; K14: „Više od pet godina!“. Tada se slažu i K15 („prije deset mjeseci“) i K16 („prije pet mjeseci“).
 
-## Težina: niska
-
-- [ ] **S32 · IV 159: na ključu rade „eight months“, a za ključeve znaju najviše dva**
+- [x] **S32 · IV 159: na ključu rade „eight months“, a za ključeve znaju najviše dva**
   - Lokacije: Roman IV 159; Roman IV 142; Roman IV 148
   - Ispraviti u: Roman IV
   - Izvor provjere: provjereno u tekstu (EN, izdanje za tisak)
@@ -47,7 +49,7 @@
   - Roman IV 148 / 158: Jana je odsutna „almost two months“, a 158–159 se nastavljaju izravno na 153–155.
   - Prijedlog: 159: „eight weeks“ (HR: „osam tjedana“).
 
-- [ ] **S9 · Elias: „liječio sam ti mamu prije, vuf 20 godina“ — po liniji ~27 god.**
+- [x] **S9 · Elias: „liječio sam ti mamu prije, vuf 20 godina“ — po liniji ~27 god.**
   - Lokacije: Roman V 209; Roman I 31
   - Ispraviti u: Roman V
   - Izvor provjere: provjereno u tekstu; već na tvom popisu (V. dio / sitnice)
@@ -55,7 +57,7 @@
   - Roman I 31 (EN izdanje): Naya liječena ~t0−9,6 mj. (Elias Nar); V 209 ~t0+320 mj. → ~27,5 god.
   - Prijedlog: „prije skoro trideset godina“.
 
-- [ ] **S36 · Naja „povremeno dolazila“ na Caleum, a Mariju zadnji put vidjela u pelenama**
+- [x] **S36 · Naja „povremeno dolazila“ na Caleum, a Mariju zadnji put vidjela u pelenama**
   - Lokacije: Roman V 191; Roman V 214
   - Ispraviti u: Roman V
   - Izvor provjere: provjereno u tekstu
@@ -63,7 +65,7 @@
   - Roman V 214: „Ovo je Maria? Zadnji put sam je vidjela u pelenama.“; „Kod Alvara? On sad kuha?“; Naomi: „Dugo te nije bilo“.
   - Prijedlog: U 191: „koja je nekad povremeno dolazila“ ili izbaciti posjete.
 
-- [ ] **S37 · Sofia ima 16 u 216 i još uvijek 16 u 228, a prošlo je ~17 mjeseci**
+- [x] **S37 · Sofia ima 16 u 216 i još uvijek 16 u 228, a prošlo je ~17 mjeseci**
   - Lokacije: Roman V 216; Roman V 228
   - Ispraviti u: Roman V
   - Izvor provjere: provjereno u tekstu
@@ -122,7 +124,7 @@ Nema otvorenih nesklada u objavljenim knjigama (I–III). Provjera među englesk
 - K8 Atentat ↔ III 121 („preostao je samo još jedan – Zerun“): slaže se, ~t0+8 mj.
 - K9 („Nismo ga vidjeli već tri dana, možda i četiri, pet“) ↔ K8: Zerun nestaje nakon atentata. Slaže se.
 - K18 (Isplata): Jana ubija Zeruna (~t0+102,5) ↔ V 184: „Alvaro se šalio da je to možda Zerun, ali po doktrini, to nije bilo moguće“ — slaže se (Zerun je mrtav). Zerunova mehanička ruka (K11/K18) ↔ IV 127.
-- K13 Carstvo se odvaja od Federacije ↔ IV 162 (~t0+74,7): ne slaže se s „sedam godina“, vidi S38.
+- K13 Carstvo se odvaja od Federacije ↔ IV 162 (~t0+74,7): ne slaže se s „sedam godina“ (S38, zanemareno).
 - Napuštena 24 ↔ V 253/254 (Naja mrtva, kosti na Orbusu): slaže se kao ishod; pojedinosti vidi kandidate NV1–NV4 ispod.
 - K6 ↔ IV 133: isti napad (S-14, Janandga, odred N-203, Tekla Zerunov zamjenik, Sylys u kapsuli) — slaže se. K10 („škripava proteza“, nova ruka) ↔ IV 127/133 (mehanička ruka) — slaže se (u novoj verziji IV 133 ruku ne spominje). Vrijeme: K6 je namjerno ~tjedan dana nakon razmjene (S24 zatvoren).
 - K16 (Podzemni ratovi) ↔ IV 166: Neraxos, „Sander? I Konrad. Zajedno.“, Federacija se iskrcala „prije točno tih 5 mjeseci“ ↔ kampanja „gotovo pola godine“; Anja („satnice“) i Dina na rotaciji kod Konrada ↔ IV 166 „Anja i Dina su… na rotaciji kod Konrada“ — slaže se (~t0+101 mj.). Ime „Neraxos“ je sada ujednačeno.
