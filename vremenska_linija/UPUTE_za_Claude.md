@@ -1,15 +1,18 @@
 # Upute za pokretanje (zalijepiti prije zadatka)
 
 ```
+PRAVILO: ENGLESKA VERZIJA JE MASTER. Hrvatsku koristi samo za knjige koje nemaju englesku
+(sada: V. dio i Kronike). Sudar je riješen tek kad je ispravljen u engleskom tekstu.
+
 Koristi SAMO najnovije datoteke:
-- 3_Uljezi_HR_FINAL_2026-11-18_boja_imena.docx
-- 4_Drugi_Svijet_HR_2026-12-03_cisto.docx (IV, hrvatska verzija, najnovija; brojevi 124–181)
-- Part_4_The_Other_World_EN_2026-12-01_cisto.md (IV, engleska verzija; ista poglavlja, bez izmjena od 3. 12.)
+- Three_Stations_paperback_5.5x8.5 (I), Lost_Found_Forged_paperback_5.5x8.5 (II), Enemies_Within_paperback_5.5x8.5 (III): objavljena EN izdanja
+- Part_4_The_Other_World_EN_2026-12-01_cisto.md (IV, master; brojevi 124–181)
+- 4_Drugi_Svijet_HR_2026-12-03_cisto.docx (IV, HR; samo za hrvatske naslove i usporedbu)
 - Kceri_zvijezda_V_HR_176-221.docx (V. dio, riješeno; u datoteci 176–221, na liniji 182–227, tj. +6; 228–265 je stari rukopis, prije 220–257, tj. +8)
 - Nove Kronike_2026-11-22_sinkornizacija.docx (18 poglavlja + naslovi 19–24)
 - Abandoned_EN_FINAL_2026-12-13.docx (Napuštena, završeno izdanje, 38 poglavlja; tekst jednak PDF-u Abandoned_paperback_5.5x8.5.pdf)
 - Sander_In_the_Shadow_of_the_Stars_paperback_5.5x8.5.pdf (Sanderova priča, završeno izdanje, 28 poglavlja)
-(I. i II. dio: zadnje poslane verzije.) Ako u mapi postoje starije kopije, ignoriraj ih.
+Ako u mapi postoje starije kopije, ignoriraj ih.
 
 I.–III. dio su zaključani i objavljeni: koristi ih samo kao sidra. Sudare rješavaj u
 IV., V., Napuštenoj ili Kronikama. Ako je sudar moguće riješiti samo u I.–III.,
@@ -28,7 +31,6 @@ ZATVORENO – ne prijavljuj ponovno:
 - Napuštena 38: trajanje kapsula (20–30 tisuća god.) ↔ Sandra ~500 000 god. spavanja (S34/E10) je zatvoreno po tvom nalogu.
 - S35 / E11: Zvrk u Napuštenoj 1 ima 26 (odluka korisnika; u datoteci od 13. 12. još piše 23, u novoj provjeriti „twenty-six“). Ne prijavljivati ponovno.
 - S31: V na liniji počinje od 182 (nalog korisnika). Ako nova datoteka V već počinje od 182, ne dodavati opet +6.
-- IV 146 („nekoliko tjedana“, S33): riješeno u HR 3. 12.; u EN još treba ispraviti (E9).
 - V 213 (Anja i Naja, S10) i V 214 (mlađa Anja, S11): riješeno u verziji 176–221.
 - Suđenje Zerunu (S29, Kronike 6 ↔ III 105): riješeno po tvom nalogu.
 - Kronike su pisane iz sedarske perspektive: što Sedari ne vide, ne piše se.
