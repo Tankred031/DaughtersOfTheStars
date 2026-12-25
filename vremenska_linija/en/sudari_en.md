@@ -6,17 +6,16 @@
 
 Među objavljenim izdanjima (I–III) nema otvorenih nesklada. U IV (EN, 1. 12.) su dva otvorena, a u Abandoned jedan:
 
-- [ ] **E8 · IV: nakon Janina povratka (~t0+74,3) nema izričitog intervala do poglavlja 157**
-  - Lokacije: Roman IV 147; Roman IV 154; Roman IV 157
+- [ ] **E8 · IV 158: „They’ve been working on it for eight months“, a za ključeve znaju najviše dva mjeseca**
+  - Lokacije: Roman IV 158; Roman IV 141; Roman IV 147
   - Ispraviti u: Roman IV
-  - IV 147: „Jana and Derun had returned to this side after almost two months“; „seven years earlier“ od I. dijela → ~t0+74,3. Sve od 124 do 156 stane u ~2,5 mjeseca (124 = t0+72 po „Six years had passed since Laura arrived on Aegis“).
-  - IV 157–181 su na kanonskoj raspodjeli (~t0+84,6 … +108), jer IV traje ~3 god.; tekst nema oznaku vremena za ~t0+75…84.
-  - Prijedlog: dodati kratku napomenu (npr. „Eight months later“ u 157 ili 158; u 158 već stoji „working on it for eight months“) ili skratiti IV.
+  - Za ključeve i bravu prvi put doznaju u 141, dok je Jana s druge strane („almost two months“, 147); 157–158 se nastavljaju izravno na 152–154.
+  - Prijedlog: „eight weeks“. (Stara primjedba o praznini ~t0+75…84 otpada: vrijeme prolazi u 163, „Weeks became months“, do „two years of delay“ u 165.)
 
 - [ ] **E9 · IV 146: „A few months had passed since Ricardo’s trip to Aegis“, a put na Aegis (135) spada u isto razdoblje od ~2 mjeseca**
   - Lokacije: Roman IV 146; Roman IV 135
   - Ispraviti u: Roman IV
-  - Prijedlog: „A few weeks had passed…“.
+  - Prijedlog: „A few weeks had passed…“ (u hrvatskoj verziji od 3. 12. već je ispravljeno).
 
 - [ ] **E11 · Abandoned 1: „twenty-three-year-old daughter Anya, nicknamed Zip“, a po liniji ima ~28**
   - Lokacije: Abandoned 1; Roman III 88
@@ -83,9 +82,9 @@ Među objavljenim izdanjima (I–III) nema otvorenih nesklada. U IV (EN, 1. 12.)
 
 - Izvor: `Part_4_The_Other_World_EN_2026-12-01_cisto.md`. Na osi je dodan rez t0+1 … t0+6 (nema poglavlja).
 - **Čvrsta sidra:** 124 = t0+72 („Six years had passed since Laura arrived on Aegis“); 147 = ~t0+74,3 („almost two months“ od Janina nestanka u 127, i „seven years earlier“ od I. dijela, ~t0−10 mj.). Flashbackovi: 132 „Six years earlier…“ (~t0+0,5, isti napad kao Kronike 6) i 145 („a few years earlier… after Alvaro’s raid on Saret“, ~t0+8).
-- Poglavlja 124–156 su okvirno raspoređena unutar ~2,5 mjeseca; 157–181 su na staroj raspodjeli do ~t0+108 (vidi E8).
+- Poglavlja 124–162 stanu u ~3 mjeseca; 163 su mjeseci rata (~t0+85), 165 završava ~t0+98,8 („two years of delay“), 166–180 su nekoliko tjedana (~t0+99…100,6), a 181 je pola godine nakon čistke (~t0+106,8).
 - **Slaže se s I–III:** „Jana… picked up Naya and Frank seven years earlier“ (IV 147) ↔ I (~t0−10 mj.); Max „retired almost seven years“ (IV 130); „Mr. Konrad… six years“ u IV 137; Zerunova mehanička ruka (IV 138, 147) ↔ III 121; Naya „Pregnant again“ (IV 166) uz I–III trudnoću (III 88).
-- Pablo se u IV javlja kao Pablo, Ricardo i Johan (alias).
+- Pablo se u IV javlja kao Pablo i Ricardo; Johan je zaseban lik (Maxov posrednik).
 
 ## Abandoned (završeno izdanje, 38 poglavlja) na liniji
 
