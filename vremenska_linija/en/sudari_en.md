@@ -4,7 +4,7 @@
 
 ## Nesklade
 
-Među objavljenim izdanjima (I–III) nema otvorenih nesklada. U IV (EN, 1. 12.) su dva otvorena, a u Abandoned jedan:
+Među objavljenim izdanjima (I–III) nema otvorenih nesklada. U IV (izdanje za tisak) su dva otvorena, a u Abandoned nijedan:
 
 - [ ] **E8 · IV 158: „They’ve been working on it for eight months“, a za ključeve znaju najviše dva mjeseca**
   - Lokacije: Roman IV 158; Roman IV 141; Roman IV 147
@@ -12,14 +12,18 @@ Među objavljenim izdanjima (I–III) nema otvorenih nesklada. U IV (EN, 1. 12.)
   - Za ključeve i bravu prvi put doznaju u 141, dok je Jana s druge strane („almost two months“, 147); 157–158 se nastavljaju izravno na 152–154.
   - Prijedlog: „eight weeks“. (Stara primjedba o praznini ~t0+75…84 otpada: vrijeme prolazi u 163, „Weeks became months“, do „two years of delay“ u 165.)
 
-- [ ] **E9 · IV 146: „A few months had passed since Ricardo’s trip to Aegis“, a put na Aegis (135) spada u isto razdoblje od ~2 mjeseca**
-  - Lokacije: Roman IV 146; Roman IV 135
+- [ ] **E12 · Brojevi poglavlja: III završava sa 123, a IV za tisak počinje sa 125**
+  - Lokacije: Roman III 123; Roman IV 124
   - Ispraviti u: Roman IV
-  - Prijedlog: „A few weeks had passed…“ (u hrvatskoj verziji od 3. 12. već je ispravljeno).
+  - Izvor provjere: provjereno u datotekama za tisak
+  - Roman III (objavljeno): Zadnje poglavlje: „123. New Testament“.
+  - Roman IV (za tisak): Prvo poglavlje: „125. The Hunt“, zadnje „182. The Gathering“; poglavlja 124 nema nigdje.
+  - Prijedlog: Prije tiska pomaknuti IV za jedan: 124–181 (naslovi i sadržaj). Na liniji je zato IV i dalje 124–181.
 
 
 ## Zatvoreno (po tvom nalogu)
 
+- **E9** IV 146 „A few months had passed“: riješeno u izdanju za tisak („A few weeks“).
 - **E3** Mo-kra / Mo’kra: zatvoreno (u konačnom III je svugdje „Mo’kra“).
 - **E5** Soraya „lieutenant of Sander’s rank“ (III 121) ↔ „Captain Soraya“ (III 122): zatvoreno.
 - **E1** Anya pozdravlja Liru kao „poznato lice“ (II 77), a Lira je prvi put u I 50: zatvoreno.
@@ -73,9 +77,9 @@ Među objavljenim izdanjima (I–III) nema otvorenih nesklada. U IV (EN, 1. 12.)
 - Opis događaja za većinu poglavlja u `timeline_en.csv` je prva rečenica poglavlja na engleskom; ručni opisi (hrvatski) postoje samo za ključna poglavlja.
 
 
-## IV (EN, 1. 12. 2026., poglavlja 124–181) na liniji
+## IV (EN, izdanje za tisak, poglavlja 124–181; u datoteci 125–182) na liniji
 
-- Izvor: `Part_4_The_Other_World_EN_2026-12-01_cisto.md`. Na osi je dodan rez t0+1 … t0+6 (nema poglavlja).
+- Izvor: `The_Other_World_paperback_5.5x8.5.docx`. Na osi je dodan rez t0+1 … t0+6 (nema poglavlja).
 - **Čvrsta sidra:** 124 = t0+72 („Six years had passed since Laura arrived on Aegis“); 147 = ~t0+74,3 („almost two months“ od Janina nestanka u 127, i „seven years earlier“ od I. dijela, ~t0−10 mj.). Flashbackovi: 132 „Six years earlier…“ (~t0+0,5, isti napad kao Kronike 6) i 145 („a few years earlier… after Alvaro’s raid on Saret“, ~t0+8).
 - Poglavlja 124–162 stanu u ~3 mjeseca; 163 su mjeseci rata (~t0+85), 165 završava ~t0+98,8 („two years of delay“), 166–180 su nekoliko tjedana (~t0+99…100,6), a 181 je pola godine nakon čistke (~t0+106,8).
 - **Slaže se s I–III:** „Jana… picked up Naya and Frank seven years earlier“ (IV 147) ↔ I (~t0−10 mj.); Max „retired almost seven years“ (IV 130); „Mr. Konrad… six years“ u IV 137; Zerunova mehanička ruka (IV 138, 147) ↔ III 121; Naya „Pregnant again“ (IV 166) uz I–III trudnoću (III 88).
