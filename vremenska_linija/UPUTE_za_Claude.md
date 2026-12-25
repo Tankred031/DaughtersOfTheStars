@@ -26,6 +26,7 @@ ZATVORENO – ne prijavljuj ponovno:
 - Sylys je između misija u laboratoriju K3REV9EL-a; s Teklom ide na zadatke (IV 149).
 - Kronike 22. 11.: K7 „Jednu brišem, drugu pišem“ je uklonjen (S30 riješen); K7 Zarobljenica = III 121 (Saret); K19, K22–K24 su samo naslovi; K21 ~t0+223.
 - Napuštena 38: trajanje kapsula (20–30 tisuća god.) ↔ Sandra ~500 000 god. spavanja (S34/E10) je zatvoreno po tvom nalogu.
+- S35 / E11: Zvrk u Napuštenoj 1 ima 26 (odluka korisnika; u datoteci od 13. 12. još piše 23, u novoj provjeriti „twenty-six“). Ne prijavljivati ponovno.
 - S31: V na liniji počinje od 182 (nalog korisnika). Ako nova datoteka V već počinje od 182, ne dodavati opet +6.
 - IV 146 („nekoliko tjedana“, S33): riješeno u HR 3. 12.; u EN još treba ispraviti (E9).
 - V 213 (Anja i Naja, S10) i V 214 (mlađa Anja, S11): riješeno u verziji 176–221.
