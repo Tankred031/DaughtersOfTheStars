@@ -34,15 +34,6 @@
   - Roman IV 161: Otcjepljenje „jutros u 8 sati“, istih dana kad i 157–162, malo nakon Janina povratka (147, ~t0+74,3) → ~t0+74,7, tj. ~5,5 god. nakon K9–K11.
   - Prijedlog: K13: „I tako je prošlo više od pet godina“; K14: „Više od pet godina!“. Tada se slažu i K15 („prije deset mjeseci“) i K16 („prije pet mjeseci“).
 
-- [ ] **S35 · Zvrk (mlađa Anja) ima 23 u Napuštenoj, a po liniji ~28**
-  - Lokacije: Napuštena 1; Roman III 88; Roman V 225
-  - Ispraviti u: Napuštena
-  - Izvor provjere: provjereno u tekstu
-  - Napuštena 1 (EN): „her twenty-three-year-old daughter Anya, nicknamed Zip“
-  - Roman III 88: Naja rađa malu Anju ~t0+1 mj.; IV 161 „oko sedam godina“.
-  - Roman V 225: Isti događaj ~t0+338 mj. → ~28 god. V je ne navodi dob, samo da je najmlađa u ekspediciji.
-  - Prijedlog: U Napuštenoj 1 „twenty-three“ → „twenty-eight“ (u V ne treba ništa mijenjati).
-
 ## Težina: niska
 
 - [ ] **S32 · IV 158: na ključu rade „osam mjeseci“, a za ključeve znaju najviše dva**
@@ -80,6 +71,7 @@
 
 ## Zatvoreno (provjereno u IV od 31. 10. ili po tvom objašnjenju; vidi napomene)
 
+- [x] **S35 · Zvrk (mlađa Anja) ima 23 u Napuštenoj 1**: riješeno po tvom nalogu: točno je 26 („twenty-six“, ispravljaš u Abandoned). Slaže se s izričitim godinama: Zvrk „oko sedam“ u IV 166, Maria se rađa do 181 i ima 19 u V 227. Moja linija daje ~28 zbog „šest godina“ (IV 124) i „dvije godine odgode“ (IV 165), ali to nije sudar.
 - [x] **S31 · V počinje sa 176, a IV završava sa 181**: riješeno po tvom nalogu: V na liniji počinje od 182 (u datoteci V još treba prenumerirati 176–221 u 182–227)
 - [x] **S33 · IV 146 „nekoliko mjeseci“ od Ricardova puta**: riješeno u IV HR 3. 12.: „Prošlo je nekoliko tjedana“ (engleska verzija od 1. 12. još ima „A few months“, vidi E9)
 - [x] **S32 (stari oblik) · praznina ~t0+75…84 u IV**: nije sudar: 157 se nastavlja izravno na 154, a vrijeme prolazi u 163 („Tjedni su postali mjeseci“) do „dvije godine odgode“ u 165. Ostalo je samo „osam mjeseci“ u 158 (novi S32)
