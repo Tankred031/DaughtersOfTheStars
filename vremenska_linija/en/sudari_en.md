@@ -4,7 +4,7 @@
 
 ## Nesklade
 
-Među objavljenim izdanjima (I–III) nema otvorenih nesklada. U IV (izdanje za tisak) su dva otvorena, a u Abandoned nijedan:
+Među objavljenim izdanjima (I–III) nema otvorenih nesklada. U IV (izdanje za tisak) je jedan otvoren, a u Abandoned nijedan:
 
 - [ ] **E8 · IV 158: „They’ve been working on it for eight months“, a za ključeve znaju najviše dva mjeseca**
   - Lokacije: Roman IV 158; Roman IV 141; Roman IV 147
@@ -12,17 +12,11 @@ Među objavljenim izdanjima (I–III) nema otvorenih nesklada. U IV (izdanje za 
   - Za ključeve i bravu prvi put doznaju u 141, dok je Jana s druge strane („almost two months“, 147); 157–158 se nastavljaju izravno na 152–154.
   - Prijedlog: „eight weeks“. (Stara primjedba o praznini ~t0+75…84 otpada: vrijeme prolazi u 163, „Weeks became months“, do „two years of delay“ u 165.)
 
-- [ ] **E12 · Brojevi poglavlja: III završava sa 123, a IV za tisak počinje sa 125**
-  - Lokacije: Roman III 123; Roman IV 124
-  - Ispraviti u: Roman IV
-  - Izvor provjere: provjereno u datotekama za tisak
-  - Roman III (objavljeno): Zadnje poglavlje: „123. New Testament“.
-  - Roman IV (za tisak): Prvo poglavlje: „125. The Hunt“, zadnje „182. The Gathering“; poglavlja 124 nema nigdje.
-  - Prijedlog: Prije tiska pomaknuti IV za jedan: 124–181 (naslovi i sadržaj). Na liniji je zato IV i dalje 124–181.
 
 
 ## Zatvoreno (po tvom nalogu)
 
+- **E12** Brojevi poglavlja IV: riješeno po tvom nalogu: IV počinje sa 124 (124–181). U datoteci za tisak još treba pomaknuti 125–182 za jedan, u naslovima i u sadržaju.
 - **E9** IV 146 „A few months had passed“: riješeno u izdanju za tisak („A few weeks“).
 - **E3** Mo-kra / Mo’kra: zatvoreno (u konačnom III je svugdje „Mo’kra“).
 - **E5** Soraya „lieutenant of Sander’s rank“ (III 121) ↔ „Captain Soraya“ (III 122): zatvoreno.

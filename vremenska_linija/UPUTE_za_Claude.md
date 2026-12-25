@@ -6,7 +6,7 @@ PRAVILO: ENGLESKA VERZIJA JE MASTER. Hrvatsku koristi samo za knjige koje nemaju
 
 Koristi SAMO najnovije datoteke:
 - Three_Stations_paperback_5.5x8.5 (I), Lost_Found_Forged_paperback_5.5x8.5 (II), Enemies_Within_paperback_5.5x8.5 (III): objavljena EN izdanja
-- The_Other_World_paperback_5.5x8.5.docx (IV, master, izdanje za tisak; u datoteci 125–182, na liniji 124–181 jer III završava sa 123, vidi S39)
+- The_Other_World_paperback_5.5x8.5.docx (IV, master, izdanje za tisak; u datoteci 125–182, na liniji 124–181 jer III završava sa 123; nalog korisnika: IV počinje sa 124. Ako nova datoteka već počinje sa 124, ne pomicati)
 - 4_Drugi_Svijet_HR_2026-12-03_cisto.docx (IV, HR; samo za hrvatske naslove i usporedbu)
 - Kceri_zvijezda_V_HR_176-221.docx (V. dio, riješeno; u datoteci 176–221, na liniji 182–227, tj. +6; 228–265 je stari rukopis, prije 220–257, tj. +8)
 - Nove Kronike_2026-11-22_sinkornizacija.docx (18 poglavlja + naslovi 19–24)
