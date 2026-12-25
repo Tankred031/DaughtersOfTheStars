@@ -5,9 +5,9 @@ Koristi SAMO najnovije datoteke:
 - 3_Uljezi_HR_FINAL_2026-11-18_boja_imena.docx
 - 4_Drugi_Svijet_HR_2026-12-03_cisto.docx (IV, hrvatska verzija, najnovija; brojevi 124–181)
 - Part_4_The_Other_World_EN_2026-12-01_cisto.md (IV, engleska verzija; ista poglavlja, bez izmjena od 3. 12.)
-- Kceri_zvijezda_V_HR_176-221.docx (V. dio, 176–221, riješeno; 222+ još stari rukopis, brojevi pomaknuti za 2)
+- Kceri_zvijezda_V_HR_176-221.docx (V. dio, riješeno; u datoteci 176–221, na liniji 182–227, tj. +6; 228–265 je stari rukopis, prije 220–257, tj. +8)
 - Nove Kronike_2026-11-22_sinkornizacija.docx (18 poglavlja + naslovi 19–24)
-- Abandoned_paperback_5.5x8.5.pdf (Napuštena, završeno izdanje, 38 poglavlja)
+- Abandoned_EN_FINAL_2026-12-13.docx (Napuštena, završeno izdanje, 38 poglavlja; tekst jednak PDF-u Abandoned_paperback_5.5x8.5.pdf)
 - Sander_In_the_Shadow_of_the_Stars_paperback_5.5x8.5.pdf (Sanderova priča, završeno izdanje, 28 poglavlja)
 (I. i II. dio: zadnje poslane verzije.) Ako u mapi postoje starije kopije, ignoriraj ih.
 
@@ -24,10 +24,11 @@ ZATVORENO – ne prijavljuj ponovno:
 - (stari broj: IV 130 =) Kronike 6 (napad na S-14), "Šest godina ranije", ~t0+0,5 mj.
 - Napad na Vesper postoji u I. dijelu (isti dan kao napad na Janus).
 - Sylys je između misija u laboratoriju K3REV9EL-a; s Teklom ide na zadatke (IV 149).
-- Kronike 22. 11.: K7 „Jednu brišem, drugu pišem“ je uklonjen (S30 riješen); K7 Zarobljenica = III 121 (Saret); K19, K22–K24 su samo naslovi; K21 ~t0+227.
+- Kronike 22. 11.: K7 „Jednu brišem, drugu pišem“ je uklonjen (S30 riješen); K7 Zarobljenica = III 121 (Saret); K19, K22–K24 su samo naslovi; K21 ~t0+223.
 - Napuštena 38: trajanje kapsula (20–30 tisuća god.) ↔ Sandra ~500 000 god. spavanja (S34/E10) je zatvoreno po tvom nalogu.
+- S31: V na liniji počinje od 182 (nalog korisnika). Ako nova datoteka V već počinje od 182, ne dodavati opet +6.
 - IV 146 („nekoliko tjedana“, S33): riješeno u HR 3. 12.; u EN još treba ispraviti (E9).
-- V 207 (Anja i Naja, S10) i V 208 (mlađa Anja, S11): riješeno u verziji 176–221.
+- V 213 (Anja i Naja, S10) i V 214 (mlađa Anja, S11): riješeno u verziji 176–221.
 - Suđenje Zerunu (S29, Kronike 6 ↔ III 105): riješeno po tvom nalogu.
 - Kronike su pisane iz sedarske perspektive: što Sedari ne vide, ne piše se.
 - Najina trudnoća u IV 161 i IV 170–173 su dvije različite trudnoće.
