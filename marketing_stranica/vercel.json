@@ -1,0 +1,15 @@
+{
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "daughtersofthestars-marketingstrani.vercel.app"
+        }
+      ],
+      "destination": "https://daughters-of-the-stars.vercel.app/$1",
+      "permanent": true
+    }
+  ]
+}
